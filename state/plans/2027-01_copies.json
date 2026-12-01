@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "status": "COPIES v4 — rondas MKT 1 a 3 aplicadas; los 2 videos producidos en 1:1, con y sin música.",
+ "status": "COPIES v5 — rondas MKT 1 a 4 aplicadas; videos de 48 s y 40 s, con y sin música.",
  "note": "Largo de referencia 900 caracteres (objetivo 820-880), flexible desde el 19-10-2026. Los copies que superan 900 llevan motivo en length_override.",
  "copies": {
   "1": "🔧 En una faena la inspección suele subir: estructuras, soportes, equipos. Lo que está abajo casi nunca entra al recorrido.\n\nFundaciones, muros de contención y túneles sostienen al resto de la operación, pero su deterioro avanza donde nadie mira. Cuando el daño se vuelve visible, ya pasó por etapas que nadie registró.\n\nPor eso la obra civil se evalúa como parte del programa de integridad y no como un anexo: con un criterio de inspección propio, acorde a cómo se comporta un elemento enterrado o de contención. 🧱\n\nEn #IDIEM aplicamos gestión de vulnerabilidad e integridad estructural a la infraestructura de obra civil de la operación minera: fundaciones, muros y túneles.\n\n¿Cuándo entró por última vez la obra civil a tu plan de inspección?\n\n#IDIEM #Minería #IntegridadEstructural #Geotecnia #ObrasCiviles",
@@ -211,8 +211,8 @@
  "videos": {
   "6": {
    "tool": "Remotion (repo jequinones87/motion-graphics-ia, proyecto idiem-soldaduras) — MKT pidió un video más gráfico que texto (CLAUDE.md § Videos, regla 2)",
-   "format": "1080×1080 · 36 s · 30 fps · Montserrat incrustada · logo vectorial · con y sin música",
-   "status": "VIDEO PRODUCIDO v3 (01-12-2026) — ronda MKT: formato 1:1, más infográfico, secciones más largas y con música.",
+   "format": "1080×1080 · 48 s · 30 fps · Montserrat incrustada · logo vectorial · con y sin música",
+   "status": "VIDEO PRODUCIDO v4 (01-12-2026) — ronda MKT: secciones más largas para alcanzar a leerlas (36 → 48 s).",
    "scenes": [
     {
      "t": "0–3 s",
@@ -276,51 +276,53 @@
   },
   "12": {
    "tool": "Remotion (repo jequinones87/motion-graphics-ia) — video gráfico con mapa, uso declarado del playbook",
-   "format": "1080×1080 · 32 s · 30 fps · gráfica generada, sin foto de fondo · Montserrat incrustada · con y sin música",
-   "status": "VIDEO PRODUCIDO v2 (01-12-2026) — ronda MKT: más infográfico, secciones más largas y con música.",
+   "format": "1080×1080 · 40 s · 30 fps · gráfica generada, sin foto de fondo · con y sin música",
+   "status": "VIDEO PRODUCIDO v3 (01-12-2026) — ronda MKT: reestructurado con el servicio como eje (32 → 40 s).",
    "scenes": [
     {
-     "t": "0–4 s",
-     "visual": "Mapa de Chile en trazo, fondo oscuro. Un punto rojo marca una obra aislada.",
+     "t": "0–5,5 s",
+     "visual": "Negro de marca. Un punto rojo late solo en el centro del encuadre.",
      "text": [
-      "Una obra",
-      "resuelve un punto"
+      "Una obra resuelve un punto",
+      "y puede desordenar el resto del sistema"
      ]
     },
     {
-     "t": "4–9 s",
-     "visual": "Desde ese punto se dibuja hacia arriba la red de drenaje hasta cubrir la cuenca completa; el punto queda pequeño dentro de ella.",
+     "t": "5,5–14 s",
+     "visual": "Desde el punto se dibuja la red de drenaje y el contorno de la cuenca; entran cuatro etiquetas con línea guía: la obra, cabecera, red de drenaje, límite de la cuenca.",
      "text": [
-      "La unidad real",
-      "es la cuenca"
+      "La unidad real es la cuenca",
+      "todo lo que drena hacia un mismo cauce: de dónde viene el agua, cuánta hay, quién la usa y qué pasa si cambia el régimen"
      ]
     },
     {
-     "t": "9–14 s",
-     "visual": "Cuatro etiquetas entran alrededor de la cuenca, una por barrido rojo.",
+     "t": "14–24 s",
+     "visual": "El diagrama sale y entran cuatro filas con ícono, una a una.",
      "text": [
-      "De dónde viene el agua",
-      "cuánta hay",
-      "quién la usa",
-      "qué pasa si cambia el régimen"
+      "DIVISIÓN DE AGUAS",
+      "Qué hacemos en IDIEM",
+      "Caracterizamos el recurso hídrico · en gabinete y en terreno, con mediciones propias",
+      "Estudiamos el agua subterránea · estudios hidrogeológicos de disponibilidad",
+      "Modelamos el sistema · modelación hidrológica, hidrogeológica y de recursos hídricos",
+      "Diagnosticamos la infraestructura · el estado de los sistemas de suministro de agua"
      ]
     },
     {
-     "t": "14–19 s",
-     "visual": "El mapa se desplaza y se iluminan dos cuencas, Biobío y Magallanes, con su rótulo y el mandante.",
+     "t": "24–32 s",
+     "visual": "Las dos cuencas en estudio, con su mandante.",
      "text": [
-      "Cuenca del Biobío",
-      "Cuencas de Magallanes y la Antártica Chilena",
+      "DÓNDE LO ESTAMOS HACIENDO",
+      "Dos cuencas en estudio",
+      "Cuenca del Biobío · plan estratégico de recursos hídricos",
+      "Cuencas de Magallanes y de la Antártica Chilena",
       "DGA · 2026-2027"
      ]
     },
     {
-     "t": "19–24 s",
-     "visual": "Las dos cuencas se reducen a iconos y entra el cierre; termina sobre el logo IDIEM.",
+     "t": "32–40 s",
+     "visual": "Cierre de marca; termina sobre el logo.",
      "text": [
-      "Caracterización en gabinete y terreno",
-      "Modelación del sistema completo",
-      "En IDIEM · recursos hídricos"
+      "Caracterización de recursos hídricos en gabinete y en terreno, y modelación hidrológica, hidrogeológica y de recursos hídricos."
      ]
     }
    ],

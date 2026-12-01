@@ -313,6 +313,20 @@ programado al 19-10-2026).
 
 ## Bitácora de correcciones
 
+- **2026-12-01** — **Ronda MKT 4: segunda vuelta de los videos.** Dos aprendizajes que valen para
+  cualquier video futuro:
+  - **«No se entiende el servicio» no se arregla con más gráfica.** El video de cuenca explicaba bien
+    el *concepto* y dejaba el servicio en el cierre. La solución fue estructural: una sección propia
+    **«Qué hacemos en IDIEM»** con los trabajos concretos y **lo que entrega cada uno**, dejando el
+    concepto como el porqué y los proyectos como el dónde. Al guionizar un video, el servicio es una
+    sección, no una línea del cierre.
+  - **Duración:** MKT pidió más tiempo dos veces seguidas. Referencia que quedó: secciones de **6–9 s**
+    (no 4–5), con 3–5 s de permanencia después de que entra el último elemento. Totales de enero:
+    48 s el de soldaduras y 40 s el de cuenca. Al cambiar la duración hay que **regenerar la música**
+    con el `timeline.json` nuevo.
+  - Revisar los saltos de línea al editar textos de la composición: un `\n` mal escapado se renderiza
+    literal en pantalla y el typecheck no lo detecta. Solo aparece en el QA visual.
+
 - **2026-12-01** — **Ronda MKT 3: los dos videos de enero.** MKT pidió lo mismo para ambos —música de
   fondo, que se entiendan por sí solos, secciones más largas— y para soldaduras, además, pasarlo a 1:1.
   Aprendizajes para los próximos videos:

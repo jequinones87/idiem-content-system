@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "status": "GRÁFICAS v4 — rondas MKT 1 a 3 aplicadas (01-12-2026). Los 2 videos producidos en 1:1, con y sin música.",
+ "status": "GRÁFICAS v5 — rondas MKT 1 a 4 aplicadas (01-12-2026). Videos en 1:1, con y sin música: #6 de 48 s y #12 de 40 s.",
  "note": "Fotos de la librería de Drive de IDIEM, descargadas el 01-12-2026 y reducidas a 1600 px de lado mayor. Cinco no estaban registradas en config/photo_library/photo_manifest.csv y hay que incorporarlas. El anillo rojo (side) va al lado contrario del sujeto y se ajusta en la ronda MKT.",
  "photo_dir": "design_system/assets/month_2027-01",
  "posts": {
@@ -227,6 +227,10 @@
    "hist": [
     {
      "date": "01-12-2026",
+     "summary": "Ronda MKT 4: «las secciones pasan muy rápido». Cada sección mantiene su entrada y gana 2–3 s de permanencia para alcanzar a leerla: 36 → 48 s. Música regenerada a la nueva duración."
+    },
+    {
+     "date": "01-12-2026",
      "summary": "Ronda MKT 3: video rehecho en 1:1 (ya no vertical), más infográfico (etiquetas sobre el diagrama, conteo «4 de 12», plan en filas numeradas, capas 1 y 2), secciones más largas (26 → 36 s) y con música. Se entregan MP4 con y sin música."
     },
     {
@@ -247,9 +251,9 @@
     "file": "video/p06_soldaduras_musica.mp4",
     "published": "media/p06_soldaduras_musica.mp4",
     "silent_published": "media/p06_soldaduras.mp4",
-    "seconds": 36.0,
+    "seconds": 48.0,
     "how": "motion graphics 1080×1080 con Remotion (repo <code>motion-graphics-ia</code>, proyecto <code>idiem-soldaduras</code>): infografía en 6 secciones — el cordón con sus dos piezas etiquetadas, el conteo «4 de 12» de la muestra, el plan de inspección en tres filas numeradas, las capas 1 y 2 sobre el propio cordón y el cierre que separa lo que sí se califica",
-    "music": "pista original chill house de music.py (120 BPM, −17 LUFS, pico −6,8 dBTP) — requiere aprobación auditiva de una persona"
+    "music": "pista original chill house de music.py (120 BPM, −17 LUFS, pico −7,1 dBTP) — requiere aprobación auditiva de una persona"
    }
   },
   "7": {
@@ -479,6 +483,10 @@
    "hist": [
     {
      "date": "01-12-2026",
+     "summary": "Ronda MKT 4: «no se entiende el servicio ni la información que muestra». El video se reestructura con el servicio como eje: entra una sección «Qué hacemos en IDIEM · División de Aguas» con los cuatro trabajos de SRC-007#C01 y lo que entrega cada uno, la cuenca queda como el porqué y los proyectos como el dónde. 32 → 40 s."
+    },
+    {
+     "date": "01-12-2026",
      "summary": "Ronda MKT 3: video más infográfico (el diagrama se etiqueta solo y las cuatro preguntas pasan a filas con ícono y bajada), secciones más largas (24 → 32 s) y con música. El diagrama sale al entrar la infografía para no competir con el texto."
     },
     {
@@ -498,9 +506,9 @@
     "file": "video/p12_cuenca_musica.mp4",
     "published": "media/p12_cuenca_musica.mp4",
     "silent_published": "media/p12_cuenca.mp4",
-    "seconds": 32.0,
-    "how": "motion graphics 1080×1080 con Remotion (proyecto <code>idiem-cuenca</code>), <b>sin foto de fondo</b> por pedido de MKT: el diagrama se dibuja desde el punto de la obra y se etiqueta solo (la obra, cabecera, red de drenaje, límite de la cuenca); después las cuatro preguntas de escala de cuenca como filas con ícono, y las dos cuencas en estudio. El esquema es un diagrama, no un mapa",
-    "music": "pista original chill house de music.py (120 BPM, −17 LUFS, pico −7,0 dBTP) — requiere aprobación auditiva de una persona"
+    "seconds": 40.0,
+    "how": "motion graphics 1080×1080 con Remotion (proyecto <code>idiem-cuenca</code>), <b>sin foto de fondo</b> por pedido de MKT. El video gira en torno al servicio: el problema (una obra resuelve un punto), el diagrama de cuenca etiquetado que explica por qué esa es la unidad, los <b>cuatro trabajos de la División de Aguas</b> con lo que entrega cada uno, y dónde se están haciendo. El esquema es un diagrama, no un mapa",
+    "music": "pista original chill house de music.py (120 BPM, −17 LUFS, pico −6,9 dBTP) — requiere aprobación auditiva de una persona"
    }
   },
   "13": {
