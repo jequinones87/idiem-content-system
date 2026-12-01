@@ -1,0 +1,581 @@
+{
+ "month": "2027-01",
+ "status": "GRÁFICAS DRAFT — 16 piezas; 1 placeholder de foto (#9) y 4 fotos con bandera para MKT (#7, #11, #12, #15)",
+ "note": "Fotos de la librería de Drive de IDIEM, descargadas el 01-12-2026 y reducidas a 1600 px de lado mayor. Cinco no estaban registradas en config/photo_library/photo_manifest.csv y hay que incorporarlas. El anillo rojo (side) va al lado contrario del sujeto y se ajusta en la ronda MKT.",
+ "photo_dir": "design_system/assets/month_2027-01",
+ "posts": {
+  "1": {
+   "photo": {
+    "file": "p01.jpg",
+    "source": "library",
+    "id": "PHO-0007",
+    "detalle": "profesional IDIEM inspeccionando un muro de hormigón en obra civil",
+    "drive": "https://drive.google.com/file/d/1ik65YPoHVmWAleF2Ujn8W0VYgIT9YwFw/view",
+    "pos": "50% 50%"
+   },
+   "side": "right",
+   "svc": "Integridad de obra civil",
+   "msg": "Lo que está abajo<br>también se inspecciona.",
+   "base": "Fundaciones, muros y túneles · <b>gestión de vulnerabilidad e integridad estructural</b>",
+   "flag": "VERIFY: alcance de KB-IOM-048/051 (USE_AUDITED_CORRECTION) aplicado a obra civil. Foto reasignada el 01-12-2026: inspección sobre un muro de hormigón, que es el objeto real del servicio.",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "2": {
+   "photo": {
+    "file": "p02.jpg",
+    "source": "library",
+    "id": "generica_ejecutivos_casco_acuerdo",
+    "detalle": "acuerdo entre profesionales sobre planos, con casco IDIEM (aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1ibYJBUmV1q3EKfBJIoDzcDuWpoH67xLO/view",
+    "pos": "50% 45%"
+   },
+   "carousel": {
+    "portada": {
+     "kicker": "OBRA HOSPITALARIA",
+     "title": "¿Quién decide <span class=\"c2rt\">qué</span>?"
+    },
+    "intermedias": [
+     {
+      "icon": "clipboard-check",
+      "title": "En <span class=\"c2rb\">anteproyecto</span>",
+      "body": "Se fija el marco normativo aplicable, las cargas críticas y los requisitos de continuidad del servicio. Definirlo aquí evita rediseños cuando el proyecto ya está comprometido."
+     },
+     {
+      "icon": "layers",
+      "title": "En <span class=\"c2rb\">diseño</span>",
+      "body": "Potencia, respaldo, espacios técnicos y rutas se coordinan entre especialidades. Es la etapa en que las interferencias se resuelven en el plano y no en la obra."
+     },
+     {
+      "icon": "hard-hat",
+      "title": "En <span class=\"c2rb\">construcción</span>",
+      "body": "Los cambios se gestionan con orden formal y trazabilidad. Documentarlos a tiempo es lo que permite sostener después su impacto en plazo y costo."
+     },
+     {
+      "icon": "circle-check",
+      "title": "En <span class=\"c2rb\">puesta en servicio</span>",
+      "body": "Las pruebas integradas y la evidencia cierran el proyecto. Si algo quedó sin dueño en las etapas previas, aparece aquí, con el hospital por recibir."
+     }
+    ],
+    "cierre": {
+     "bajada": "En IDIEM acompañamos la coordinación de proyectos hospitalarios con revisión del Programa Médico Arquitectónico, análisis de constructibilidad y coordinación BIM/MEP."
+    }
+   },
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "3": {
+   "photo": {
+    "file": "p03.jpg",
+    "source": "library",
+    "id": "Tuberia_HDPE_END_ACERO2",
+    "detalle": "línea de HDPE tendida en terreno con equipo de fusión (aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1cnF1j2Cm1ieAONBsEr5prRdUXnq4xIUA/view",
+    "pos": "50% 50%"
+   },
+   "side": "left",
+   "svc": "Control de uniones HDPE",
+   "msg": "Un ensayo responde<br>una pregunta.",
+   "base": "Uniones soldadas de HDPE · <b>ensayos no destructivos y mecánicos</b>",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "4": {
+   "photo": {
+    "file": "p04.jpg",
+    "source": "library",
+    "id": "PHO-0101",
+    "detalle": "equipo de sondaje y prospección en terreno",
+    "drive": "https://drive.google.com/file/d/1IIuO-dExwVUZ58DJQYqM-7-taQrsVZnM/view",
+    "pos": "55% 50%"
+   },
+   "carousel": {
+    "portada": {
+     "kicker": "AGUA POTABLE RURAL",
+     "title": "Antes de diseñar, <span class=\"c2rt\">diagnosticar</span>"
+    },
+    "intermedias": [
+     {
+      "icon": "droplets",
+      "title": "Diagnóstico <span class=\"c2rb\">físico</span>",
+      "body": "Se evalúa la infraestructura de suministro existente y la fuente: qué hay construido, en qué estado y cuánta agua puede entregar de verdad."
+     },
+     {
+      "icon": "users",
+      "title": "Diagnóstico <span class=\"c2rb\">social</span>",
+      "body": "Quién opera el sistema y cómo lo hace. Una solución que la comunidad no puede sostener en el tiempo deja de funcionar, aunque esté bien diseñada."
+     },
+     {
+      "icon": "file-check",
+      "title": "Diagnóstico <span class=\"c2rb\">legal</span>",
+      "body": "La situación de los derechos de agua y de los permisos. Resolverlo antes evita que el proyecto quede detenido cuando ya está diseñado."
+     },
+     {
+      "icon": "ruler",
+      "title": "Alternativas e <span class=\"c2rb\">ingeniería</span>",
+      "body": "Con el diagnóstico en mano se analizan alternativas y se desarrolla la ingeniería de detalle, incluida la perforación de pozos con prueba de bombeo."
+     }
+    ],
+    "cierre": {
+     "bajada": "En IDIEM aplicamos esta metodología en el Programa Infraestructura para el Buen Vivir, en convenio con la DGOP-DOH, para postas y escuelas rurales de la Región de la Araucanía."
+    }
+   },
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ],
+   "flag": "VERIFY: sensibilidad de nombrar el convenio DGOP-DOH, el Programa Infraestructura para el Buen Vivir y la Región de la Araucanía (SRC-007#C04). Único caso nombrado del mes."
+  },
+  "5": {
+   "photo": {
+    "file": "p05.jpg",
+    "source": "library",
+    "id": "PHO-0004",
+    "detalle": "profesional IDIEM preparando una probeta de acero en laboratorio",
+    "drive": "https://drive.google.com/file/d/1Su4l3LAFhtr7S1OQ0SN8QQVjPBUd1K7g/view",
+    "pos": "68% 50%"
+   },
+   "side": "right",
+   "svc": "Peritaje de fallas",
+   "msg": "Saber por qué<br>falló.",
+   "base": "Elementos mecánicos · <b>peritajes de fallas estructurales y mecánicas</b>",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ],
+   "flag": "VERIFY: alcance del peritaje de fallas en elementos mecánicos (KB-IOM-010). Un post, un tema: sin inspección de estructuras de acero."
+  },
+  "6": {
+   "photo": {
+    "file": "p06.jpg",
+    "source": "library",
+    "id": "generica_idiem_vigas_acero",
+    "detalle": "vigas de acero estructural con casco IDIEM (aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1TMjf-mU8rJ-Ds-O2d1sP0ce9MHISjLUS/view",
+    "pos": "50% 45%"
+   },
+   "carousel": {
+    "portada": {
+     "kicker": "VIDEO VERTICAL 9:16 · INSPECCIÓN DE SOLDADURAS",
+     "title": "Qué se inspecciona<br>y qué se <span class=\"c2rt\">califica</span>"
+    },
+    "intermedias": [
+     {
+      "icon": "search",
+      "title": "Por <span class=\"c2rb\">muestreo</span>",
+      "body": "La inspección sigue un plan: qué uniones se revisan, con qué técnica y con qué criterio de aceptación."
+     },
+     {
+      "icon": "layers",
+      "title": "Visual y <span class=\"c2rb\">superficial</span>",
+      "body": "La primera capa: lo que puede detectarse desde fuera del cordón de soldadura."
+     },
+     {
+      "icon": "gauge",
+      "title": "Defectos <span class=\"c2rb\">internos</span>",
+      "body": "La segunda capa: lo que la superficie no muestra y solo aparece con ensayos no destructivos."
+     },
+     {
+      "icon": "circle-check",
+      "title": "Procedimiento y <span class=\"c2rb\">soldador</span>",
+      "body": "Eso sí se califica, uno a uno. No se califica la soldadura: se califica quién la ejecuta y cómo."
+     }
+    ],
+    "cierre": {
+     "bajada": "En IDIEM realizamos ensayos no destructivos en soldadura y calificación de procedimientos y soldadores para minería y maestranzas."
+    }
+   },
+   "video_plan": {
+    "tool": "Remotion (repo jequinones87/motion-graphics-ia) — formato vertical 9:16, que la skill de carrusel no cubre",
+    "state": "GUION + STORYBOARD — se anima tras la aprobación de MKT (primer video vertical)",
+    "seconds": 26
+   },
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ],
+   "flag": "VERIFY: primer video vertical 9:16, requiere aprobación de MKT antes de producir y antes de repetir el formato."
+  },
+  "7": {
+   "photo": {
+    "file": "p07.jpg",
+    "source": "library",
+    "id": "interior_hospital_sotero_del_rio",
+    "detalle": "interior de recinto clínico: box con camilla y paneles de gases (aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1cWlJchsCjNOBtgHjH8sWNZL8TfT99Fvi/view",
+    "pos": "55% 50%"
+   },
+   "side": "left",
+   "svc": "Coordinación de especialidades",
+   "msg": "Un recinto,<br>todas las especialidades.",
+   "base": "Recintos críticos de hospital · <b>análisis de constructibilidad</b>",
+   "flag": "VERIFY: la foto es el interior de un recinto clínico con nombre (Sótero del Río). MKT confirma la sensibilidad o se reemplaza por una genérica.",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "8": {
+   "photo": {
+    "file": "p08.jpg",
+    "source": "library",
+    "id": "PHO-0019",
+    "detalle": "diagnóstico sobre una estructura de hormigón existente en faena minera",
+    "drive": "https://drive.google.com/file/d/1dr7RHXxO4HrVaBy4xOB8d0nS-xKuMYwU/view",
+    "pos": "50% 50%"
+   },
+   "carousel": {
+    "portada": {
+     "kicker": "REHABILITACIÓN EN OPERACIÓN MINERA",
+     "title": "Primero <span class=\"c2rt\">saber</span> qué hay"
+    },
+    "intermedias": [
+     {
+      "icon": "search",
+      "title": "Levantamiento de <span class=\"c2rb\">condiciones</span>",
+      "body": "Se registra lo que realmente está construido y en qué estado. Sin esa base, cualquier alternativa de solución parte de un supuesto."
+     },
+     {
+      "icon": "gauge",
+      "title": "Diagnóstico del <span class=\"c2rb\">estado actual</span>",
+      "body": "Se determina el nivel de deterioro y su causa. Es lo que define si corresponde reparar, reforzar o reemplazar."
+     },
+     {
+      "icon": "layers",
+      "title": "Alternativas de <span class=\"c2rb\">solución</span>",
+      "body": "Se desarrollan y comparan opciones técnicas, para que la decisión considere costo, plazo y continuidad de la operación."
+     },
+     {
+      "icon": "clipboard-check",
+      "title": "Soporte de <span class=\"c2rb\">laboratorios</span>",
+      "body": "Los ensayos respaldan el diagnóstico y la solución elegida, de modo que la ingeniería de rehabilitación se apoye en mediciones."
+     }
+    ],
+    "cierre": {
+     "bajada": "En IDIEM desarrollamos la revisión integral de proyectos de rehabilitación de infraestructura de operaciones mineras."
+    }
+   },
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "9": {
+   "photo": {
+    "file": "p09.jpg",
+    "source": "library",
+    "id": "PLACEHOLDER",
+    "detalle": "⛔ FOTO PENDIENTE: no hay ninguna foto de agua subterránea en el Drive de IDIEM",
+    "drive": "pendiente de entrega por MKT",
+    "pos": "50% 50%"
+   },
+   "side": "right",
+   "svc": "Estudios hidrogeológicos",
+   "msg": "Saber cuánta agua hay<br>antes de perforar.",
+   "base": "Agua subterránea · <b>estudios hidrogeológicos y modelación</b>",
+   "flag": "VERIFY: foto pendiente. Búsqueda completa del Drive el 01-12-2026 — no existe ninguna foto de agua subterránea, río ni cuenca.",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "10": {
+   "photo": {
+    "file": "p10.jpg",
+    "source": "library",
+    "id": "generica_planos_arquitectos_casco",
+    "detalle": "equipo trabajando sobre planos de planta de un edificio (aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1QwCE_7mePOczYoprFyyi9S7ts_kqyJac/view",
+    "pos": "50% 50%"
+   },
+   "carousel": {
+    "portada": {
+     "kicker": "OBRAS DE SALUD",
+     "title": "¿De dónde viene el <span class=\"c2rt\">cambio</span>?"
+    },
+    "intermedias": [
+     {
+      "icon": "activity",
+      "title": "Origen <span class=\"c2rb\">clínico</span>",
+      "body": "Nuevos flujos, recintos, capacidades o equipamiento. Nace de cómo va a funcionar el servicio y suele aparecer cuando el diseño ya avanzó."
+     },
+     {
+      "icon": "ruler",
+      "title": "Origen <span class=\"c2rb\">técnico</span>",
+      "body": "Rediseños por interferencias, constructibilidad, suelos, especialidades o seguridad. Es el que más depende de la coordinación previa."
+     },
+     {
+      "icon": "file-check",
+      "title": "Origen <span class=\"c2rb\">normativo</span>",
+      "body": "Exigencias de la autoridad que cambian o se precisan durante el proyecto. Afectan plazo y alcance, y requieren quedar documentadas."
+     },
+     {
+      "icon": "history",
+      "title": "Origen <span class=\"c2rb\">contractual</span>",
+      "body": "Ajustes de alcance y condiciones. Un cambio sin orden formal, valorización ni análisis de plazo deja el reclamo difícil de probar."
+     }
+    ],
+    "cierre": {
+     "bajada": "En IDIEM realizamos diagnóstico contractual en proyectos de salud."
+    }
+   },
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "11": {
+   "photo": {
+    "file": "p11.jpg",
+    "source": "library",
+    "id": "PHO-0098",
+    "detalle": "equipo de ensayo del laboratorio de rocas y geotecnia",
+    "drive": "https://drive.google.com/file/d/1XVR_E9H7G9wKAj_k_KN_W6c_uHK3HlrC/view",
+    "pos": "55% 50%"
+   },
+   "side": "left",
+   "svc": "Mecánica de rocas",
+   "msg": "Diseñar con la roca<br>que hay.",
+   "base": "Industria minera · <b>ensayos de mecánica de rocas</b>",
+   "flag": "VERIFY: foto repetida. El mismo equipo de laboratorio se usó en oct #6 y no hay otra foto de mecánica de rocas en el Drive.",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "12": {
+   "photo": {
+    "file": "p12.jpg",
+    "source": "library",
+    "id": "contension2",
+    "detalle": "obra de contención en una quebrada de montaña, con profesionales IDIEM (aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1y50USNfjC3O9NzDFdat6OP8VmwVJ6ZbB/view",
+    "pos": "50% 45%"
+   },
+   "carousel": {
+    "portada": {
+     "kicker": "VIDEO GRÁFICO · RECURSOS HÍDRICOS",
+     "title": "El agua se planifica<br>por <span class=\"c2rt\">cuenca</span>"
+    },
+    "intermedias": [
+     {
+      "icon": "map-pin",
+      "title": "Una obra, <span class=\"c2rb\">un punto</span>",
+      "body": "Decidir obra por obra puede resolver un punto del sistema y desordenar el resto."
+     },
+     {
+      "icon": "droplets",
+      "title": "La <span class=\"c2rb\">cuenca</span> completa",
+      "body": "De dónde viene el agua, cuánta hay, quién la usa y qué ocurre cuando cambia el régimen."
+     },
+     {
+      "icon": "ruler",
+      "title": "Caracterizar y <span class=\"c2rb\">modelar</span>",
+      "body": "Trabajo de gabinete y de terreno, y modelación hidrológica, hidrogeológica y de recursos hídricos."
+     },
+     {
+      "icon": "mountain",
+      "title": "Biobío y <span class=\"c2rb\">Magallanes</span>",
+      "body": "Dos análisis de cuencas en curso para la DGA, 2026-2027, con foco en la planificación estratégica del recurso."
+     }
+    ],
+    "cierre": {
+     "bajada": "En IDIEM caracterizamos y modelamos recursos hídricos a escala de cuenca para organismos públicos."
+    }
+   },
+   "video_plan": {
+    "tool": "Remotion (repo jequinones87/motion-graphics-ia) — video gráfico con mapa, uso declarado del playbook",
+    "state": "GUION + STORYBOARD — se anima tras la aprobación de MKT; variar la gramática visual respecto de dic #4",
+    "seconds": 24
+   },
+   "flag": "VERIFY: primer video gráfico con mapa de la grilla mensual (aprobación MKT); cifras SRC-007#C16 solo con vigencia confirmada; foto de reemplazo de 1341×757 y de otro tema (mitigación aluvional).",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "13": {
+   "photo": {
+    "file": "p13.jpg",
+    "source": "library",
+    "id": "PHO-0047",
+    "detalle": "trabajador con manguera de hormigón en obra",
+    "drive": "https://drive.google.com/file/d/1BSzk4cW3J-mEbMyGREzVIiUzhBctleJs/view",
+    "pos": "0% 62%"
+   },
+   "side": "right",
+   "svc": "Tecnología del hormigón",
+   "msg": "El mismo material,<br>otras condiciones.",
+   "base": "Infraestructura minera · <b>investigación y desarrollo</b>",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ],
+   "flag": "VERIFY: foco de I+D en hormigón (KB-IOM-025, USE_AUDITED_CORRECTION) y diferencia con oct #11."
+  },
+  "14": {
+   "photo": {
+    "file": "p14.jpg",
+    "source": "library",
+    "id": "PHO-0084",
+    "detalle": "profesional IDIEM revisando colectores solares en azotea",
+    "drive": "https://drive.google.com/file/d/1pW2kPRPDqL5451huohwqC3qxhxFrnvWs/view",
+    "pos": "55% 50%"
+   },
+   "carousel": {
+    "portada": {
+     "kicker": "EDIFICACIÓN PÚBLICA SUSTENTABLE",
+     "title": "No se declara: se <span class=\"c2rt\">acredita</span>"
+    },
+    "intermedias": [
+     {
+      "icon": "clipboard-check",
+      "title": "Definir el <span class=\"c2rb\">estándar</span>",
+      "body": "Elegir desde el proyecto a qué se va a certificar. Decidirlo tarde obliga a rehacer definiciones ya comprometidas en el diseño."
+     },
+     {
+      "icon": "file-check",
+      "title": "Reunir la <span class=\"c2rb\">evidencia</span>",
+      "body": "Cada requisito exige documentación técnica verificable. Es trabajo continuo durante la obra, no una carpeta que se arma al final."
+     },
+     {
+      "icon": "gauge",
+      "title": "Verificar el <span class=\"c2rb\">desempeño</span>",
+      "body": "Mediciones y ensayos confirman que el edificio se comporta como el proyecto prometió, y no solo que fue diseñado para eso."
+     },
+     {
+      "icon": "history",
+      "title": "Sostener la <span class=\"c2rb\">trazabilidad</span>",
+      "body": "La documentación acompaña todas las etapas. Lo que no quedó registrado cuando ocurrió es difícil de acreditar después."
+     }
+    ],
+    "cierre": {
+     "bajada": "En IDIEM acompañamos procesos de certificación CES y LEED en el sector público."
+    }
+   },
+   "flag": "VERIFY: rol vigente de IDIEM en CES y LEED — el copy dice «acompañamos». Green Hospital no se menciona. Foto reasignada el 01-12-2026: colectores solares en azotea.",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "15": {
+   "photo": {
+    "file": "p15.jpg",
+    "source": "library",
+    "id": "PHO-0063",
+    "detalle": "edificio en construcción con grúas torre",
+    "drive": "https://drive.google.com/file/d/1gdcNnxkJcGsjH5WABYQ9fa_PKL2GDLGI/view",
+    "pos": "50% 45%"
+   },
+   "side": "left",
+   "svc": "Revisión del PMA",
+   "msg": "Validar antes<br>de comprometer.",
+   "base": "Proyectos de salud · <b>revisión del Programa Médico Arquitectónico</b>",
+   "flag": "VERIFY: alcance de KB-IHA-003 (análisis de prefactibilidad de un reclamo) a alto nivel. Foto genérica de obra: el post trata del diseño de licitación.",
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  },
+  "16": {
+   "photo": {
+    "file": "p16.jpg",
+    "source": "library",
+    "id": "generica_profesionales_manejando_dron",
+    "detalle": "profesionales IDIEM operando un dron en terreno (aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1JvYLQRDXDm0asAic2BokO4k9hkWB84Ng/view",
+    "pos": "50% 45%"
+   },
+   "carousel": {
+    "portada": {
+     "kicker": "LEVANTAMIENTO EN TERRENO",
+     "title": "Ver la estructura <span class=\"c2rt\">completa</span>"
+    },
+    "intermedias": [
+     {
+      "icon": "search",
+      "title": "Inspección <span class=\"c2rb\">visual</span>",
+      "body": "El criterio del especialista sobre lo accesible. Define dónde conviene mirar con más detalle y qué técnica agregar."
+     },
+     {
+      "icon": "map-pin",
+      "title": "Inspección <span class=\"c2rb\">aérea</span>",
+      "body": "Con dron se registra lo que está en altura o sin acceso seguro, sin detener la operación ni exponer a nadie."
+     },
+     {
+      "icon": "flame",
+      "title": "<span class=\"c2rb\">Termografía</span>",
+      "body": "Hay condiciones que no se ven, pero se manifiestan como temperatura. La imagen térmica las localiza antes de que haya daño visible."
+     },
+     {
+      "icon": "ruler",
+      "title": "Escáner <span class=\"c2rb\">láser</span>",
+      "body": "Mide la geometría real y permite construir modelos 3D que representan la condición existente, no la proyectada."
+     }
+    ],
+    "cierre": {
+     "bajada": "En IDIEM realizamos levantamiento de información técnica en terreno e inspección aérea con modelamiento 3D para infraestructura minera."
+    }
+   },
+   "created": "01-12-2026",
+   "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
+    }
+   ]
+  }
+ }
+}

@@ -313,6 +313,20 @@ programado al 19-10-2026).
 
 ## Bitácora de correcciones
 
+- **2026-12-01** — Enero 2027 en DRAFT: 16 posts (8 estáticos, 6 carruseles, 2 videos Remotion),
+  células IOM 5 · IPR 4 · IHA 4 · LMD 3. Entra la línea de Aguas (SRC-007) a la grilla mensual.
+  Workstation: https://claude.ai/artifact/1hPhqLUm4UgGDDPch598qL
+- **2026-12-01** — Fotos de enero: se revisó la librería completa del Drive (186 archivos). Hallazgos
+  que sirven para los meses siguientes: **no existe ninguna foto de agua, río ni cuenca** (el post #9
+  va con placeholder); no hay foto de mecánica de rocas (se repite la de oct #6); y **elegir fotos por
+  el nombre del archivo es poco fiable** — `profesional_idiem_azotea_especialidades` son colectores
+  solares y `contension2` es una barrera aluvional, no un muro minero. Mirar la foto antes de asignarla.
+- **2026-12-01** — Un sujeto al centro de la foto hace imposible la regla del anillo (#13): se resuelve
+  recortando fuera de la cara con `pos`, no moviendo el `side`.
+- **2026-12-01** — Un mes de 16 piezas son 56 láminas y el HTML del workstation pasa de 16 MB, el tope
+  de un artifact. `gen_month_ws.py` toma `--jpeg-quality` (86 por defecto; enero se publicó en 76, sin
+  diferencia visible). Ojo: el PNG que descarga MKT se re-codifica desde la imagen embebida.
+
 - **2026-12-01** — **16 posts al mes (4 semanales), regla permanente desde enero 2027** (pedido del usuario).
   Límites de `config/editorial_diversity.json` prorrateados y aprobados: `max_posts_per_archetype` 2 → **3**,
   `max_posts_per_cta_type` 3 → **4** (`max_posts_per_hook_type` queda en 3), `month_target_posts` 12 → **16**;

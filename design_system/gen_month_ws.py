@@ -217,11 +217,17 @@ def emit(month: str, build: Path) -> None:
 
 
 # ---- workstation ----------------------------------------------------------
-def jpeg_uri(png: str, q: int = 86) -> str:
+# Calidad JPEG con que se embeben las láminas en el HTML del workstation. 86 es el valor
+# histórico; un mes con muchas láminas (16 piezas = 56 láminas) supera el tope de 16 MB de
+# un artifact, y se baja con --jpeg-quality sin tocar los meses ya publicados.
+JPEG_QUALITY = 86
+
+
+def jpeg_uri(png: str, q: int | None = None) -> str:
     from PIL import Image
     im = Image.open(png).convert("RGB")
     buf = io.BytesIO()
-    im.save(buf, "JPEG", quality=q, optimize=True)
+    im.save(buf, "JPEG", quality=JPEG_QUALITY if q is None else q, optimize=True)
     return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
@@ -505,8 +511,11 @@ if __name__ == "__main__":
     ap.add_argument("--set", help="prefijo de los archivos de plan si no es el mes (piezas fuera de grilla)")
     ap.add_argument("--label", default="", help="texto que se agrega al título del workstation")
     ap.add_argument("--title", default="", help="<title> del artefacto para un juego de piezas")
+    ap.add_argument("--jpeg-quality", type=int, default=86,
+                    help="calidad JPEG de las láminas embebidas (86 por defecto; bajar si el HTML supera 16 MB)")
     a = ap.parse_args()
     SET, LABEL, TITLE = a.set, a.label, a.title
+    JPEG_QUALITY = a.jpeg_quality
     if a.emit:
         emit(a.month, Path(a.build))
     if a.assemble:

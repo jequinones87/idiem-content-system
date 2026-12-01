@@ -225,6 +225,16 @@ def check_month(month: str, *, posts: list[dict] | None = None,
 def monthly_editorial_report(month: str, *, posts: list[dict] | None = None) -> str:
     cfg = load_diversity_config()
     posts = posts if posts is not None else load_posts(month)
+    if not posts:
+        # El reporte se calcula sobre el archivo mensual consolidado. Un mes todavía no
+        # archivado (en planificación o en revisión MKT) no es un error: se dice por qué.
+        return (f"# Reporte editorial — {month}\n\n"
+                f"**POSTS:** 0  ·  **STATUS QA:** SIN DATOS\n\n"
+                f"No hay `content/archive/{month}.json`: el mes aún no está archivado.\n"
+                f"El reporte editorial se calcula sobre el archivo mensual consolidado, "
+                f"así que se corre al cerrar el mes (`design_system/archive_month_plan.py`).\n"
+                f"Mientras el mes está en planificación, la diversidad se verifica en la tabla "
+                f"de asignación de `state/plans/{month}_asignacion.json`.\n")
     report = check_month(month, posts=posts, config=cfg)
     hist = load_history(month)
     fps = [p.get("editorial_fingerprint") or {} for p in posts]
