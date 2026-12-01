@@ -313,6 +313,23 @@ programado al 19-10-2026).
 
 ## Bitácora de correcciones
 
+- **2026-12-01** — **Ronda MKT 3: los dos videos de enero.** MKT pidió lo mismo para ambos —música de
+  fondo, que se entiendan por sí solos, secciones más largas— y para soldaduras, además, pasarlo a 1:1.
+  Aprendizajes para los próximos videos:
+  - **El formato vertical 9:16 no se usó:** MKT lo devolvió a 1:1. Antes de producir un formato nuevo,
+    confirmarlo con MKT; el primer video de cada formato ya requería su aprobación.
+  - **«Que se entienda por sí solo» = infografía, no título grande.** Lo que funcionó: etiquetas con
+    línea guía sobre el propio diagrama, un conteo visible («4 de 12»), filas numeradas con título y
+    bajada, y rótulos de sección («CAPA 1», «CAPA 2»).
+  - **Duración:** 26 → 36 s y 24 → 32 s. Secciones de 5–7 s, no de 3–4.
+  - **Música:** `music.py` de la skill de carrusel sirve para un video de Remotion si se le escribe a
+    mano un `timeline.json` con `bpm`, `duration`, `cuts` y `close_at`. Se entregan **MP4 con y sin
+    música** y la música **requiere aprobación auditiva de una persona**.
+  - **`ffmpeg` no viene en el entorno cloud:** `music.py` lo necesita para normalizar a LUFS. Instalarlo
+    con `apt-get install -y ffmpeg` antes de generar música.
+  - **Un gráfico persistente reducido detrás del texto estorba:** conviene sacarlo cuando entra la
+    infografía, en vez de encogerlo.
+
 - **2026-12-01** — **Ronda MKT 2 de enero 2027** y producción de los dos videos Remotion:
   - **Velo opcional en la Plantilla 01:** MKT pidió «un pequeño filtro negro atrás» en el #5, cuya foto
     es clara y dejaba el mensaje sin contraste. Se agregó la opción `"dim": 0.0–0.6` a
