@@ -14,15 +14,14 @@
  "diversity_check": {
   "basis": "16 posts; límites prorrateados y aprobados el 01-12-2026 (archetype ≤3, hook ≤3, cta ≤4)",
   "errors": [],
-  "distinct_archetypes": 8,
+  "distinct_archetypes": 7,
   "archetypes": {
    "risk_prevention": 2,
    "problem_impact_capability": 2,
    "technical_question": 2,
-   "evidence_learning": 1,
    "project_challenge": 2,
    "capability_application": 3,
-   "process_result": 2,
+   "process_result": 3,
    "data_implication": 2
   },
   "hooks": {
@@ -42,7 +41,8 @@
    "commercial_contact": 2
   },
   "commercial_contact_share": "2/16 (12 %)",
-  "consecutive": "sin repetición consecutiva de arquetipo, hook_type, cta_type, célula ni formato"
+  "consecutive": "sin repetición consecutiva de arquetipo, hook_type, cta_type, célula ni formato",
+  "note": "Tras regenerar #4 (MKT 01-12-2026) el mes queda con 7 arquetipos distintos y sin evidence_learning: ese arquetipo exige un proyecto o caso nombrable y el único disponible era el de la Araucanía. Sigue sobre el mínimo de 6 y dentro del tope de 3 por arquetipo."
  },
  "posts": [
   {
@@ -118,23 +118,24 @@
    "cell": "INFRA PÚBLICA RESILIENTE",
    "knowledge_id": null,
    "auxiliary_ids": [
-    "SRC-007#C03",
-    "SRC-007#C01",
-    "SRC-007#C04"
+    "SRC-008#C04",
+    "SRC-008#C05",
+    "SRC-009#C01"
    ],
-   "topic_id": "TOP-030",
+   "topic_id": "TOP-037",
    "format": "CAROUSEL",
-   "theme": "Agua potable rural: antes de diseñar, diagnosticar lo físico, lo social y lo legal",
-   "archetype": "evidence_learning",
+   "theme": "¿Qué hace que una quebrada sea más propensa a generar aluviones?",
+   "archetype": "process_result",
    "hook_type": "process_step",
    "cta_type": "technical_conversation",
-   "pain_point": "una solución de agua rural que falla porque se diseñó sin entender el sistema, la comunidad ni la situación legal",
-   "main_claim": "metodología de diagnóstico físico, social y legal previa al diseño, con ingeniería de detalle y perforación de pozos",
+   "pain_point": "se protege una quebrada sin saber qué la hace propensa a generar un aluvión",
+   "main_claim": "evaluación de la susceptibilidad de generación de aluviones a partir de factores condicionantes del territorio",
    "flags": [
-    "capacidades de Aguas fuera de 2A.2: SRC-007#C01/C03 validadas por MKT 28-10-2026",
-    "caso nombrable (SRC-007#C04): convenio DGOP-DOH, Programa Infraestructura para el Buen Vivir, Región de la Araucanía — VERIFY de sensibilidad con MKT",
-    "Ley 21.094 y art. 37 NO se mencionan (DO_NOT_PUBLISH)",
-    "único caso nombrado del mes"
+    "REGENERADO (MKT 01-12-2026): «plantear otro contenido». Reemplaza el post de agua potable rural (TOP-030).",
+    "arquetipo cambia de evidence_learning a process_result: al salir el caso de la Araucanía el mes ya no tiene un proyecto nombrable para ese arquetipo",
+    "⛔ sin cifras de ponderación de factores (SRC-008#C08 es VERIFY)",
+    "tono educativo, no comercial; sin proyectos con nombre ni Manual de Quebradas (MKT 28-10-2026)",
+    "⚠ los extras de aluviones de noviembre siguen en revisión MKT: no repetir su ángulo (zonificación de la amenaza y ciclo de 5 etapas)"
    ]
   },
   {
@@ -493,6 +494,10 @@
   {
    "date": "2026-12-01",
    "decision": "Fotos: se pueden repetir fotos del Drive si es necesario; si no hay o no se pueden descargar, va placeholder."
+  },
+  {
+   "date": "2026-12-01",
+   "decision": "Ronda 1 sobre el workstation: 8 piezas con cambios (fotos, títulos fuera del círculo, #4 regenerado, video #6 más visual)."
   }
  ],
  "removed": [
@@ -527,6 +532,10 @@
   {
    "theme": "Aluviones (TOP-031, TOP-035 a TOP-037)",
    "reason": "cubierto por los extras de noviembre, en revisión MKT"
+  },
+  {
+   "theme": "Agua potable rural (TOP-030)",
+   "reason": "MKT 01-12-2026: «plantear otro contenido»; vuelve al banco de temas"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "status": "GRÁFICAS DRAFT — 16 piezas; 1 placeholder de foto (#9) y 4 fotos con bandera para MKT (#7, #11, #12, #15)",
+ "status": "GRÁFICAS DRAFT v2 — ronda MKT 1 aplicada (01-12-2026); 2 placeholders de foto (#9 resuelto por MKT, quedan #12) y 5 piezas con bandera",
  "note": "Fotos de la librería de Drive de IDIEM, descargadas el 01-12-2026 y reducidas a 1600 px de lado mayor. Cinco no estaban registradas en config/photo_library/photo_manifest.csv y hay que incorporarlas. El anillo rojo (side) va al lado contrario del sujeto y se ajusta en la ronda MKT.",
  "photo_dir": "design_system/assets/month_2027-01",
  "posts": {
@@ -15,11 +15,15 @@
    },
    "side": "right",
    "svc": "Integridad de obra civil",
-   "msg": "Lo que está abajo<br>también se inspecciona.",
-   "base": "Fundaciones, muros y túneles · <b>gestión de vulnerabilidad e integridad estructural</b>",
+   "msg": "Lo que no se ve<br>también se revisa.",
+   "base": "Fundaciones, muros y túneles · <b>vulnerabilidad e integridad</b>",
    "flag": "VERIFY: alcance de KB-IOM-048/051 (USE_AUDITED_CORRECTION) aplicado a obra civil. Foto reasignada el 01-12-2026: inspección sobre un muro de hormigón, que es el objeto real del servicio.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 1: el título se salía del círculo rojo. Mensaje acortado a «Lo que no se ve / también se revisa.» y bajada acortada para que no corte en dos líneas."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -99,59 +103,63 @@
    "photo": {
     "file": "p04.jpg",
     "source": "library",
-    "id": "PHO-0101",
-    "detalle": "equipo de sondaje y prospección en terreno",
-    "drive": "https://drive.google.com/file/d/1IIuO-dExwVUZ58DJQYqM-7-taQrsVZnM/view",
-    "pos": "55% 50%"
+    "id": "contension2",
+    "detalle": "obra de contención en una quebrada de montaña, con profesionales IDIEM (aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1y50USNfjC3O9NzDFdat6OP8VmwVJ6ZbB/view",
+    "pos": "50% 45%"
    },
    "carousel": {
     "portada": {
-     "kicker": "AGUA POTABLE RURAL",
-     "title": "Antes de diseñar, <span class=\"c2rt\">diagnosticar</span>"
+     "kicker": "SUSCEPTIBILIDAD ALUVIONAL",
+     "title": "Las quebradas no<br>responden <span class=\"c2rt\">igual</span>"
     },
     "intermedias": [
      {
+      "icon": "mountain",
+      "title": "Geología y <span class=\"c2rb\">geotecnia</span>",
+      "body": "Qué unidad geológica hay y cómo es el suelo o la roca. De ahí sale cuánto material está disponible para ser arrastrado."
+     },
+     {
+      "icon": "route",
+      "title": "Pendientes y <span class=\"c2rb\">drenaje</span>",
+      "body": "La forma de la quebrada y su red de drenaje definen por dónde y con qué energía puede bajar el flujo."
+     },
+     {
       "icon": "droplets",
-      "title": "Diagnóstico <span class=\"c2rb\">físico</span>",
-      "body": "Se evalúa la infraestructura de suministro existente y la fuente: qué hay construido, en qué estado y cuánta agua puede entregar de verdad."
+      "title": "Vegetación y <span class=\"c2rb\">nieve</span>",
+      "body": "La cobertura vegetal retiene material; la nieve acumulada y las vertientes cambian cuánta agua entra al sistema."
      },
      {
-      "icon": "users",
-      "title": "Diagnóstico <span class=\"c2rb\">social</span>",
-      "body": "Quién opera el sistema y cómo lo hace. Una solución que la comunidad no puede sostener en el tiempo deja de funcionar, aunque esté bien diseñada."
-     },
-     {
-      "icon": "file-check",
-      "title": "Diagnóstico <span class=\"c2rb\">legal</span>",
-      "body": "La situación de los derechos de agua y de los permisos. Resolverlo antes evita que el proyecto quede detenido cuando ya está diseñado."
-     },
-     {
-      "icon": "ruler",
-      "title": "Alternativas e <span class=\"c2rb\">ingeniería</span>",
-      "body": "Con el diagnóstico en mano se analizan alternativas y se desarrolla la ingeniería de detalle, incluida la perforación de pozos con prueba de bombeo."
+      "icon": "history",
+      "title": "Intervención y <span class=\"c2rb\">antecedentes</span>",
+      "body": "Lo que se construyó en la quebrada y lo que ya ocurrió ahí antes. El historial de eventos es parte del diagnóstico."
      }
     ],
     "cierre": {
-     "bajada": "En IDIEM aplicamos esta metodología en el Programa Infraestructura para el Buen Vivir, en convenio con la DGOP-DOH, para postas y escuelas rurales de la Región de la Araucanía."
+     "bajada": "En IDIEM evaluamos la susceptibilidad de generación de aluviones dentro de los estudios básicos y de terreno de la gestión del riesgo aluvional."
     }
    },
    "created": "01-12-2026",
    "hist": [
     {
      "date": "01-12-2026",
+     "summary": "Ronda MKT 1: «plantear otro contenido». Post regenerado — de agua potable rural (TOP-030) a susceptibilidad aluvional de quebradas (TOP-037), con carrusel y copy nuevos. Arquetipo pasa de evidence_learning a process_result."
+    },
+    {
+     "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
    ],
-   "flag": "VERIFY: sensibilidad de nombrar el convenio DGOP-DOH, el Programa Infraestructura para el Buen Vivir y la Región de la Araucanía (SRC-007#C04). Único caso nombrado del mes."
+   "flag": "VERIFY: tema regenerado a petición de MKT (TOP-037). Sin cifras de ponderación (SRC-008#C08) y sin repetir el ángulo de los extras de aluviones de noviembre."
   },
   "5": {
    "photo": {
     "file": "p05.jpg",
     "source": "library",
-    "id": "PHO-0004",
-    "detalle": "profesional IDIEM preparando una probeta de acero en laboratorio",
-    "drive": "https://drive.google.com/file/d/1Su4l3LAFhtr7S1OQ0SN8QQVjPBUd1K7g/view",
-    "pos": "68% 50%"
+    "id": "profesionales_idiem_edificio_terremoto",
+    "detalle": "profesionales IDIEM evaluando una edificación dañada (aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1r5sGck9HudtK3OhMTu1j3P4wOcrsKZW4/view",
+    "pos": "50% 45%"
    },
    "side": "right",
    "svc": "Peritaje de fallas",
@@ -159,6 +167,10 @@
    "base": "Elementos mecánicos · <b>peritajes de fallas estructurales y mecánicas</b>",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 1: foto cambiada a profesionales_idiem_edificio_terremoto y encuadre adaptado."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -183,23 +195,23 @@
     "intermedias": [
      {
       "icon": "search",
-      "title": "Por <span class=\"c2rb\">muestreo</span>",
-      "body": "La inspección sigue un plan: qué uniones se revisan, con qué técnica y con qué criterio de aceptación."
+      "title": "Una <span class=\"c2rb\">muestra</span>",
+      "body": "No se revisan todas las uniones: se revisa una muestra definida por el plan de inspección."
+     },
+     {
+      "icon": "clipboard-check",
+      "title": "El <span class=\"c2rb\">plan</span>",
+      "body": "Qué uniones, con qué técnica y con qué criterio de aceptación."
      },
      {
       "icon": "layers",
-      "title": "Visual y <span class=\"c2rb\">superficial</span>",
-      "body": "La primera capa: lo que puede detectarse desde fuera del cordón de soldadura."
-     },
-     {
-      "icon": "gauge",
-      "title": "Defectos <span class=\"c2rb\">internos</span>",
-      "body": "La segunda capa: lo que la superficie no muestra y solo aparece con ensayos no destructivos."
+      "title": "Dos <span class=\"c2rb\">capas</span>",
+      "body": "Primero lo que se ve en la superficie; después lo que solo aparece por dentro."
      },
      {
       "icon": "circle-check",
-      "title": "Procedimiento y <span class=\"c2rb\">soldador</span>",
-      "body": "Eso sí se califica, uno a uno. No se califica la soldadura: se califica quién la ejecuta y cómo."
+      "title": "Se <span class=\"c2rb\">califica</span>",
+      "body": "El procedimiento de soldadura y el soldador que lo ejecuta. La soldadura, no."
      }
     ],
     "cierre": {
@@ -208,11 +220,15 @@
    },
    "video_plan": {
     "tool": "Remotion (repo jequinones87/motion-graphics-ia) — formato vertical 9:16, que la skill de carrusel no cubre",
-    "state": "GUION + STORYBOARD — se anima tras la aprobación de MKT (primer video vertical)",
-    "seconds": 26
+    "state": "GUION + STORYBOARD v2 — ronda MKT 01-12-2026 aplicada (más visual, cortes de 2–3 s, menos texto)",
+    "seconds": 22
    },
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 1: la foto de fondo venía rotada 90°, se enderezó. Guion del video rehecho: más visual y dinámico, cortes de 2–3 s y texto reducido a etiquetas."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -224,18 +240,22 @@
    "photo": {
     "file": "p07.jpg",
     "source": "library",
-    "id": "interior_hospital_sotero_del_rio",
-    "detalle": "interior de recinto clínico: box con camilla y paneles de gases (aún no registrada en photo_manifest)",
-    "drive": "https://drive.google.com/file/d/1cWlJchsCjNOBtgHjH8sWNZL8TfT99Fvi/view",
-    "pos": "55% 50%"
+    "id": "hospital_el_salvador",
+    "detalle": "hospital El Salvador (foto elegida por MKT; aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1DQe04CzlIoaoTPF5h5I3XOAOPsSrchPp/view",
+    "pos": "50% 50%"
    },
    "side": "left",
    "svc": "Coordinación de especialidades",
-   "msg": "Un recinto,<br>todas las especialidades.",
+   "msg": "Un recinto,<br>todas las redes.",
    "base": "Recintos críticos de hospital · <b>análisis de constructibilidad</b>",
-   "flag": "VERIFY: la foto es el interior de un recinto clínico con nombre (Sótero del Río). MKT confirma la sensibilidad o se reemplaza por una genérica.",
+   "flag": "VERIFY: la foto hospital_el_salvador.jpg del Drive mide 653×431 y se amplía 2,5× para la pieza; se ve blanda. Pedir una versión en mayor resolución.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 1: el título se salía del círculo rojo (acortado a «Un recinto, / todas las redes.») y foto cambiada a hospital_el_salvador.jpg."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -246,9 +266,9 @@
    "photo": {
     "file": "p08.jpg",
     "source": "library",
-    "id": "PHO-0019",
-    "detalle": "diagnóstico sobre una estructura de hormigón existente en faena minera",
-    "drive": "https://drive.google.com/file/d/1dr7RHXxO4HrVaBy4xOB8d0nS-xKuMYwU/view",
+    "id": "estructuras_peritajes_domo_mineria_dron",
+    "detalle": "domo minero levantado con dron (foto elegida por MKT)",
+    "drive": "https://drive.google.com/file/d/14Ad1dRP_Dfipr-C88kGtBVJL24KDdMOS/view",
     "pos": "50% 50%"
    },
    "carousel": {
@@ -286,6 +306,10 @@
    "hist": [
     {
      "date": "01-12-2026",
+     "summary": "Ronda MKT 1: foto cambiada a estructuras_peritajes_domo_mineria_dron."
+    },
+    {
+     "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
    ]
@@ -294,18 +318,22 @@
    "photo": {
     "file": "p09.jpg",
     "source": "library",
-    "id": "PLACEHOLDER",
-    "detalle": "⛔ FOTO PENDIENTE: no hay ninguna foto de agua subterránea en el Drive de IDIEM",
-    "drive": "pendiente de entrega por MKT",
+    "id": "aluvion2",
+    "detalle": "quebrada tras un evento aluvional (foto elegida por MKT)",
+    "drive": "https://drive.google.com/file/d/1DulVkxbr-wRp24KzqPGu6kpABW6PIL-D/view",
     "pos": "50% 50%"
    },
    "side": "right",
    "svc": "Estudios hidrogeológicos",
-   "msg": "Saber cuánta agua hay<br>antes de perforar.",
+   "msg": "Cuánta agua hay<br>antes de perforar.",
    "base": "Agua subterránea · <b>estudios hidrogeológicos y modelación</b>",
-   "flag": "VERIFY: foto pendiente. Búsqueda completa del Drive el 01-12-2026 — no existe ninguna foto de agua subterránea, río ni cuenca.",
+   "flag": "VERIFY: la foto elegida por MKT es un aluvión y el copy es de agua subterránea. Confirmar la combinación o cambiar el contenido del post.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 1: el título se salía del círculo rojo (acortado a «Cuánta agua hay / antes de perforar.») y foto cambiada a aluvion2."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -364,18 +392,22 @@
    "photo": {
     "file": "p11.jpg",
     "source": "library",
-    "id": "PHO-0098",
-    "detalle": "equipo de ensayo del laboratorio de rocas y geotecnia",
-    "drive": "https://drive.google.com/file/d/1XVR_E9H7G9wKAj_k_KN_W6c_uHK3HlrC/view",
+    "id": "PHO-0101",
+    "detalle": "equipo de sondaje y prospección geotécnica en terreno (foto elegida por MKT)",
+    "drive": "https://drive.google.com/file/d/1IIuO-dExwVUZ58DJQYqM-7-taQrsVZnM/view",
     "pos": "55% 50%"
    },
    "side": "left",
    "svc": "Mecánica de rocas",
    "msg": "Diseñar con la roca<br>que hay.",
    "base": "Industria minera · <b>ensayos de mecánica de rocas</b>",
-   "flag": "VERIFY: foto repetida. El mismo equipo de laboratorio se usó en oct #6 y no hay otra foto de mecánica de rocas en el Drive.",
+   "flag": "VERIFY: foto cambiada por MKT a sondaje y prospección geotécnica; ya no se repite la de oct #6.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 1: foto cambiada a Sonda_Prospecciones_Geotecnicas."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -386,10 +418,10 @@
    "photo": {
     "file": "p12.jpg",
     "source": "library",
-    "id": "contension2",
-    "detalle": "obra de contención en una quebrada de montaña, con profesionales IDIEM (aún no registrada en photo_manifest)",
-    "drive": "https://drive.google.com/file/d/1y50USNfjC3O9NzDFdat6OP8VmwVJ6ZbB/view",
-    "pos": "50% 45%"
+    "id": "PLACEHOLDER",
+    "detalle": "⛔ FOTO PENDIENTE: la foto de la quebrada pasó al post #4; no hay foto de cuenca en el Drive",
+    "drive": "pendiente de entrega por MKT",
+    "pos": "50% 50%"
    },
    "carousel": {
     "portada": {
@@ -427,9 +459,13 @@
     "state": "GUION + STORYBOARD — se anima tras la aprobación de MKT; variar la gramática visual respecto de dic #4",
     "seconds": 24
    },
-   "flag": "VERIFY: primer video gráfico con mapa de la grilla mensual (aprobación MKT); cifras SRC-007#C16 solo con vigencia confirmada; foto de reemplazo de 1341×757 y de otro tema (mitigación aluvional).",
+   "flag": "VERIFY: foto pendiente. La quebrada pasó al post #4 y no hay foto de cuenca en el Drive. El video es gráfico con mapa animado, así que la portada puede ser un cuadro del propio video.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 1: su foto de quebrada pasó al post #4; vuelve a placeholder."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."

@@ -313,6 +313,22 @@ programado al 19-10-2026).
 
 ## Bitácora de correcciones
 
+- **2026-12-01** — **Ronda MKT 1 de enero 2027** (8 piezas). Aprendizajes que aplican a los meses siguientes:
+  - **El mensaje de la pieza estática debe caber dentro del círculo rojo:** en la práctica, líneas de
+    **máximo ~19 caracteres**. «también se inspecciona.» (23) y «todas las especialidades.» (25) se salían.
+    La bajada también corta en dos líneas pasados ~62 caracteres.
+  - Fotos pedidas por MKT: #5 `profesionales_idiem_edificio_terremoto`, #7 `hospital_el_salvador.jpg`,
+    #8 `estructuras_peritajes_domo_mineria_dron`, #9 `aluvion2`, #11 `Sonda_Prospecciones_Geotecnicas`.
+  - **Revisar la orientación de la foto antes de usarla:** `generica_idiem_vigas_acero` venía rotada 90°
+    y sin EXIF de orientación, así que nada la corregía sola.
+  - **`hospital_el_salvador.jpg` mide 653×431**: insuficiente para una pieza de 1080×1080 (se amplía 2,5×).
+    El problema de las fotos del Drive no es solo que pesen de más: varias pesan de menos.
+  - #4 regenerado por pedido de MKT («plantear otro contenido»): de agua potable rural a susceptibilidad
+    aluvional de quebradas. Al salir el único caso nombrable del mes, el arquetipo `evidence_learning`
+    se queda sin sustento y el mes pasa a 7 arquetipos distintos.
+  - Video #6: MKT pide «muy visual y dinámico, explicativo y fácil de entender» → cortes de 2–3 s,
+    el objeto como protagonista y el texto reducido a etiquetas.
+
 - **2026-12-01** — Enero 2027 en DRAFT: 16 posts (8 estáticos, 6 carruseles, 2 videos Remotion),
   células IOM 5 · IPR 4 · IHA 4 · LMD 3. Entra la línea de Aguas (SRC-007) a la grilla mensual.
   Workstation: https://claude.ai/artifact/1hPhqLUm4UgGDDPch598qL
