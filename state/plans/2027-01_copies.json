@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "status": "COPIES DRAFT — 16 posts; pendiente primera ronda MKT. Ningún post se programa con un VERIFY abierto.",
+ "status": "COPIES v3 — rondas MKT 1 y 2 aplicadas; los 2 videos están producidos. Ningún post se programa con un VERIFY abierto.",
  "note": "Largo de referencia 900 caracteres (objetivo 820-880), flexible desde el 19-10-2026. Los copies que superan 900 llevan motivo en length_override.",
  "copies": {
   "1": "🔧 En una faena la inspección suele subir: estructuras, soportes, equipos. Lo que está abajo casi nunca entra al recorrido.\n\nFundaciones, muros de contención y túneles sostienen al resto de la operación, pero su deterioro avanza donde nadie mira. Cuando el daño se vuelve visible, ya pasó por etapas que nadie registró.\n\nPor eso la obra civil se evalúa como parte del programa de integridad y no como un anexo: con un criterio de inspección propio, acorde a cómo se comporta un elemento enterrado o de contención. 🧱\n\nEn #IDIEM aplicamos gestión de vulnerabilidad e integridad estructural a la infraestructura de obra civil de la operación minera: fundaciones, muros y túneles.\n\n¿Cuándo entró por última vez la obra civil a tu plan de inspección?\n\n#IDIEM #Minería #IntegridadEstructural #Geotecnia #ObrasCiviles",
@@ -211,8 +211,8 @@
  "videos": {
   "6": {
    "tool": "Remotion (repo jequinones87/motion-graphics-ia) — formato vertical, uso que la skill de carrusel no cubre",
-   "format": "1080×1920 (9:16) · ~22 s · cortes de 2–3 s · Montserrat incrustada · logo vectorial",
-   "status": "GUION DRAFT v2 — ronda MKT 01-12-2026: «muy visual y dinámico, explicativo y fácil de entender». Cortes más cortos, el cordón de soldadura como protagonista y el texto reducido a etiquetas.",
+   "format": "1080×1920 (9:16) · 26 s · 30 fps · Montserrat incrustada · logo vectorial · sin música",
+   "status": "VIDEO PRODUCIDO (01-12-2026) — Remotion, proyecto idiem-soldaduras. 1080×1920, 26 s, sin música. Primer video vertical: requiere aprobación de MKT.",
    "scenes": [
     {
      "t": "0–3 s",
@@ -276,8 +276,8 @@
   },
   "12": {
    "tool": "Remotion (repo jequinones87/motion-graphics-ia) — video gráfico con mapa, uso declarado del playbook",
-   "format": "1080×1080 · ~24 s · Montserrat incrustada · logo vectorial · sin música (opcional, requiere aprobación auditiva)",
-   "status": "GUION DRAFT — requiere aprobación de MKT. Diciembre #4 ya es un Remotion gráfico: variar la gramática visual (aquí manda el mapa, no la línea de tiempo)",
+   "format": "1080×1080 · 24 s · 30 fps · gráfica generada, sin foto de fondo · Montserrat incrustada · logo vectorial",
+   "status": "VIDEO PRODUCIDO (01-12-2026) — Remotion, proyecto idiem-cuenca. 1080×1080, 24 s, sin foto de fondo (pedido MKT), sin música.",
    "scenes": [
     {
      "t": "0–4 s",
@@ -354,16 +354,16 @@
   "#1 alcance de KB-IOM-048/051 (USE_AUDITED_CORRECTION) aplicado a obra civil — especialista IOM",
   "#4 tema regenerado (TOP-037): sin cifras de ponderación de factores (SRC-008#C08 VERIFY) y sin repetir el ángulo de los extras de aluviones de noviembre — MKT",
   "#5 alcance del peritaje de fallas en elementos mecánicos (KB-IOM-010, USE_AUDITED_CORRECTION) — especialista IOM",
-  "#6 primer video vertical 9:16: aprobación del formato antes de producir — MKT",
   "#7 foto de interior de recinto clínico con nombre (Sótero del Río): sensibilidad o reemplazo por una genérica — MKT",
   "#9 FOTO PENDIENTE: no hay ninguna foto de agua subterránea, río ni cuenca en el Drive — MKT",
   "#11 foto repetida del laboratorio de rocas usada en oct #6: confirmar o reemplazar — MKT",
-  "#12 primer video gráfico con mapa en la grilla mensual: aprobación del formato; vigencia de las cifras SRC-007#C16 si se usan en el cierre; foto de reemplazo en baja resolución y de otro tema — MKT",
   "#13 foco de I+D en hormigón (KB-IOM-025) y diferencia con oct #11 — especialista IOM",
   "#14 rol vigente de IDIEM en CES y LEED: el copy dice «acompañamos» — MKT",
   "#15 alcance de KB-IHA-003 (análisis de prefactibilidad de un reclamo) a alto nivel — MKT",
   "#7 la foto hospital_el_salvador.jpg del Drive mide 653×431 y se amplía 2,5× para la pieza de 1080×1080: se ve blanda. Pedir una versión en mayor resolución — MKT",
-  "#9 la foto aluvion2 es un aluvión y el copy es de agua subterránea: confirmar o cambiar el contenido del post — MKT"
+  "#9 la foto Estudio_hidrogeologico.jpg mide 1020×702 y se amplía 1,5× para la pieza — MKT",
+  "#6 primer video vertical 9:16 ya producido: aprobar el formato antes de repetirlo — MKT",
+  "#12 primer video gráfico con diagrama de cuenca ya producido: aprobar el formato. El diagrama es esquemático, no un mapa geográfico — MKT"
  ],
  "chars": {
   "1": 809,

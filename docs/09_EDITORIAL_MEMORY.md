@@ -313,6 +313,26 @@ programado al 19-10-2026).
 
 ## Bitácora de correcciones
 
+- **2026-12-01** — **Ronda MKT 2 de enero 2027** y producción de los dos videos Remotion:
+  - **Velo opcional en la Plantilla 01:** MKT pidió «un pequeño filtro negro atrás» en el #5, cuya foto
+    es clara y dejaba el mensaje sin contraste. Se agregó la opción `"dim": 0.0–0.6` a
+    `gen_month_ws.py → static_canvas`: es una **opción de la plantilla para cualquier post**, no una
+    variante de diseño de una pieza. Enero #5 usa 0,28.
+  - Foto de #9 cambiada a `Estudio_hidrogeologico.jpg`, que sí corresponde al copy (la de aluvión no).
+  - **Videos producidos con Remotion** (repo `motion-graphics-ia`, rama `claude/enero-2027-videos`):
+    `idiem-soldaduras` (vertical 1080×1920, 26 s) e `idiem-cuenca` (1080×1080, 24 s, **sin foto de
+    fondo** por pedido de MKT). Ambos reutilizan el andamiaje de `idiem-controversias`.
+  - **El repo de Remotion también tenía ramas sin fusionar:** `idiem-controversias` y `idiem-aluviones`
+    viven en `claude/charming-newton-hvt1kx`, no en la rama por defecto. Antes de partir un video nuevo,
+    revisar las ramas de ese repo igual que en el de contenidos.
+  - **`ffmpeg` no está suelto en el entorno cloud:** para sacar cuadros de QA usar
+    `npx remotion still <Composición> qa/fN.png --frame=N`, no `ffmpeg -ss`.
+  - QA visual del vertical: el primer render dejaba el gráfico persistente encima de las tarjetas del
+    cierre y mucho espacio muerto abajo. En 9:16 hay que revisar **choques entre capas persistentes y
+    escenas finales**, que en 1:1 no aparecen.
+  - Un diagrama animado que podría leerse como mapa (cuenca, territorio) se declara **esquemático** en
+    el README del proyecto y en la traza: no representa geografía real.
+
 - **2026-12-01** — **Ronda MKT 1 de enero 2027** (8 piezas). Aprendizajes que aplican a los meses siguientes:
   - **El mensaje de la pieza estática debe caber dentro del círculo rojo:** en la práctica, líneas de
     **máximo ~19 caracteres**. «también se inspecciona.» (23) y «todas las especialidades.» (25) se salían.

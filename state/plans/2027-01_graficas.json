@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "status": "GRÁFICAS DRAFT v2 — ronda MKT 1 aplicada (01-12-2026); 2 placeholders de foto (#9 resuelto por MKT, quedan #12) y 5 piezas con bandera",
+ "status": "GRÁFICAS v3 — rondas MKT 1 y 2 aplicadas (01-12-2026). Los 2 videos Remotion están producidos; 1 placeholder de foto (#12, ya no necesario) y 4 piezas con bandera.",
  "note": "Fotos de la librería de Drive de IDIEM, descargadas el 01-12-2026 y reducidas a 1600 px de lado mayor. Cinco no estaban registradas en config/photo_library/photo_manifest.csv y hay que incorporarlas. El anillo rojo (side) va al lado contrario del sujeto y se ajusta en la ronda MKT.",
  "photo_dir": "design_system/assets/month_2027-01",
  "posts": {
@@ -169,6 +169,10 @@
    "hist": [
     {
      "date": "01-12-2026",
+     "summary": "Ronda MKT 2: el mensaje perdía contraste sobre una foto clara. Se aplica el velo uniforme de la plantilla (dim 0,28)."
+    },
+    {
+     "date": "01-12-2026",
      "summary": "Ronda MKT 1: foto cambiada a profesionales_idiem_edificio_terremoto y encuadre adaptado."
     },
     {
@@ -176,7 +180,8 @@
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
    ],
-   "flag": "VERIFY: alcance del peritaje de fallas en elementos mecánicos (KB-IOM-010). Un post, un tema: sin inspección de estructuras de acero."
+   "flag": "VERIFY: alcance del peritaje de fallas en elementos mecánicos (KB-IOM-010). Un post, un tema: sin inspección de estructuras de acero.",
+   "dim": 0.28
   },
   "6": {
    "photo": {
@@ -218,13 +223,12 @@
      "bajada": "En IDIEM realizamos ensayos no destructivos en soldadura y calificación de procedimientos y soldadores para minería y maestranzas."
     }
    },
-   "video_plan": {
-    "tool": "Remotion (repo jequinones87/motion-graphics-ia) — formato vertical 9:16, que la skill de carrusel no cubre",
-    "state": "GUION + STORYBOARD v2 — ronda MKT 01-12-2026 aplicada (más visual, cortes de 2–3 s, menos texto)",
-    "seconds": 22
-   },
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 2: video producido con Remotion (vertical 1080×1920, 26 s). QA visual sobre cuadros renderizados; se corrigió que el cordón tapara las tarjetas del cierre."
+    },
     {
      "date": "01-12-2026",
      "summary": "Ronda MKT 1: la foto de fondo venía rotada 90°, se enderezó. Guion del video rehecho: más visual y dinámico, cortes de 2–3 s y texto reducido a etiquetas."
@@ -234,7 +238,14 @@
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
    ],
-   "flag": "VERIFY: primer video vertical 9:16, requiere aprobación de MKT antes de producir y antes de repetir el formato."
+   "flag": "VERIFY: primer video vertical 9:16, requiere aprobación de MKT antes de repetir el formato.",
+   "video": {
+    "file": "video/p06_soldaduras.mp4",
+    "published": "media/p06_soldaduras.mp4",
+    "seconds": 26.0,
+    "how": "motion graphics VERTICAL 1080×1920 con Remotion (repo <code>motion-graphics-ia</code>, proyecto <code>idiem-soldaduras</code>): el cordón de soldadura se dibuja punto a punto, de 12 uniones solo se encienden las 4 de la muestra, las dos capas de inspección entran una sobre otra y el cierre separa lo que sí se califica, procedimiento y soldador",
+    "music": "sin música (opcional; requiere aprobación auditiva de una persona)"
+   }
   },
   "7": {
    "photo": {
@@ -318,18 +329,22 @@
    "photo": {
     "file": "p09.jpg",
     "source": "library",
-    "id": "aluvion2",
-    "detalle": "quebrada tras un evento aluvional (foto elegida por MKT)",
-    "drive": "https://drive.google.com/file/d/1DulVkxbr-wRp24KzqPGu6kpABW6PIL-D/view",
-    "pos": "50% 50%"
+    "id": "Estudio_hidrogeologico",
+    "detalle": "estudio hidrogeológico en terreno (foto elegida por MKT; aún no registrada en photo_manifest)",
+    "drive": "https://drive.google.com/file/d/1iDEmakjG_YgllZNPumMgqIzi8-xLna7W/view",
+    "pos": "45% 62%"
    },
    "side": "right",
    "svc": "Estudios hidrogeológicos",
    "msg": "Cuánta agua hay<br>antes de perforar.",
    "base": "Agua subterránea · <b>estudios hidrogeológicos y modelación</b>",
-   "flag": "VERIFY: la foto elegida por MKT es un aluvión y el copy es de agua subterránea. Confirmar la combinación o cambiar el contenido del post.",
+   "flag": "VERIFY: la foto Estudio_hidrogeologico.jpg mide 1020×702 y se amplía 1,5× para la pieza de 1080×1080.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 2: foto cambiada a Estudio_hidrogeologico.jpg. Resuelve el desajuste anterior (la de aluvión no correspondía a un copy de agua subterránea)."
+    },
     {
      "date": "01-12-2026",
      "summary": "Ronda MKT 1: el título se salía del círculo rojo (acortado a «Cuánta agua hay / antes de perforar.») y foto cambiada a aluvion2."
@@ -454,14 +469,13 @@
      "bajada": "En IDIEM caracterizamos y modelamos recursos hídricos a escala de cuenca para organismos públicos."
     }
    },
-   "video_plan": {
-    "tool": "Remotion (repo jequinones87/motion-graphics-ia) — video gráfico con mapa, uso declarado del playbook",
-    "state": "GUION + STORYBOARD — se anima tras la aprobación de MKT; variar la gramática visual respecto de dic #4",
-    "seconds": 24
-   },
-   "flag": "VERIFY: foto pendiente. La quebrada pasó al post #4 y no hay foto de cuenca en el Drive. El video es gráfico con mapa animado, así que la portada puede ser un cuadro del propio video.",
+   "flag": "VERIFY: primer video gráfico con mapa de la grilla mensual, requiere aprobación de MKT. El diagrama de cuenca es esquemático, no un mapa geográfico. Proyectos y mandantes (Biobío y Magallanes, DGA 2026-2027) autorizados por MKT el 28-10-2026.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "01-12-2026",
+     "summary": "Ronda MKT 2: video producido con Remotion (1080×1080, 24 s), sin foto de fondo como pidió MKT. Ya no necesita foto: la portada sale del propio video."
+    },
     {
      "date": "01-12-2026",
      "summary": "Ronda MKT 1: su foto de quebrada pasó al post #4; vuelve a placeholder."
@@ -470,7 +484,14 @@
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
-   ]
+   ],
+   "video": {
+    "file": "video/p12_cuenca.mp4",
+    "published": "media/p12_cuenca.mp4",
+    "seconds": 24.0,
+    "how": "motion graphics 1080×1080 con Remotion (proyecto <code>idiem-cuenca</code>), <b>sin foto de fondo</b> por pedido de MKT: desde el punto rojo de una obra se dibuja la red de drenaje y el contorno de la cuenca que la contiene, entran las cuatro preguntas de escala de cuenca y cierra con las dos cuencas en estudio para la DGA. El esquema es un diagrama, no un mapa geográfico",
+    "music": "sin música (opcional; requiere aprobación auditiva de una persona)"
+   }
   },
   "13": {
    "photo": {

@@ -117,9 +117,13 @@ def _icon(name: str) -> str:
 def static_canvas(g: dict, uri: str) -> str:
     pos = g["photo"].get("pos", "50% 45%")
     side = " circ-right" if g.get("side") == "right" else ""
+    # Velo uniforme opcional sobre la foto, para fotos claras donde el mensaje pierde contraste.
+    dim = float(g.get("dim") or 0)
+    dim_div = (f'<div class="dimlayer" style="background:rgba(0,0,0,{dim:.2f})"></div>'
+               if dim > 0 else "")
     return f'''<div class="canvas{side}" data-finish="photo">
   <div class="photo" style="background-image:url('{uri}');background-position:{pos}"></div>
-  <div class="legibility"></div>
+  <div class="legibility"></div>{dim_div}
   <img class="slogan" src="{SLOGAN}" alt="Elige bien. Elige idiem.">
   <img class="logo" src="{LOGO}" alt="Logo IDIEM">
   <div class="circle-wrap">
@@ -178,6 +182,11 @@ def special_canvas(g: dict, uri: str) -> str:
 
 EXTRA_CSS = r'''
 .fpkick{letter-spacing:.14em}
+/* Velo uniforme opcional de la Plantilla 01, para fotos claras en las que el mensaje
+   del círculo pierde contraste (pedido MKT 01-12-2026 sobre el post #5 de enero).
+   Es una opción de la plantilla disponible para cualquier post (`"dim": 0.0-0.6`),
+   no una variante de diseño de una pieza. */
+.canvas .dimlayer{position:absolute;inset:0;z-index:1;pointer-events:none}
 '''
 
 
