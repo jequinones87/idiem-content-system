@@ -1,6 +1,11 @@
 # Enero 2027 — Estructura de contenidos (PROPUESTA v1, para revisión MKT)
 
-**Estado:** PROPUESTA — no redactar copy hasta que MKT apruebe esta tabla.
+> ⛔ **INVALIDADA (2026-12-01).** Esta v1 se armó sin ver el trabajo de 4 ramas sin fusionar
+> (diciembre 2026, extras de noviembre, playbook de producción y la línea nueva de Aguas).
+> Tras fusionarlas, 12 de los 16 posts chocan con diciembre o están bloqueados. **No usar.**
+> Se reemplaza por la v2. Detalle del choque al final del archivo.
+
+**Estado:** INVALIDADA — reemplazada por la v2.
 **Total:** 16 posts (4 por semana; nueva cadencia permanente desde enero 2027).
 **Formatos:** 8 estáticos · 6 carruseles · 2 videos Remotion.
 **Comparado contra:** `content/archive/2026-10.json` y `2026-11.json`.
@@ -107,3 +112,48 @@ Para producirlos hay que adjuntar el repo `jequinones87/motion-graphics-ia` (no 
 3. ¿Hay webinar o evento en enero? Habilitaría `cta_type: event` y cambiaría la grilla.
 4. Mezcla de células IOM 6 / IPR 4 / LMD 3 / IHA 3.
 5. Ajuste de límites de diversidad (sección arriba).
+
+
+---
+
+## ⛔ Por qué esta v1 quedó invalidada (2026-12-01)
+
+No se corrió `PYTHONPATH=src python -m idiem.preflight` (paso 0 obligatorio de
+`docs/14_PLAYBOOK_PRODUCCION.md`), así que se planificó sin ver 4 ramas con trabajo no integrado:
+`charming-newton-hvt1kx` (diciembre + extras de noviembre + playbook + registro + preflight),
+`loving-brahmagupta-xryptv` (rondas MKT de Navidad/Año Nuevo), `sleepy-fermi-1jpnl9` (pendón
+aluviones). Ya están fusionadas en `claude/gallant-lamport-tb211r` y el preflight queda limpio.
+
+Choque con diciembre 2026 (`state/plans/2026-12_asignacion.json`):
+
+| # v1 | Tema | Estado | Motivo |
+|---|---|---|---|
+| 1 | Criticidad / análisis de riesgo | riesgo alto | misma familia SRC-001 que dic #2, a 1 mes |
+| 2 | Panel Técnico de Concesiones | choque | dic #4 usó KB-IPR-006 (video Remotion); KB-IPR-007 estaba en respaldo con vigencia por verificar |
+| 3 | Mecánica de rocas | riesgo alto | geotecnia/rocas en oct #3, oct #6 y dic #13 |
+| 4 | Elementos no estructurales (TOP-001) | choque | dic #1 |
+| 5 | Tres niveles de riesgo de incendio (TOP-018) | choque | dic #2 |
+| 6 | CES / LEED (KB-IPR-009) | sobrevive | nunca usado |
+| 7 | Curva P-F (TOP-020, video Remotion) | choque | dic #8; además dic #4 ya es video gráfico Remotion |
+| 8 | Laboratorio en obra digital (KB-LMD-002/003) | riesgo alto | subtema en nov #2 (2 meses) y sep #4 |
+| 9 | Ingeniería de rehabilitación | sobrevive | nunca usado |
+| 10 | Hospitales que envejecen (TOP-003) | choque | dic #12 |
+| 11 | Puente Viejo Cautín | bloqueado | diciembre lo removió: evidencia 2A.2 mínima, EXPERT_INPUT_REQUIRED |
+| 12 | Vibraciones de equipo rotativo (KB-IOM-056) | riesgo alto | dic #8 (KB-IOM-023 incluye vibraciones) y sep #10 mismo kid |
+| 13 | END soldaduras | sobrevive con aviso | KB-LMD-020 se usó en sep #12 (4 meses); KB-LMD-016/018/019 sin usar |
+| 14 | Salas eléctricas de hospital (TOP-028) | riesgo alto | dic #7 es eléctrico hospitalario (RIC) |
+| 15 | Acústica minera | choque | dic #6 usó KB-IOM-064 (+ KB-IOM-005, KB-IOM-022) |
+| 16 | Contractual obra pública (KB-IPR-013) | riesgo | dic #4 fue controversias contractuales, a 1 mes |
+
+Material que la v1 no contemplaba y que sí sirve para enero:
+
+- **Línea nueva de Aguas (IPR)**, fuentes SRC-007/008/009 validadas por MKT: TOP-030 (agua potable
+  rural), TOP-032 (hidrogeología y modelación), TOP-033 (planificación por cuenca), TOP-037
+  (quebradas propensas). TOP-031/035/036 ya se usaron en los extras de aluviones de noviembre.
+- Banco IHA sin usar: TOP-004, 005, 006, 008, 010, 011, 013, 014, 017, 023, 024, 025, 026, 027.
+  Los marcados «cercano a nov #4» quedan admisibles en enero (se cumplen los 2 meses).
+- Regla de marca permanente (MKT 16-11-2026): **IDIEM no es empresa de ingeniería, sino de ensayos,
+  laboratorios de estructuras y materiales; IDIEM no construye.** Excepción (17-11): los nombres de
+  servicio de 2A.2 que contienen «ingeniería» se mantienen.
+- `docs/14_PLAYBOOK_PRODUCCION.md` + `config/production_registry.json` + `idiem.preflight`: métodos
+  vigentes por formato y paso 0 obligatorio antes de producir.
