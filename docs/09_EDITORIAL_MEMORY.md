@@ -313,6 +313,25 @@ programado al 19-10-2026).
 
 ## Bitácora de correcciones
 
+- **2026-12-01** — **16 posts al mes (4 semanales), regla permanente desde enero 2027** (pedido del usuario).
+  Límites de `config/editorial_diversity.json` prorrateados y aprobados: `max_posts_per_archetype` 2 → **3**,
+  `max_posts_per_cta_type` 3 → **4** (`max_posts_per_hook_type` queda en 3), `month_target_posts` 12 → **16**;
+  `config/planner.json`: `default_target_count` 12 → **16** y `cadence_per_week` → **"4"**. Motivo: con 16 posts
+  los topes de 12 eran infactibles — solo 5 `cta_type` son usables sin evento ni recurso descargable (5 × 3 = 15 < 16)
+  y `evidence_learning` está acotado a 1 por mes por la regla de un solo caso nombrado.
+- **2026-12-01** — Decisiones MKT para enero 2027: diciembre se toma como cerrado para recencia (solo Navidad
+  y Año Nuevo siguen abiertos); **LMD se repite cambiando foco, tono y estilo** respecto de oct/nov manteniendo
+  su proporción (3 de 16); **la línea de Aguas (SRC-007) entra a la grilla mensual**, ya no como extras.
+- **2026-12-01** — **Lección de proceso:** la estructura v1 de enero se propuso sin correr
+  `PYTHONPATH=src python -m idiem.preflight` (paso 0 de `docs/14_PLAYBOOK_PRODUCCION.md`), así que se planificó
+  sin ver 4 ramas no integradas (diciembre completo, extras de noviembre, el propio playbook, el registro de
+  producción y la línea de Aguas). Resultado: 6 choques directos con diciembre, 5 de riesgo alto y 1 bloqueado
+  sobre 16 posts. Es el **mismo error del 28-10 con los extras de aluviones**. El preflight no es opcional ni
+  para planificar: se corre **antes** de proponer temas, no solo antes de producir.
+- **2026-12-01** — Fotos de salud agotadas: tras diciembre quedan solo `PHO-0058` y `PHO-0085` (genéricas) fuera
+  de cooldown. `PHO-0067` (nov) y `PHO-0082`, `PHO-0053`, `PHO-0083`, la foto MKT de edificio de salud y
+  `hospital_chiloe` (dic) están en cooldown de 3 meses. Un mes con 4 posts IHA necesita fotos nuevas del Drive.
+
 - **2026-08-24** — Post 1 → foto acuerdo/ejecutivos; post 3 → foto pixelada cambiada
   (casco+tablet); post 9 → hospital distinto; post 11 → edificio en construcción.
 - **2026-08-28** — Ronda MKT (Kike):
