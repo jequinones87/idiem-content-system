@@ -1,8 +1,8 @@
 {
   "_comment": "Configuracion EXTERNA del planner mensual (roadmap FASE B; CLAUDE.md regla 11). Pesos y cadencia son configurables y el equipo puede ajustarlos sin tocar codigo. Referencias: docs/01_SCOPE_AND_PRINCIPLES.md.",
   "version": "2A.2",
-  "default_target_count": 12,
-  "cadence_per_week": "2-3",
+  "default_target_count": 16,
+  "cadence_per_week": "4",
   "cell_weights": {
     "INFRA CRÍTICA TRANSPORTE": 6,
     "INFRA HOSPITALARIA Y ASISTENCIAL": 6,

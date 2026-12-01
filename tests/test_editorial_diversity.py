@@ -35,11 +35,17 @@ def test_contact_is_not_default_cta():
     assert not any(c.get("default") for c in div["cta_types"])
 
 
-def test_limits_force_real_diversity_in_a_12_post_month():
-    lim = _div()["limits_per_month"]
-    # Con 12 posts, el máximo por arquetipo obliga a usar >= 6 arquetipos.
-    assert lim["max_posts_per_archetype"] * lim["min_distinct_archetypes"] >= 12
+def test_limits_force_real_diversity_in_the_month_target():
+    div = _div()
+    lim = div["limits_per_month"]
+    target = div["month_target_posts"]
+    # El tope por arquetipo tiene que dejar armar el mes completo...
+    assert lim["max_posts_per_archetype"] * lim["min_distinct_archetypes"] >= target
+    # ...y a la vez obligar a usar al menos min_distinct_archetypes arquetipos.
+    assert lim["max_posts_per_archetype"] * (lim["min_distinct_archetypes"] - 1) < target
     assert lim["max_posts_per_cta_type"] < 9, "octubre tuvo 9/12 contact: el límite debe impedirlo"
+    # Ningún cta_type puede llevarse más de un tercio del mes.
+    assert lim["max_posts_per_cta_type"] <= target / 3
 
 
 def test_fingerprint_separates_hook_from_pain_point():

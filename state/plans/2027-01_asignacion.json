@@ -1,0 +1,541 @@
+{
+ "month": "2027-01",
+ "status": "PROPUESTA v2 — estructura aprobada por el usuario el 2026-12-01; copies en DRAFT, pendiente ronda MKT",
+ "rebalance_note": "16 posts (4 semanales, regla permanente desde enero 2027). Minería 5 · Pública 4 · Salud 4 · Lab 3. INFRA CRÍTICA TRANSPORTE sigue CONTENT_GAP. La línea de Aguas (SRC-007) entra a la grilla mensual por decisión MKT del 01-12-2026; Lab Minero Digital repite temas de oct/nov con foco, tono y formato nuevos.",
+ "inputs_reviewed": [
+  "state/plans/2026-12_asignacion.json + _copies.json + _graficas.json (aprobado y programado salvo Navidad y Año Nuevo)",
+  "content/archive/2026-11.json, 2026-10.json, 2026-09.json",
+  "state/plans/2026-11_extras_aluviones_*, 2026-11_curso_aice_*, 2026-11_congreso_hormigon_*, 2026-11_seminario_nch430_*",
+  "config/topic_bank/expert_sources.json (SRC-001..009, TOP-001..037)",
+  "config/efemerides.json (sin fechas en enero)",
+  "docs/09_EDITORIAL_MEMORY.md (checklist ✅ y bitácora al 01-12-2026)",
+  "docs/14_PLAYBOOK_PRODUCCION.md + idiem.preflight (limpio)"
+ ],
+ "diversity_check": {
+  "basis": "16 posts; límites prorrateados y aprobados el 01-12-2026 (archetype ≤3, hook ≤3, cta ≤4)",
+  "errors": [],
+  "distinct_archetypes": 7,
+  "archetypes": {
+   "risk_prevention": 2,
+   "problem_impact_capability": 2,
+   "technical_question": 2,
+   "project_challenge": 2,
+   "capability_application": 3,
+   "process_result": 3,
+   "data_implication": 2
+  },
+  "hooks": {
+   "scenario": 3,
+   "contrast": 3,
+   "question": 2,
+   "process_step": 2,
+   "insight": 3,
+   "technical_claim": 2,
+   "data_point": 1
+  },
+  "ctas": {
+   "knowledge": 3,
+   "deep_dive": 4,
+   "service_discovery": 4,
+   "technical_conversation": 3,
+   "commercial_contact": 2
+  },
+  "commercial_contact_share": "2/16 (12 %)",
+  "consecutive": "sin repetición consecutiva de arquetipo, hook_type, cta_type, célula ni formato",
+  "note": "Tras regenerar #4 (MKT 01-12-2026) el mes queda con 7 arquetipos distintos y sin evidence_learning: ese arquetipo exige un proyecto o caso nombrable y el único disponible era el de la Araucanía. Sigue sobre el mínimo de 6 y dentro del tope de 3 por arquetipo."
+ },
+ "posts": [
+  {
+   "seq": 1,
+   "date": "2027-01-04",
+   "cell": "INFRA OPERACIÓN MINERA",
+   "knowledge_id": "KB-IOM-048",
+   "auxiliary_ids": [
+    "KB-IOM-051"
+   ],
+   "topic_id": null,
+   "format": "STATIC",
+   "theme": "La obra civil que no se ve: integridad de fundaciones, muros y túneles",
+   "archetype": "risk_prevention",
+   "hook_type": "scenario",
+   "cta_type": "knowledge",
+   "pain_point": "la obra civil enterrada es la que menos se inspecciona y la que sostiene todo lo demás",
+   "main_claim": "gestión de vulnerabilidad e integridad estructural aplicada a fundaciones, muros y túneles",
+   "flags": [
+    "USE_AUDITED_CORRECTION: alcance a alto nivel, sin detallar ensayos",
+    "mismo programa que nov #3 (torres) y dic #3 (equipos estáticos): otro tipo de activo, no repetir la formulación del programa",
+    "VERIFY: confirmar alcance con especialista IOM"
+   ]
+  },
+  {
+   "seq": 2,
+   "date": "2027-01-05",
+   "cell": "INFRA HOSPITALARIA Y ASISTENCIAL",
+   "knowledge_id": null,
+   "auxiliary_ids": [
+    "SRC-005#C11",
+    "SRC-002#C10"
+   ],
+   "topic_id": "TOP-017",
+   "format": "CAROUSEL",
+   "theme": "Quién decide qué en una obra hospitalaria: mandante, proyectista y constructora",
+   "archetype": "problem_impact_capability",
+   "hook_type": "contrast",
+   "cta_type": "deep_dive",
+   "pain_point": "el reproceso aparece cuando una decisión cruza etapas sin responsable",
+   "main_claim": "hoja de ruta de mitigación por fases con coordinación BIM/MEP",
+   "flags": [
+    "capacidad desde SRC-002#C10 (validada MKT 14-10-2026); nombra la componente «coordinación BIM/MEP»",
+    "no nombrar expositor ni charla de origen",
+    "sin AITO"
+   ]
+  },
+  {
+   "seq": 3,
+   "date": "2027-01-07",
+   "cell": "LAB MINERO DIGITAL",
+   "knowledge_id": "KB-LMD-011",
+   "auxiliary_ids": [
+    "KB-LMD-012",
+    "KB-LMD-015"
+   ],
+   "topic_id": null,
+   "format": "STATIC",
+   "theme": "Uniones HDPE: qué demuestra cada ensayo",
+   "archetype": "technical_question",
+   "hook_type": "question",
+   "cta_type": "service_discovery",
+   "pain_point": "se pide «el ensayo» sin saber qué queda demostrado con él",
+   "main_claim": "ensayos no destructivos y ensayos mecánicos que verifican el cumplimiento del proyecto en uniones soldadas de HDPE",
+   "flags": [
+    "repetición con foco nuevo vs nov #10 (etapas → qué demuestra cada ensayo), decisión MKT 01-12-2026",
+    "los ensayos «verifican el cumplimiento del proyecto» (memoria editorial)"
+   ]
+  },
+  {
+   "seq": 4,
+   "date": "2027-01-08",
+   "cell": "INFRA PÚBLICA RESILIENTE",
+   "knowledge_id": null,
+   "auxiliary_ids": [
+    "SRC-008#C04",
+    "SRC-008#C05",
+    "SRC-009#C01"
+   ],
+   "topic_id": "TOP-037",
+   "format": "CAROUSEL",
+   "theme": "¿Qué hace que una quebrada sea más propensa a generar aluviones?",
+   "archetype": "process_result",
+   "hook_type": "process_step",
+   "cta_type": "technical_conversation",
+   "pain_point": "se protege una quebrada sin saber qué la hace propensa a generar un aluvión",
+   "main_claim": "evaluación de la susceptibilidad de generación de aluviones a partir de factores condicionantes del territorio",
+   "flags": [
+    "REGENERADO (MKT 01-12-2026): «plantear otro contenido». Reemplaza el post de agua potable rural (TOP-030).",
+    "arquetipo cambia de evidence_learning a process_result: al salir el caso de la Araucanía el mes ya no tiene un proyecto nombrable para ese arquetipo",
+    "⛔ sin cifras de ponderación de factores (SRC-008#C08 es VERIFY)",
+    "tono educativo, no comercial; sin proyectos con nombre ni Manual de Quebradas (MKT 28-10-2026)",
+    "⚠ los extras de aluviones de noviembre siguen en revisión MKT: no repetir su ángulo (zonificación de la amenaza y ciclo de 5 etapas)"
+   ]
+  },
+  {
+   "seq": 5,
+   "date": "2027-01-11",
+   "cell": "INFRA OPERACIÓN MINERA",
+   "knowledge_id": "KB-IOM-010",
+   "auxiliary_ids": [],
+   "topic_id": null,
+   "format": "STATIC",
+   "theme": "Peritaje de fallas en elementos mecánicos",
+   "archetype": "project_challenge",
+   "hook_type": "scenario",
+   "cta_type": "deep_dive",
+   "pain_point": "un elemento mecánico falla y la faena se queda sin saber por qué",
+   "main_claim": "peritajes de fallas estructurales y mecánicas en elementos mecánicos",
+   "flags": [
+    "USE_AUDITED_CORRECTION",
+    "un post, un tema: solo elementos mecánicos, sin mezclar inspección de estructuras de acero (aprendizaje MKT 02-11-2026; dic #11 fue acero)",
+    "VERIFY: confirmar alcance con especialista IOM"
+   ]
+  },
+  {
+   "seq": 6,
+   "date": "2027-01-12",
+   "cell": "LAB MINERO DIGITAL",
+   "knowledge_id": "KB-LMD-016",
+   "auxiliary_ids": [
+    "KB-LMD-018",
+    "KB-LMD-019",
+    "KB-LMD-020"
+   ],
+   "topic_id": null,
+   "format": "VIDEO",
+   "theme": "Soldaduras: qué se inspecciona y qué se califica",
+   "archetype": "capability_application",
+   "hook_type": "contrast",
+   "cta_type": "knowledge",
+   "pain_point": "se asume que «cada soldadura quedó verificada»",
+   "main_claim": "inspección no destructiva por muestreo y calificación de procedimientos y soldadores",
+   "flags": [
+    "VIDEO VERTICAL 9:16 en Remotion (formato que la skill de carrusel no cubre)",
+    "primer video de este formato: requiere aprobación MKT antes de repetirlo",
+    "regla de memoria: la soldadura se INSPECCIONA por muestreo; se CALIFICA al soldador y al procedimiento",
+    "repetición con foco nuevo vs sep #12 (calificación → capas de inspección)"
+   ]
+  },
+  {
+   "seq": 7,
+   "date": "2027-01-14",
+   "cell": "INFRA HOSPITALARIA Y ASISTENCIAL",
+   "knowledge_id": null,
+   "auxiliary_ids": [
+    "SRC-002#C02",
+    "SRC-002#C03",
+    "SRC-002#C10"
+   ],
+   "topic_id": "TOP-006",
+   "format": "STATIC",
+   "theme": "La sala de imagenología como ejemplo de complejidad hospitalaria",
+   "archetype": "project_challenge",
+   "hook_type": "scenario",
+   "cta_type": "commercial_contact",
+   "pain_point": "un solo recinto concentra blindaje, losas, climatización y gases, y se coordina tarde",
+   "main_claim": "análisis de constructibilidad y coordinación de especialidades",
+   "flags": [
+    "capacidad desde SRC-002#C10; nombra la componente «análisis de constructibilidad»",
+    "no nombrar expositor ni charla de origen",
+    "sin nombres de hospitales",
+    "⚠ foto: interior de recinto clínico con nombre (Sótero del Río) — VERIFY de sensibilidad con MKT"
+   ]
+  },
+  {
+   "seq": 8,
+   "date": "2027-01-15",
+   "cell": "INFRA OPERACIÓN MINERA",
+   "knowledge_id": "KB-IOM-036",
+   "auxiliary_ids": [
+    "KB-IOM-031",
+    "KB-IOM-034",
+    "KB-IOM-037",
+    "KB-IOM-024",
+    "KB-IOM-032"
+   ],
+   "topic_id": null,
+   "format": "CAROUSEL",
+   "theme": "Ingeniería de rehabilitación: del levantamiento a la solución",
+   "archetype": "process_result",
+   "hook_type": "process_step",
+   "cta_type": "service_discovery",
+   "pain_point": "se interviene una estructura sin levantar su condición existente ni evaluar alternativas",
+   "main_claim": "levantamiento, diagnóstico, alternativas e ingeniería de rehabilitación con soporte de laboratorios",
+   "flags": [
+    "USE_AUDITED_CORRECTION",
+    "oct #12 fue KB-IOM-030 (revisión de un proyecto de rehabilitación): enero toma el ciclo completo, foco claramente separado",
+    "«ingeniería de rehabilitación» es nombre de servicio de 2A.2 (excepción MKT 17-11-2026)"
+   ]
+  },
+  {
+   "seq": 9,
+   "date": "2027-01-18",
+   "cell": "INFRA PÚBLICA RESILIENTE",
+   "knowledge_id": null,
+   "auxiliary_ids": [
+    "SRC-007#C01"
+   ],
+   "topic_id": "TOP-032",
+   "format": "STATIC",
+   "theme": "¿Cuánta agua subterránea hay realmente? Estudios hidrogeológicos y modelación",
+   "archetype": "technical_question",
+   "hook_type": "question",
+   "cta_type": "deep_dive",
+   "pain_point": "se perfora o se planifica sin saber cuánta agua subterránea hay",
+   "main_claim": "estudios hidrogeológicos para disponibilidad de agua subterránea y modelación hidrológica, hidrogeológica y de recursos hídricos",
+   "flags": [
+    "capacidad SRC-007#C01 validada por MKT 28-10-2026; no ampliar el alcance más allá de su texto literal",
+    "⛔ FOTO PENDIENTE: no hay foto de agua subterránea en el Drive"
+   ]
+  },
+  {
+   "seq": 10,
+   "date": "2027-01-19",
+   "cell": "INFRA HOSPITALARIA Y ASISTENCIAL",
+   "knowledge_id": "KB-IHA-002",
+   "auxiliary_ids": [
+    "SRC-002#C13",
+    "SRC-002#C06"
+   ],
+   "topic_id": "TOP-024",
+   "format": "CAROUSEL",
+   "theme": "Clínico, técnico, normativo o contractual: de dónde vienen los cambios en una obra hospitalaria",
+   "archetype": "data_implication",
+   "hook_type": "insight",
+   "cta_type": "knowledge",
+   "pain_point": "los cambios se ejecutan sin clasificar su origen y el reclamo queda como discusión retrospectiva",
+   "main_claim": "diagnóstico contractual y clasificación del origen de los cambios",
+   "flags": [
+    "USE_AUDITED_CORRECTION (KB-IHA-002)",
+    "nov #4 fue contractual en Salud: se cumplen los 2 meses de la ventana de recencia",
+    "no nombrar expositor ni charla de origen"
+   ]
+  },
+  {
+   "seq": 11,
+   "date": "2027-01-21",
+   "cell": "LAB MINERO DIGITAL",
+   "knowledge_id": "KB-LMD-005",
+   "auxiliary_ids": [],
+   "topic_id": null,
+   "format": "STATIC",
+   "theme": "Ensayos de mecánica de rocas: los parámetros con que se diseña",
+   "archetype": "capability_application",
+   "hook_type": "technical_claim",
+   "cta_type": "service_discovery",
+   "pain_point": "se diseña sobre el macizo rocoso con parámetros supuestos",
+   "main_claim": "ensayos de mecánica de rocas sobre el material real",
+   "flags": [
+    "oct #3 (geotecnia y rocas) fue el saludo del Día del Geólogo, no un post técnico: enero es el primer post técnico de rocas",
+    "dic #13 (Día del Suelo) fue suelos y relaves: enero es ROCAS, no suelos",
+    "sin superlativos ni rankings; no nombrar el Triaxial Gigante con claims (USE_TECHNICAL_CORE_BLOCK_CLAIMS)",
+    "⚠ foto repetida del laboratorio de rocas usada en oct #6"
+   ]
+  },
+  {
+   "seq": 12,
+   "date": "2027-01-22",
+   "cell": "INFRA PÚBLICA RESILIENTE",
+   "knowledge_id": null,
+   "auxiliary_ids": [
+    "SRC-007#C01",
+    "SRC-007#C05",
+    "SRC-007#C06"
+   ],
+   "topic_id": "TOP-033",
+   "format": "VIDEO",
+   "theme": "Planificar el agua por cuenca",
+   "archetype": "data_implication",
+   "hook_type": "data_point",
+   "cta_type": "technical_conversation",
+   "pain_point": "el agua se decide obra por obra cuando la unidad real es la cuenca",
+   "main_claim": "caracterización de recursos hídricos y modelación a escala de cuenca",
+   "flags": [
+    "VIDEO GRÁFICO con mapa en Remotion (uso declarado: mapas de proyectos)",
+    "primer video de este formato en la grilla mensual: requiere aprobación MKT; dic #4 ya es un Remotion gráfico, variar la gramática visual",
+    "proyectos y mandantes nombrables (SRC-007#C05/C06, MKT 28-10-2026): cuenca del Biobío y cuencas de Magallanes y la Antártica Chilena, DGA, 2026-2027",
+    "cifras institucionales SRC-007#C16 OPCIONALES para el cuadro de cierre: VERIFY de vigencia antes de publicar",
+    "⚠ foto de reemplazo (obra de contención en quebrada, 1341×757): MKT confirma o va placeholder"
+   ]
+  },
+  {
+   "seq": 13,
+   "date": "2027-01-25",
+   "cell": "INFRA OPERACIÓN MINERA",
+   "knowledge_id": "KB-IOM-025",
+   "auxiliary_ids": [],
+   "topic_id": null,
+   "format": "STATIC",
+   "theme": "Tecnología del hormigón (I+D) en infraestructura minera",
+   "archetype": "problem_impact_capability",
+   "hook_type": "insight",
+   "cta_type": "deep_dive",
+   "pain_point": "el hormigón en faena enfrenta condiciones de servicio que el estándar no previó",
+   "main_claim": "investigación y desarrollo en tecnología del hormigón para infraestructura de operación minera",
+   "flags": [
+    "USE_AUDITED_CORRECTION: a alto nivel, sin resultados ni superlativos",
+    "oct #11 fue KB-IOM-017 (tecnología del hormigón): cambiar el foco — oct habló del material más usado, enero de las condiciones de servicio",
+    "VERIFY: confirmar foco con especialista IOM"
+   ]
+  },
+  {
+   "seq": 14,
+   "date": "2027-01-26",
+   "cell": "INFRA PÚBLICA RESILIENTE",
+   "knowledge_id": "KB-IPR-009",
+   "auxiliary_ids": [],
+   "topic_id": null,
+   "format": "CAROUSEL",
+   "theme": "Certificación de sustentabilidad en edificación pública: CES y LEED",
+   "archetype": "capability_application",
+   "hook_type": "technical_claim",
+   "cta_type": "service_discovery",
+   "pain_point": "la sustentabilidad se declara pero no se acredita",
+   "main_claim": "acompañamiento de procesos de certificación CES y LEED en el sector público",
+   "flags": [
+    "USE_AUDITED_CORRECTION",
+    "⛔ Green Hospital NO se menciona: es certificación propia de IDIEM y pertenece a salud (memoria editorial)",
+    "VERIFY: rol vigente de IDIEM en CES y LEED (asesoría / evaluación) con MKT",
+    "oct #2 fue KB-IPR-018 (sustentabilidad y arquitectura): foco distinto, acreditación y evidencia"
+   ]
+  },
+  {
+   "seq": 15,
+   "date": "2027-01-28",
+   "cell": "INFRA HOSPITALARIA Y ASISTENCIAL",
+   "knowledge_id": "KB-IHA-003",
+   "auxiliary_ids": [
+    "SRC-002#C11",
+    "SRC-002#C09",
+    "SRC-002#C10"
+   ],
+   "topic_id": "TOP-025",
+   "format": "STATIC",
+   "theme": "Cuando el diseño de licitación no conversa con la operación clínica",
+   "archetype": "risk_prevention",
+   "hook_type": "contrast",
+   "cta_type": "commercial_contact",
+   "pain_point": "el diseño de licitación compromete plazo y precio antes de validar el Programa Médico Arquitectónico",
+   "main_claim": "revisión del Programa Médico Arquitectónico y análisis de prefactibilidad de un reclamo",
+   "flags": [
+    "USE_AUDITED_CORRECTION (KB-IHA-003): prefactibilidad de reclamo a alto nivel",
+    "capacidad desde SRC-002#C10; nombra la componente «revisión del PMA»",
+    "foto genérica de obra: el post trata del diseño de licitación, no de una obra en particular"
+   ]
+  },
+  {
+   "seq": 16,
+   "date": "2027-01-29",
+   "cell": "INFRA OPERACIÓN MINERA",
+   "knowledge_id": "KB-IOM-044",
+   "auxiliary_ids": [
+    "KB-IOM-046"
+   ],
+   "topic_id": null,
+   "format": "CAROUSEL",
+   "theme": "Levantamiento de información técnica en terreno: inspección visual, aérea y termográfica, escáner láser y dron",
+   "archetype": "process_result",
+   "hook_type": "insight",
+   "cta_type": "technical_conversation",
+   "pain_point": "se evalúa un activo sin haber levantado su condición real",
+   "main_claim": "levantamiento de información técnica en terreno e inspección aérea con modelamiento 3D",
+   "flags": [
+    "USE_AUDITED_CORRECTION (KB-IOM-044)",
+    "nov #7 fue modelamiento digital de estructuras (KB-IOM-012): enero es CÓMO se levanta la información, no el modelo",
+    "⛔ no reutilizar el gancho de nov #7 («el plano dice una cosa y la estructura otra»)"
+   ]
+  }
+ ],
+ "extra": [],
+ "content_gaps": [
+  {
+   "cell": "INFRA CRÍTICA TRANSPORTE",
+   "status": "CONTENT_GAP",
+   "reason": "Sin conocimiento técnico activo (Metro/EFE)."
+  }
+ ],
+ "photo_gaps": [
+  {
+   "posts": [
+    9
+   ],
+   "reason": "Búsqueda completa del Drive el 01-12-2026: no existe ninguna foto de agua subterránea, río ni cuenca. Va con placeholder.",
+   "action": "MKT entrega una foto de obras de agua o se publica con una genérica aprobada."
+  },
+  {
+   "posts": [
+    12
+   ],
+   "reason": "Sin foto de cuenca. Se usa una obra de contención en quebrada (1341×757, se escala 1,43×), que además es mitigación aluvional y no planificación hídrica.",
+   "action": "MKT confirma, entrega otra foto, o se deja placeholder."
+  },
+  {
+   "posts": [
+    11
+   ],
+   "reason": "No hay foto de mecánica de rocas; se repite el equipo de laboratorio usado en oct #6.",
+   "action": "MKT confirma la repetición o entrega una foto nueva."
+  },
+  {
+   "posts": [
+    7
+   ],
+   "reason": "La única foto de interior clínico disponible corresponde a un recinto con nombre (Sótero del Río).",
+   "action": "VERIFY de sensibilidad con MKT o reemplazo por una genérica."
+  },
+  {
+   "posts": [
+    2,
+    3,
+    6,
+    7,
+    10,
+    12,
+    16
+   ],
+   "reason": "Siete fotos usadas no están registradas en config/photo_library/photo_manifest.csv.",
+   "action": "Incorporarlas al manifest con su traza de Drive una vez que MKT apruebe la grilla."
+  }
+ ],
+ "backup_items": [
+  "TOP-037 ¿Qué hace que una quebrada sea más propensa a generar aluviones? (SRC-008#C04/C05) — reemplazo si un post IHA se cae por fotos",
+  "TOP-014 Los m² no definen la potencia de un hospital (sin cifras por proyecto, INTERNAL)",
+  "TOP-023 Construir dentro de un hospital que sigue atendiendo",
+  "KB-IOM-047 / KB-IOM-050 integridad de estructuras metálicas de soporte y edificios industriales"
+ ],
+ "mkt_decisions": [
+  {
+   "date": "2026-12-01",
+   "decision": "16 posts al mes (4 semanales), regla permanente desde enero 2027."
+  },
+  {
+   "date": "2026-12-01",
+   "decision": "Diciembre se toma como cerrado para la ventana de recencia (solo Navidad y Año Nuevo siguen abiertos)."
+  },
+  {
+   "date": "2026-12-01",
+   "decision": "Lab Minero Digital repite temas de oct/nov cambiando foco, tono y estilo, manteniendo su proporción."
+  },
+  {
+   "date": "2026-12-01",
+   "decision": "La línea de Aguas entra a la grilla mensual, no como extras fuera de conteo."
+  },
+  {
+   "date": "2026-12-01",
+   "decision": "Límites de diversidad prorrateados a 16 posts: archetype ≤3, cta_type ≤4."
+  },
+  {
+   "date": "2026-12-01",
+   "decision": "Fotos: se pueden repetir fotos del Drive si es necesario; si no hay o no se pueden descargar, va placeholder."
+  },
+  {
+   "date": "2026-12-01",
+   "decision": "Ronda 1 sobre el workstation: 8 piezas con cambios (fotos, títulos fuera del círculo, #4 regenerado, video #6 más visual)."
+  }
+ ],
+ "removed": [
+  {
+   "theme": "Curva P-F (TOP-020)",
+   "reason": "usada en dic #8"
+  },
+  {
+   "theme": "Elementos no estructurales (TOP-001)",
+   "reason": "usada en dic #1"
+  },
+  {
+   "theme": "Tres niveles de riesgo de incendio (TOP-018)",
+   "reason": "usada en dic #2"
+  },
+  {
+   "theme": "Hospitales que envejecen (TOP-003)",
+   "reason": "usada en dic #12"
+  },
+  {
+   "theme": "Panel Técnico de Concesiones (KB-IPR-006/007)",
+   "reason": "dic #4 usó KB-IPR-006"
+  },
+  {
+   "theme": "Acústica minera (KB-IOM-064)",
+   "reason": "usada en dic #6"
+  },
+  {
+   "theme": "Puente Viejo Cautín (KB-IPR-022)",
+   "reason": "EXPERT_INPUT_REQUIRED: evidencia 2A.2 mínima (decisión de diciembre)"
+  },
+  {
+   "theme": "Aluviones (TOP-031, TOP-035 a TOP-037)",
+   "reason": "cubierto por los extras de noviembre, en revisión MKT"
+  },
+  {
+   "theme": "Agua potable rural (TOP-030)",
+   "reason": "MKT 01-12-2026: «plantear otro contenido»; vuelve al banco de temas"
+  }
+ ]
+}

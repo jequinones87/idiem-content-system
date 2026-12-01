@@ -139,11 +139,11 @@
     "Contáctanos a través de nuestros canales oficiales"
   ],
   "limits_per_month": {
-    "_basis": "grilla de 12 posts; aprobado por MKT 30-09-2026",
+    "_basis": "grilla de 16 posts (4 semanales, regla permanente desde enero 2027). Límites prorrateados y aprobados por MKT el 2026-12-01; base original de 12 posts aprobada el 30-09-2026.",
     "min_distinct_archetypes": 6,
-    "max_posts_per_archetype": 2,
+    "max_posts_per_archetype": 3,
     "max_posts_per_hook_type": 3,
-    "max_posts_per_cta_type": 3,
+    "max_posts_per_cta_type": 4,
     "max_consecutive_same_archetype": 1,
     "max_consecutive_same_hook_type": 1,
     "max_consecutive_same_cta_type": 1
@@ -268,18 +268,18 @@
     "same_photo_months": 3
   },
   "history_window_months": 2,
-  "month_target_posts": 12,
+  "month_target_posts": 16,
   "candidate_pool_multiplier": 2.5,
   "diversity": {
     "min_distinct_archetypes": 6,
-    "max_same_archetype": 2,
-    "max_same_cta_type": 3,
+    "max_same_archetype": 3,
+    "max_same_cta_type": 4,
     "max_same_hook_type": 3,
     "max_same_pain_point": 3,
     "max_same_subtheme": 2,
     "min_distinct_subthemes": 6,
     "max_same_visual_theme": 4,
-    "_comment": "min_distinct_archetypes / max_same_archetype / max_same_cta_type / max_same_hook_type = limits_per_month (MKT 30-09-2026). El resto son umbrales técnicos del motor."
+    "_comment": "min_distinct_archetypes / max_same_archetype / max_same_cta_type / max_same_hook_type = limits_per_month (MKT 30-09-2026; prorrateados a 16 posts el 2026-12-01). El resto son umbrales técnicos del motor."
   },
   "similarity": {
     "_comment": "Similitud local determinista (Jaccard de tokens normalizados) en [0,1]. >= umbral => near-duplicate.",

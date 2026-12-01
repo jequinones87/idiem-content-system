@@ -68,6 +68,36 @@ Estas nacen de correcciones del equipo. Son de aplicación obligatoria.
 - Los posts basados en charlas/presentaciones de especialistas **no nombran ni citan al expositor ni a la
   charla**: el foco es el tema. Ver `docs/11_FUENTES_EXPERTAS_Y_BANCO_DE_TEMAS.md`.
 
+### División de Aguas y Ley 21.094 (SRC-007, recibida 28-10-2026)
+- Recursos hídricos, agua potable rural y riesgo aluvional **no están en 2A.2**, pero MKT confirmó
+  (28-10-2026) que los servicios están vigentes y se pueden comunicar: se citan como `SRC-007#C01–C03`.
+  No inventar alcances fuera de lo literal de SRC-007.
+- **Célula:** aguas con foco en **INFRA PÚBLICA RESILIENTE** (MKT, 28-10-2026), incluido el caso de postas
+  y escuelas rurales de la Araucanía (no es infraestructura hospitalaria).
+- **Se pueden nombrar** proyectos y mandantes de SRC-007 (DGA, DOH/DGOP, Araucanía, Biobío, Magallanes,
+  Quebrada de Macul), con fechas y alcances literales.
+- **Ley 21.094 (Ley de Universidades): NO se aborda en RRSS** (MKT, 28-10-2026). Tampoco art. 37, Ley
+  19.886, dictámenes/resoluciones CGR ni montos UTM. Aplica también a AUX-010…AUX-016 de 2A.2 (bloqueados
+  en `config/cell_rules.json`).
+- No publicar el plazo "1 mes (?)" ni la lista de organismos con convenio; sin superlativos ("líder").
+- Cifras institucionales vigentes (MKT, 28-10-2026): 800+ ingenieros y técnicos, 450.000 ensayos/año,
+  540 estudios de ingeniería/año.
+
+### Aluviones y mitigación aluvional (SRC-008/009, usuario 28-10-2026)
+> Ojo: la fuente SRC-007 (División de Aguas) autoriza nombrar Quebrada de Macul **en sus contenidos**; para los
+> extras de aluviones basados en SRC-008/009 el usuario pidió **no nombrar proyectos** (28-10-2026). Si un post
+> mezcla ambas fuentes, preguntar a MKT antes de nombrar.
+- Servicio a promover como **extra de noviembre 2026** por la contingencia de lluvias y aluviones.
+- En 2A.2 solo existe como reserva (R0001/R0002, `RESERVE_FACTUAL`, fuera de las células priorizadas):
+  **sin knowledge_id activo**. MKT (28-10-2026) confirmó: servicio vigente, célula **IPR**; se cita como
+  auxiliary_id SRC-008/009.
+- **No nombrar proyectos** (Camiña/Tarapacá, Plan Atacama, Huasco, Macul, Mosco) ni el Manual de Quebradas
+  (MKT 28-10-2026). Tampoco usar imágenes que los identifiquen.
+- Enfoque MKT: educativo y explicativo, no explícitamente comercial, pero que muestre el servicio y
+  apunte a concretar reuniones.
+- Tono: sin usar la emergencia ni sus víctimas como gancho; sin insinuar participación de IDIEM en
+  eventos recientes; sin superlativos.
+
 ### Ingeniería contractual (célula IHA)
 - Ámbitos que IDIEM atiende de forma explícita en el sector Salud: **análisis de
   programación**, **análisis ante término anticipado de contrato**, respaldo técnico
@@ -135,6 +165,8 @@ como regla para **diciembre en adelante**. Se recorre **antes** de presentar la 
     en los **3 meses previos** (el QA lo avisa); anillo rojo al lado contrario de la cara (09-04); al dividir
     una foto, igualar la exposición de ambas mitades (09-21). Sin siglas de célula en la pieza.
 14. Videos: solo con la skill `video-carrusel-idiem` (el método propio fue rechazado, 13-10).
+14b. **Posicionamiento (16-11):** ninguna pieza ni copy presenta a IDIEM como "empresa de ingeniería" ni dice
+    que IDIEM construye; IDIEM = ensayos, laboratorios de estructuras y materiales (ver "Piezas institucionales").
 
 **E. Antes de programar**
 15. **Ningún post se programa con un `VERIFY` abierto.** El #8 de noviembre quedó programado con la vigencia
@@ -230,9 +262,26 @@ capacidades técnicas (la célula ICT no tiene conocimiento activo).
 - Los **saludos** (Fiestas Patrias, etc.) son piezas conmemorativas que **NO trazan a
   un knowledge_id**. Se mantienen **generales**: sin afirmar proyectos, fechas ni
   cifras específicas de IDIEM que no estén respaldadas por la librería 2A.2.
-- Mensaje válido: aporte general de "ciencia e ingeniería al desarrollo de la
-  infraestructura del país". Si se quieren hitos concretos (año de fundación, obras
-  emblemáticas), deben confirmarse contra la librería antes de publicarse.
+- ~~Mensaje válido: aporte general de "ciencia e ingeniería al desarrollo de la
+  infraestructura del país".~~ **Reemplazado por MKT el 16-11-2026** (ver "Posicionamiento" abajo).
+  Si se quieren hitos concretos (año de fundación, obras emblemáticas), deben confirmarse contra la
+  librería antes de publicarse.
+- **Posicionamiento institucional (MKT, 16-11-2026) — OBLIGATORIO:** IDIEM **no es una empresa
+  dedicada a la ingeniería**: se dedica a **ensayos, laboratorios de estructuras y materiales**. Y
+  **IDIEM no construye**. En saludos, efemérides y textos institucionales:
+  - no usar "aportamos ciencia e ingeniería…", "un año de ciencia e ingeniería", "#Ingeniería" como
+    identidad, "construir con nosotros", "construimos", "confían en la ingeniería para construir";
+  - sí: ensayos, laboratorios de estructuras y materiales, inspección, información técnica confiable,
+    **confianza** de clientes y colaboradores.
+  - **Excepción confirmada por MKT (17-11-2026):** los **nombres de servicio** literales de 2A.2 que
+    contienen "ingeniería" (p. ej. "ingeniería y evaluación de riesgos de incendios", post #2 de diciembre)
+    **se mantienen**. La regla aplica a cómo IDIEM se presenta a sí mismo (identidad, saludos, claims
+    institucionales), no al nombre de un servicio.
+- **Saludos de fin de año (MKT, 16-11-2026):** la frase del año va como **"Un año más…"** (no "Un año
+  de…", que suena a un solo año); el deseo se dice simple: **"Les deseamos una feliz Navidad."**, sin
+  detalle adicional. Año Nuevo: eje en la **confianza**. Fotos del montaje del año: preferir **ensayos,
+  laboratorio y terreno** antes que obras; para Año Nuevo, **fotos de territorio** (terreno a lo largo de
+  Chile, con presencia IDIEM).
 
 ## Memoria de contenidos por mes (archivo)
 
@@ -263,6 +312,106 @@ copy definitivo de la workstation + huellas asignadas) · **2026-11** (12 piezas
 programado al 19-10-2026).
 
 ## Bitácora de correcciones
+
+- **2026-12-01** — **Ronda MKT 4: segunda vuelta de los videos.** Dos aprendizajes que valen para
+  cualquier video futuro:
+  - **«No se entiende el servicio» no se arregla con más gráfica.** El video de cuenca explicaba bien
+    el *concepto* y dejaba el servicio en el cierre. La solución fue estructural: una sección propia
+    **«Qué hacemos en IDIEM»** con los trabajos concretos y **lo que entrega cada uno**, dejando el
+    concepto como el porqué y los proyectos como el dónde. Al guionizar un video, el servicio es una
+    sección, no una línea del cierre.
+  - **Duración:** MKT pidió más tiempo dos veces seguidas. Referencia que quedó: secciones de **6–9 s**
+    (no 4–5), con 3–5 s de permanencia después de que entra el último elemento. Totales de enero:
+    48 s el de soldaduras y 40 s el de cuenca. Al cambiar la duración hay que **regenerar la música**
+    con el `timeline.json` nuevo.
+  - Revisar los saltos de línea al editar textos de la composición: un `\n` mal escapado se renderiza
+    literal en pantalla y el typecheck no lo detecta. Solo aparece en el QA visual.
+
+- **2026-12-01** — **Ronda MKT 3: los dos videos de enero.** MKT pidió lo mismo para ambos —música de
+  fondo, que se entiendan por sí solos, secciones más largas— y para soldaduras, además, pasarlo a 1:1.
+  Aprendizajes para los próximos videos:
+  - **El formato vertical 9:16 no se usó:** MKT lo devolvió a 1:1. Antes de producir un formato nuevo,
+    confirmarlo con MKT; el primer video de cada formato ya requería su aprobación.
+  - **«Que se entienda por sí solo» = infografía, no título grande.** Lo que funcionó: etiquetas con
+    línea guía sobre el propio diagrama, un conteo visible («4 de 12»), filas numeradas con título y
+    bajada, y rótulos de sección («CAPA 1», «CAPA 2»).
+  - **Duración:** 26 → 36 s y 24 → 32 s. Secciones de 5–7 s, no de 3–4.
+  - **Música:** `music.py` de la skill de carrusel sirve para un video de Remotion si se le escribe a
+    mano un `timeline.json` con `bpm`, `duration`, `cuts` y `close_at`. Se entregan **MP4 con y sin
+    música** y la música **requiere aprobación auditiva de una persona**.
+  - **`ffmpeg` no viene en el entorno cloud:** `music.py` lo necesita para normalizar a LUFS. Instalarlo
+    con `apt-get install -y ffmpeg` antes de generar música.
+  - **Un gráfico persistente reducido detrás del texto estorba:** conviene sacarlo cuando entra la
+    infografía, en vez de encogerlo.
+
+- **2026-12-01** — **Ronda MKT 2 de enero 2027** y producción de los dos videos Remotion:
+  - **Velo opcional en la Plantilla 01:** MKT pidió «un pequeño filtro negro atrás» en el #5, cuya foto
+    es clara y dejaba el mensaje sin contraste. Se agregó la opción `"dim": 0.0–0.6` a
+    `gen_month_ws.py → static_canvas`: es una **opción de la plantilla para cualquier post**, no una
+    variante de diseño de una pieza. Enero #5 usa 0,28.
+  - Foto de #9 cambiada a `Estudio_hidrogeologico.jpg`, que sí corresponde al copy (la de aluvión no).
+  - **Videos producidos con Remotion** (repo `motion-graphics-ia`, rama `claude/enero-2027-videos`):
+    `idiem-soldaduras` (vertical 1080×1920, 26 s) e `idiem-cuenca` (1080×1080, 24 s, **sin foto de
+    fondo** por pedido de MKT). Ambos reutilizan el andamiaje de `idiem-controversias`.
+  - **El repo de Remotion también tenía ramas sin fusionar:** `idiem-controversias` y `idiem-aluviones`
+    viven en `claude/charming-newton-hvt1kx`, no en la rama por defecto. Antes de partir un video nuevo,
+    revisar las ramas de ese repo igual que en el de contenidos.
+  - **`ffmpeg` no está suelto en el entorno cloud:** para sacar cuadros de QA usar
+    `npx remotion still <Composición> qa/fN.png --frame=N`, no `ffmpeg -ss`.
+  - QA visual del vertical: el primer render dejaba el gráfico persistente encima de las tarjetas del
+    cierre y mucho espacio muerto abajo. En 9:16 hay que revisar **choques entre capas persistentes y
+    escenas finales**, que en 1:1 no aparecen.
+  - Un diagrama animado que podría leerse como mapa (cuenca, territorio) se declara **esquemático** en
+    el README del proyecto y en la traza: no representa geografía real.
+
+- **2026-12-01** — **Ronda MKT 1 de enero 2027** (8 piezas). Aprendizajes que aplican a los meses siguientes:
+  - **El mensaje de la pieza estática debe caber dentro del círculo rojo:** en la práctica, líneas de
+    **máximo ~19 caracteres**. «también se inspecciona.» (23) y «todas las especialidades.» (25) se salían.
+    La bajada también corta en dos líneas pasados ~62 caracteres.
+  - Fotos pedidas por MKT: #5 `profesionales_idiem_edificio_terremoto`, #7 `hospital_el_salvador.jpg`,
+    #8 `estructuras_peritajes_domo_mineria_dron`, #9 `aluvion2`, #11 `Sonda_Prospecciones_Geotecnicas`.
+  - **Revisar la orientación de la foto antes de usarla:** `generica_idiem_vigas_acero` venía rotada 90°
+    y sin EXIF de orientación, así que nada la corregía sola.
+  - **`hospital_el_salvador.jpg` mide 653×431**: insuficiente para una pieza de 1080×1080 (se amplía 2,5×).
+    El problema de las fotos del Drive no es solo que pesen de más: varias pesan de menos.
+  - #4 regenerado por pedido de MKT («plantear otro contenido»): de agua potable rural a susceptibilidad
+    aluvional de quebradas. Al salir el único caso nombrable del mes, el arquetipo `evidence_learning`
+    se queda sin sustento y el mes pasa a 7 arquetipos distintos.
+  - Video #6: MKT pide «muy visual y dinámico, explicativo y fácil de entender» → cortes de 2–3 s,
+    el objeto como protagonista y el texto reducido a etiquetas.
+
+- **2026-12-01** — Enero 2027 en DRAFT: 16 posts (8 estáticos, 6 carruseles, 2 videos Remotion),
+  células IOM 5 · IPR 4 · IHA 4 · LMD 3. Entra la línea de Aguas (SRC-007) a la grilla mensual.
+  Workstation: https://claude.ai/artifact/1hPhqLUm4UgGDDPch598qL
+- **2026-12-01** — Fotos de enero: se revisó la librería completa del Drive (186 archivos). Hallazgos
+  que sirven para los meses siguientes: **no existe ninguna foto de agua, río ni cuenca** (el post #9
+  va con placeholder); no hay foto de mecánica de rocas (se repite la de oct #6); y **elegir fotos por
+  el nombre del archivo es poco fiable** — `profesional_idiem_azotea_especialidades` son colectores
+  solares y `contension2` es una barrera aluvional, no un muro minero. Mirar la foto antes de asignarla.
+- **2026-12-01** — Un sujeto al centro de la foto hace imposible la regla del anillo (#13): se resuelve
+  recortando fuera de la cara con `pos`, no moviendo el `side`.
+- **2026-12-01** — Un mes de 16 piezas son 56 láminas y el HTML del workstation pasa de 16 MB, el tope
+  de un artifact. `gen_month_ws.py` toma `--jpeg-quality` (86 por defecto; enero se publicó en 76, sin
+  diferencia visible). Ojo: el PNG que descarga MKT se re-codifica desde la imagen embebida.
+
+- **2026-12-01** — **16 posts al mes (4 semanales), regla permanente desde enero 2027** (pedido del usuario).
+  Límites de `config/editorial_diversity.json` prorrateados y aprobados: `max_posts_per_archetype` 2 → **3**,
+  `max_posts_per_cta_type` 3 → **4** (`max_posts_per_hook_type` queda en 3), `month_target_posts` 12 → **16**;
+  `config/planner.json`: `default_target_count` 12 → **16** y `cadence_per_week` → **"4"**. Motivo: con 16 posts
+  los topes de 12 eran infactibles — solo 5 `cta_type` son usables sin evento ni recurso descargable (5 × 3 = 15 < 16)
+  y `evidence_learning` está acotado a 1 por mes por la regla de un solo caso nombrado.
+- **2026-12-01** — Decisiones MKT para enero 2027: diciembre se toma como cerrado para recencia (solo Navidad
+  y Año Nuevo siguen abiertos); **LMD se repite cambiando foco, tono y estilo** respecto de oct/nov manteniendo
+  su proporción (3 de 16); **la línea de Aguas (SRC-007) entra a la grilla mensual**, ya no como extras.
+- **2026-12-01** — **Lección de proceso:** la estructura v1 de enero se propuso sin correr
+  `PYTHONPATH=src python -m idiem.preflight` (paso 0 de `docs/14_PLAYBOOK_PRODUCCION.md`), así que se planificó
+  sin ver 4 ramas no integradas (diciembre completo, extras de noviembre, el propio playbook, el registro de
+  producción y la línea de Aguas). Resultado: 6 choques directos con diciembre, 5 de riesgo alto y 1 bloqueado
+  sobre 16 posts. Es el **mismo error del 28-10 con los extras de aluviones**. El preflight no es opcional ni
+  para planificar: se corre **antes** de proponer temas, no solo antes de producir.
+- **2026-12-01** — Fotos de salud agotadas: tras diciembre quedan solo `PHO-0058` y `PHO-0085` (genéricas) fuera
+  de cooldown. `PHO-0067` (nov) y `PHO-0082`, `PHO-0053`, `PHO-0083`, la foto MKT de edificio de salud y
+  `hospital_chiloe` (dic) están en cooldown de 3 meses. Un mes con 4 posts IHA necesita fotos nuevas del Drive.
 
 - **2026-08-24** — Post 1 → foto acuerdo/ejecutivos; post 3 → foto pixelada cambiada
   (casco+tablet); post 9 → hospital distinto; post 11 → edificio en construcción.
@@ -458,3 +607,70 @@ programado al 19-10-2026).
   VERIFY; se validan al aprobar el post que los usa o con las correcciones de MKT; (2) productividad **no se
   bloquea**: activa en VERIFY; (3) mediciones eléctricas de pisos conductivos (NCh4/2003) → célula Infra
   Hospitalaria, disponible en VERIFY.
+- **2026-10-19** — **Formato de entrega (usuario):** cada mes lleva **su propio artefacto workstation**; los posts
+  nunca se entregan como texto en el chat. Diciembre: https://claude.ai/artifact/LQbvx2h518ZtzvDppGHc1m
+  (generador `design_system/gen_month_ws.py`, ahora con varias piezas extra por mes y videos por producir).
+- **2026-10-19** — Ronda MKT diciembre (workstation): fotos #1 `construccion_hospital_queilen`, #2 `generico_faena_minera`,
+  #3 ripios, #12 `hospital_chiloe` (MKT puede reusar fotos de meses previos); #15 «AÑO NUEVO 2027» → «¡Feliz año nuevo!».
+  **Videos dinámicos y atractivos** (pedido MKT): #4 con Remotion (`motion-graphics-ia/idiem-controversias`, 38 s, primer
+  video de ese formato → aprobación MKT) y Navidad con la skill de carrusel + **capa festiva opcional** (`photo.sparkles`:
+  luces que titilan y destellos; solo cuando MKT la pide). Navidad usa una imagen **generada con IA** elegida por MKT: el
+  casco trae un logo "idiem™" que no es el vectorial oficial (pendiente confirmar con MKT).
+- **2026-10-19** — Ronda MKT videos (2): **"quiebra" no se usa** en contenidos de controversias (suena a quiebra de la
+  empresa): en el #4 pasó a «El plan se rompe». Videos **más dinámicos y con cortes más rápidos** (#4: 38 → 28 s;
+  Navidad: 22 → 16 s, rehecho en Remotion con autorización de MKT) y **música chill house** (Navidad con toque navideño:
+  `music.py --xmas`). Música requiere aprobación auditiva.
+- **2026-10-28** — Extras noviembre por contingencia de aluviones (SRC-008/009, célula IPR validada por MKT):
+  extra A (3-nov) **video en Remotion** (`motion-graphics-ia/idiem-aluviones`, 26 s, música chill house) y extra B
+  (19-nov) carrusel. Pedidos MKT: (1) video **más gráfico que texto y con cortes más rápidos**, en Remotion, con el
+  video #4 de diciembre como referencia; (2) **siempre un workstation** para los posts, con los mismos botones y
+  funciones que oct/nov/dic (extras: https://claude.ai/artifact/R1rcK8fijy8f6HLMnjVBAB, `gen_month_ws.py --set`);
+  (3) **carruseles con la Plantilla 02 estándar** (misma foto en todas las láminas, velo, número rojo, ícono, barra roja,
+  título con caja roja, cierre de marca): no inventar variantes de diseño por post.
+- **2026-10-28** — **Nueva fuente SRC-007** (División de Aguas, servicios MOP–DOH y Ley 21.094): 17
+  afirmaciones (C01–C17) y 5 temas candidatos (TOP-030 a TOP-034) en `config/topic_bank/expert_sources.json`.
+  Célula IPR solo propuesta; capacidades hídricas en VERIFY hasta validación de MKT.
+- **2026-10-28** — MKT valida SRC-007: servicios de Aguas vigentes y comunicables (C01–C03 SAFE), célula
+  IPR confirmada y nombres de proyectos/mandantes autorizados (C04–C07 SAFE). Ley 21.094 sigue VERIFY.
+- **2026-10-28** — MKT: la **Ley de Universidades (21.094) no se toca en RRSS** → SRC-007#C08–C12/C14
+  DO_NOT_PUBLISH, TOP-034 descartado y evidencia auxiliar `MECANISMO_CONTRATACION` (AUX-010…016) bloqueada
+  por config. Cifras institucionales (800+, 450.000, 540) confirmadas vigentes. Plazo "1 mes (?)", lista de
+  organismos y superlativos se mantienen fuera del copy.
+- **2026-11-02** — Ronda MKT diciembre (3): aprobados #2, #4, #5, #6, #9, #10, #12. Aprendizajes: **un post, un tema**
+  (#11 mezclaba inspección de acero y peritaje de falla → solo elementos estructurales de acero); evitar redundancias del
+  tipo «integridad estructural a estructuras…» (#3); en **suelos**, hablar del **tipo de suelo** y su comportamiento
+  (#13); en saludos, **«colaboradores»** en vez de «equipos»; Navidad = pieza **conmemorativa del año** (montaje con fotos
+  de la librería ya publicadas, sin cifras). #1: título «Diagnóstico de vulnerabilidad sísmica de elementos secundarios».
+- **2026-11-02** — Curso AICE «Diseño Sísmico de Edificios de Hormigón Armado: Actualización NCh433 y NCh430» (19-11 al
+  04-12): 2 piezas de evento (anuncio + inicio) con Leonardo Massone como profesor; **sin precios** (pedido MKT); link de
+  inscripción de AICE; datos del texto oficial del curso entregado por MKT; sin «destacada trayectoria» (GR-04). Plantilla
+  de pieza con persona (la del Top 2%). Workstation: https://claude.ai/artifact/LigrxSyBN5xrf4qukG4f6Z
+- **2026-11-03** — Curso AICE: **no destacar la NCh433** en piezas de Leonardo Massone (esa norma es una sola clase y la dicta
+  Fabián Rojas); en las piezas con persona, si MKT lo pide, **todo el texto al mismo tamaño** (sin dato grande: `cifra` vacía).
+- **2026-11-03** — Navidad (MKT): el claim del año debe tener peso («Un año de ciencia e ingeniería al servicio del país»,
+  basado en el mensaje institucional validado; «Un año construyendo juntos» «suena a poco»); en saludos, **clientes
+  primero**, luego colaboradores; el video de cierre de año muestra **fotos de colaboradores** (MKT compartió 5 en el chat:
+  `design_system/assets/month_2026-12/equipo_navidad/`); música **más navideña** (`music.py --xmas --xmas-level 2`).
+- **2026-11-04** — 2° Congreso Nacional del Hormigón (Centro de Innovación del Hormigón UC, 11-nov): pieza de evento con la
+  ponencia de **Claudio Olate** (especialista en Hormigones, División Hormigones Ingeniería) «Áridos Reciclados de Hormigón
+  Endurecido como Reemplazo de Áridos de Origen Natural en Mezclas de Hormigón». 2A.2 no respalda capacidades IDIEM en áridos
+  reciclados: el copy informa la ponencia, sin resultados ni capacidades. Workstation: https://claude.ai/artifact/UfBNL573ep2EMZiKSwextM
+- **2026-11-10** — Seminario «Nueva NCh430: 16 años de conocimiento después del 27F» (DIC U. de Chile, ACHISINA, AICE Chile,
+  ACI Chile Chapter; lunes 16-nov 18:20, Auditorio Enrique d'Etigny): pieza de evento con **Leonardo Massone** como relator.
+  MKT pidió **variar la gráfica**: la plantilla de pieza con persona suma `layout: "espejo"` (retrato a la izquierda, panel a la
+  derecha) y `fecha_box` (cuadro rojo con día y mes); son opciones de la plantilla para todos, no una excepción del post. El texto
+  del afiche está en voz de los organizadores («Te invitamos…»): IDIEM no organiza, así que el copy informa la participación.
+  El afiche solo trae QR: **falta URL de inscripción**. Workstation: https://claude.ai/artifact/LJH8aXJ5RtRntVLPsqvde2
+- **2026-11-16** — Navidad y Año Nuevo (MKT): **IDIEM no es empresa de ingeniería, sino de ensayos, laboratorios de
+  estructuras y materiales; IDIEM no construye** (regla permanente, ver "Piezas institucionales"). Navidad: «Un año de
+  ciencia e ingeniería al servicio del país» → **«Un año más al servicio del país»**; cierre → **«Les deseamos una feliz
+  Navidad.»**; clientes: «Por confiar en nuestros ensayos, laboratorios e inspecciones.»; montaje 2026 con fotos de
+  ensayos/laboratorio/terreno (`design_system/assets/month_2026-12/montaje_2026/`). Año Nuevo: «Gracias por construir con
+  nosotros» → **«Gracias por su confianza»**; foto de territorio (profesional IDIEM en Isla de Pascua).
+- **2026-11-17** — MKT confirma la **excepción**: los nombres de servicio de 2A.2 con "ingeniería" se mantienen
+  (p. ej. #2 dic «ingeniería y evaluación de riesgos de incendios»); la regla de posicionamiento rige la identidad
+  institucional, no los nombres de servicio.
+- **2026-11-17** — Año Nuevo (MKT): el texto de la imagen debe **agradecer el trabajo del año y mirar con optimismo al
+  próximo (muchos proyectos)**: emotivo, agradecido y positivo, **tratando de tú** («Gracias por este año juntos.» · «Por
+  tu trabajo y tu confianza. ¡Vamos por un 2027 lleno de nuevos proyectos!»). Foto: **equipo IDIEM posando**, con el
+  énfasis en las personas y no en el recinto (letrero del hospital fuera del recorte).
