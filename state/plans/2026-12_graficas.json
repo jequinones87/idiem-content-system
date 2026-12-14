@@ -485,6 +485,10 @@
       "created": "02-12-2026",
       "hist": [
         {
+          "date": "14-12-2026",
+          "summary": "Ronda MKT: en los textos, primero los clientes y después los colaboradores (de lo externo a lo interno). El copy de LinkedIn abre con «clientes que confían en nuestro trabajo y colaboradores que ensayan…»; el carrusel/video ya tenía ese orden y no cambia."
+        },
+        {
           "date": "17-11-2026",
           "summary": "Montaje 2026: los 4 cuadros rojos se reemplazan por fotos de MKT (profesional IDIEM con planos, camioneta IDIEM en faena minera, dron de inspección, edificio en obra). Montaje completo."
         },
@@ -542,19 +546,23 @@
       "photo": {
         "file": "p15.jpg",
         "source": "library",
-        "id": "WhatsApp Image 2026-10-19 at 15.30.18 (1)",
-        "detalle": "equipo IDIEM posando en terreno con chalecos y cascos IDIEM (foto elegida por MKT) · recorte con énfasis en el equipo; el letrero del recinto queda fuera",
-        "drive": "https://drive.google.com/file/d/13OZguEiuUeL8sPMZIhVNOFv29lLKVvb3/view",
+        "id": "IMG_1748",
+        "detalle": "edificio institucional de IDIEM con la bandera chilena (foto pedida por MKT 14-12-2026) · recorte cuadrado centrado en el acceso; la foto original es panorámica (1200×606), el recorte queda en 606×606",
+        "drive": "https://drive.google.com/file/d/18PPywvplLGoVQGTjesVsc_KAtG9PXv6P/view",
         "pos": "50% 50%"
       },
       "special": {
         "kicker": "¡FELIZ AÑO NUEVO!",
         "title": "Gracias por este<br>año <span class=\"fpred\">juntos</span>.",
-        "sub": "Por tu trabajo y tu confianza. ¡Vamos por un 2027 lleno de nuevos proyectos!"
+        "sub": "Por tu confianza y tu trabajo. ¡Vamos por un 2027 lleno de nuevos proyectos!"
       },
       "trace": "Saludo institucional — <strong>no traza a knowledge_id</strong>; posicionamiento indicado por MKT 16-11-2026 (ensayos, laboratorios de estructuras y materiales).",
       "created": "02-12-2026",
       "hist": [
+        {
+          "date": "14-12-2026",
+          "summary": "Ronda MKT: foto → IMG_1748 de la librería de Drive (edificio institucional de IDIEM con la bandera), recorte cuadrado centrado en el acceso; sale la foto del equipo en terreno. En los textos, primero los clientes y luego los colaboradores: el copy pasa a «Gracias a nuestros clientes y colaboradores…» y la bajada de la pieza a «Por tu confianza y tu trabajo.»."
+        },
         {
           "date": "17-11-2026",
           "summary": "Ronda MKT: foto → equipo IDIEM posando (WhatsApp 2026-10-19 15.30.18 (1)), recortada con énfasis en el equipo y sin el letrero del recinto; texto de la imagen reformulado: agradecido, emotivo y positivo, tratando de tú («Gracias por este año juntos.» · «Por tu trabajo y tu confianza. ¡Vamos por un 2027 lleno de nuevos proyectos!»)."

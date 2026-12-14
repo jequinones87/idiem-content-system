@@ -674,3 +674,13 @@ programado al 19-10-2026).
   próximo (muchos proyectos)**: emotivo, agradecido y positivo, **tratando de tú** («Gracias por este año juntos.» · «Por
   tu trabajo y tu confianza. ¡Vamos por un 2027 lleno de nuevos proyectos!»). Foto: **equipo IDIEM posando**, con el
   énfasis en las personas y no en el recinto (letrero del hospital fuera del recorte).
+- **2026-12-14** — Navidad y Año Nuevo (MKT, notas en el workstation de diciembre): **en los textos, primero los
+  clientes y después los colaboradores, de lo externo a lo interno**. Amplía la regla del 03-11 (que valía para los
+  saludos) a todos los textos de la pieza: copy, láminas y bajadas. Aplicado: #14 abre con «clientes que confían en
+  nuestro trabajo y colaboradores que ensayan, inspeccionan y estudian» (antes «equipos… y clientes»); #15 pasa a
+  «Gracias a nuestros clientes y colaboradores…» y la bajada de la pieza a «Por tu confianza y tu trabajo.»
+  ([Inferencia] el orden de la bajada no venía explícito en la nota; se aplicó el mismo criterio y MKT puede revertirlo).
+  Año Nuevo #15: foto → **IMG_1748** de la librería de Drive (edificio institucional de IDIEM con la bandera), recorte
+  cuadrado centrado en el acceso; reemplaza la foto del equipo en terreno del 17-11. La original es **panorámica
+  1200×606**, así que el recorte cuadrado queda en 606×606 para una pieza de 1080×1080: si existe el original en mayor
+  resolución, conviene pedirlo. El video de Navidad no cambia: ya decía clientes y después colaboradores.
