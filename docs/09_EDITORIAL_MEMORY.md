@@ -713,6 +713,6 @@ programado al 19-10-2026).
   sortea en cada render, para que el video sea reproducible y auditable — si MKT quiere otro reparto, se cambia a
   mano. Año Nuevo #15: la bajada de la pieza queda «Gracias por la confianza y el trabajo de este año. ¡Vamos por
   nuevos proyectos!» (la nota decía «en el título»; el título sigue siendo «Feliz 2027»). Copy reescrito por MKT y
-  tomado literal: agradecimiento en dos párrafos separados, «A quienes necesitaron nuestra expertiz para resolver sus
-  desafíos técnicos» y «gracias por el trabajo» en vez de «por el oficio» (466 caracteres).
+  tomado literal: agradecimiento en dos párrafos separados, «A quienes necesitaron nuestra experiencia para resolver sus
+  desafíos técnicos» («expertiz» corregido a «experiencia» con el visto bueno de MKT) y «gracias por el trabajo» en vez de «por el oficio» (466 caracteres).
 
