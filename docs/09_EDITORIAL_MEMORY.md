@@ -696,5 +696,12 @@ programado al 19-10-2026).
   cuadradas y verticales. Año Nuevo #15: título de la pieza → **«Feliz 2027»** (kicker «GRACIAS POR ESTE AÑO» para no
   repetir el saludo), bajada reformulada y copy reescrito para no repetir la frase de agradecimiento del post de
   Navidad ni el cierre «entregar, desde nuestros ensayos y laboratorios…, información técnica confiable para decidir».
-  **Pendiente:** el mosaico de colaboradores (00:13) necesita IMG_8426ALTA y los retratos CBR 1067/0734/0568, que
-  pesan 12–14 MB cada uno; el conector de Drive corta en 10 MB, así que hay que pedirlos comprimidos (≤ 5 MB).
+  Mosaico de colaboradores (00:13): entran **IMG_8426ALTA** (foto grupal, reemplaza la foto 3) y los retratos
+  **CBR 1067, 0734 y 0568** (reemplazan las fotos 6, 7 y 8); el mosaico pasa también a las dos bandas horizontales,
+  porque los retratos son verticales y la grupal horizontal y el recorte cuadrado los destrozaba. Las versiones
+  originales pesaban 12–14 MB y el conector de Drive corta en 10 MB: MKT subió copias comprimidas (0,9–1,8 MB, mismo
+  nombre terminado en «2»). **Regla operativa:** cuando una foto de la librería pase de ~6 MB, pedir a MKT una versión
+  comprimida en vez de buscar rodeos. Copy de LinkedIn de Navidad: MKT confirmó la corrección de concordancia
+  «una felices fiestas» → «**unas** felices fiestas».
+  **Pendiente de criterio:** el cierre del video sigue diciendo «Les deseamos una feliz Navidad.» mientras el copy
+  dice «felices fiestas»; informado a MKT, sin cambio hasta que lo definan.
