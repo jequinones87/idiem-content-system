@@ -705,3 +705,14 @@ programado al 19-10-2026).
   «una felices fiestas» → «**unas** felices fiestas».
   **Pendiente de criterio:** el cierre del video sigue diciendo «Les deseamos una feliz Navidad.» mientras el copy
   dice «felices fiestas»; informado a MKT, sin cambio hasta que lo definan.
+- **2026-12-15 (2ª ronda)** — Navidad y Año Nuevo (MKT, notas en el workstation). **Bandas de imágenes aprobadas**
+  como mecanismo de la plantilla de video. Regla nueva: **cuando varias imágenes se parezcan en estilo entre sí, hay
+  que repartirlas y no dejarlas juntas** (en el montaje del año se separan las dos piezas de marca con anillo rojo,
+  las dos camionetas y las dos tomas con dron; en el mosaico de colaboradores, los retratos y las dos fotos de
+  feria). [Inferencia] MKT escribió «de forma aleatoria»; el orden nuevo se dejó **fijo en el proyecto** y no se
+  sortea en cada render, para que el video sea reproducible y auditable — si MKT quiere otro reparto, se cambia a
+  mano. Año Nuevo #15: la bajada de la pieza queda «Gracias por la confianza y el trabajo de este año. ¡Vamos por
+  nuevos proyectos!» (la nota decía «en el título»; el título sigue siendo «Feliz 2027»). Copy reescrito por MKT y
+  tomado literal: agradecimiento en dos párrafos separados, «A quienes necesitaron nuestra expertiz para resolver sus
+  desafíos técnicos» y «gracias por el trabajo» en vez de «por el oficio» (466 caracteres).
+

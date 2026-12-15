@@ -486,6 +486,10 @@
       "hist": [
         {
           "date": "15-12-2026",
+          "summary": "2ª ronda MKT: la forma de mostrar las imágenes queda aprobada; como varias se parecen en estilo entre sí, se redistribuyen para que no queden juntas (en el montaje del año se separan las dos piezas de marca, las dos camionetas y los dos drones; en el mosaico de colaboradores se separan los retratos y las dos fotos de feria). El orden nuevo queda fijo en el proyecto, no se sortea en cada render, para que el video sea reproducible."
+        },
+        {
+          "date": "15-12-2026",
           "summary": "Ronda MKT: en el video, «Gracias a nuestros clientes · Por confiar en nosotros» y «…el trabajo de cada día en laboratorios, estudios y proyectos». Copy de LinkedIn editado por MKT en el workstation («una felices fiestas» → «unas felices fiestas», concordancia, confirmado por MKT). Montaje del año (00:04): salen triaxial (1) y edificio de salud (7), cambia la foto 3; entran tranque Carén, Lab Minero Digital, Infra Pública Resiliente y domo minero con dron, en una grilla nueva pensada para fotos horizontales. Mosaico de colaboradores (00:13): entran las 4 fotos pedidas por MKT (foto 3 grupal IMG_8426ALTA y retratos 1067, 0734 y 0568), en las versiones comprimidas que MKT subió al Drive; el mosaico pasa también a las dos bandas horizontales para respetar la proporción original de retratos y foto grupal."
         },
         {
@@ -558,11 +562,15 @@
       "special": {
         "kicker": "GRACIAS POR ESTE AÑO",
         "title": "Feliz <span class=\"fpred\">2027</span>",
-        "sub": "Gracias por confiar en nosotros y por el trabajo de este año. ¡Vamos por nuevos proyectos!"
+        "sub": "Gracias por la confianza y el trabajo de este año. ¡Vamos por nuevos proyectos!"
       },
       "trace": "Saludo institucional — <strong>no traza a knowledge_id</strong>; posicionamiento indicado por MKT 16-11-2026 (ensayos, laboratorios de estructuras y materiales).",
       "created": "02-12-2026",
       "hist": [
+        {
+          "date": "15-12-2026",
+          "summary": "2ª ronda MKT: la bajada de la pieza queda «Gracias por la confianza y el trabajo de este año. ¡Vamos por nuevos proyectos!» (la nota decía «en el título»; el título sigue siendo «Feliz 2027» y el texto pedido corresponde a la bajada). Copy de LinkedIn reescrito por MKT en el workstation y tomado literal: «A quienes necesitaron nuestra expertiz…» en párrafos separados y «gracias por el trabajo» en vez de «por el oficio»."
+        },
         {
           "date": "15-12-2026",
           "summary": "Ronda MKT: título de la pieza → «Feliz 2027» (el kicker pasa a «GRACIAS POR ESTE AÑO» para no repetir el saludo); bajada reformulada; copy reescrito: el agradecimiento ya no repite la frase del post de Navidad y el párrafo de cierre deja de decir «entregar, desde nuestros ensayos y laboratorios…, información técnica confiable para decidir»."
