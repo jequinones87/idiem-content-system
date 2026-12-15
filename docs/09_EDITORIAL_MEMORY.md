@@ -684,3 +684,17 @@ programado al 19-10-2026).
   cuadrado centrado en el acceso; reemplaza la foto del equipo en terreno del 17-11. La original es **panorámica
   1200×606**, así que el recorte cuadrado queda en 606×606 para una pieza de 1080×1080: si existe el original en mayor
   resolución, conviene pedirlo. El video de Navidad no cambia: ya decía clientes y después colaboradores.
+- **2026-12-15** — Navidad y Año Nuevo (MKT, notas en el workstation). Navidad #14: en el video, «Gracias a nuestros
+  clientes · **Por confiar en nosotros**» y «Por el trabajo de cada día en **laboratorios, estudios y proyectos**»;
+  MKT editó el copy de LinkedIn en el workstation (queda literal). Montaje del año: salen triaxial (1) y edificio de
+  salud (7), cambia la foto 3 (profesional con planos); entran **tranque Carén**, **pieza Lab Minero Digital**,
+  **pieza Infra Pública Resiliente** y **domo minero con dron**. Como esas imágenes son de formatos y estilos
+  distintos (dos son piezas de marca con anillo rojo, no fotos), MKT pidió **otra forma de mostrarlas**: la grilla
+  cuadrada 4×2 se reemplaza por **dos bandas horizontales que derivan en sentidos opuestos**, con cada imagen entera
+  en su proporción (`montage.rows` / `steps[].rows` con `{src, ar}` en `idiem-navidad/src/navidad.json`). Es un
+  mecanismo de la plantilla de video, no una variante de un post: sirve para cualquier mezcla de horizontales,
+  cuadradas y verticales. Año Nuevo #15: título de la pieza → **«Feliz 2027»** (kicker «GRACIAS POR ESTE AÑO» para no
+  repetir el saludo), bajada reformulada y copy reescrito para no repetir la frase de agradecimiento del post de
+  Navidad ni el cierre «entregar, desde nuestros ensayos y laboratorios…, información técnica confiable para decidir».
+  **Pendiente:** el mosaico de colaboradores (00:13) necesita IMG_8426ALTA y los retratos CBR 1067/0734/0568, que
+  pesan 12–14 MB cada uno; el conector de Drive corta en 10 MB, así que hay que pedirlos comprimidos (≤ 5 MB).

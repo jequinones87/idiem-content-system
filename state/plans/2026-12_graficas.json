@@ -464,12 +464,12 @@
           {
             "icon": "hard-hat",
             "title": "Gracias a nuestros <span class=\"c2rb\">clientes</span>",
-            "body": "Por confiar en nuestros ensayos, laboratorios e inspecciones."
+            "body": "Por confiar en nosotros."
           },
           {
             "icon": "users",
             "title": "Gracias a nuestros <span class=\"c2rb\">colaboradores</span>",
-            "body": "Por el trabajo de cada día en laboratorios, obras y faenas."
+            "body": "Por el trabajo de cada día en laboratorios, estudios y proyectos."
           }
         ],
         "cierre": {
@@ -484,6 +484,10 @@
       },
       "created": "02-12-2026",
       "hist": [
+        {
+          "date": "15-12-2026",
+          "summary": "Ronda MKT: en el video, «Gracias a nuestros clientes · Por confiar en nosotros» y «…el trabajo de cada día en laboratorios, estudios y proyectos». Copy de LinkedIn editado por MKT en el workstation. Montaje del año (00:04): salen triaxial (1) y edificio de salud (7), cambia la foto 3; entran tranque Carén, Lab Minero Digital, Infra Pública Resiliente y domo minero con dron, en una grilla nueva pensada para fotos horizontales. Mosaico de colaboradores (00:13): pendiente, las 4 fotos pedidas pesan 12–14 MB y no se pueden descargar del Drive."
+        },
         {
           "date": "14-12-2026",
           "summary": "Ronda MKT: en los textos, primero los clientes y después los colaboradores (de lo externo a lo interno). El copy de LinkedIn abre con «clientes que confían en nuestro trabajo y colaboradores que ensayan…»; el carrusel/video ya tenía ese orden y no cambia."
@@ -538,7 +542,7 @@
         "published": "media/p14_navidad_musica.mp4",
         "silent_published": "media/p14_navidad.mp4",
         "seconds": 22.0,
-        "how": "Remotion (repo <code>motion-graphics-ia</code>, proyecto <code>idiem-navidad</code>): imagen navideña, montaje del año 4×2: triaxial, camioneta IDIEM (Mano del Desierto, MKT), profesional IDIEM con planos, sondaje, camioneta IDIEM en faena minera, dron de inspección, edificio en obra y casco IDIEM sobre vigas de acero (6 fotos de MKT) («2026 · Un año más al servicio del país»), gracias a clientes y luego a colaboradores con mosaico 4×2 de 8 fotos del equipo (5 compartidas por MKT + 3 de la librería ya publicadas)",
+        "how": "Remotion (repo <code>motion-graphics-ia</code>, proyecto <code>idiem-navidad</code>): imagen navideña; montaje del año en <strong>dos bandas horizontales</strong> que derivan en sentidos opuestos, con cada imagen entera en su proporción (casco sobre vigas, tranque Carén, sondaje, pieza Lab Minero Digital, camioneta en faena minera, pieza Infra Pública Resiliente, dron de inspección, domo minero con dron y camioneta en la Mano del Desierto) («2026 · Un año más al servicio del país»); gracias a clientes y luego a colaboradores, con las fotos del equipo en las mismas bandas",
         "music": "«Warm Christmas Swing» (pista entregada por MKT 04-11-2026; metadatos: generada con Suno): primeros 22 s, fade-out de 3,5 s al cierre (18,5→22 s), normalizada a −17 LUFS. Original en design_system/assets/month_2026-12/audio/. Requiere confirmar derechos de uso comercial."
       }
     },
@@ -552,13 +556,17 @@
         "pos": "50% 50%"
       },
       "special": {
-        "kicker": "¡FELIZ AÑO NUEVO!",
-        "title": "Gracias por este<br>año <span class=\"fpred\">juntos</span>.",
-        "sub": "Por tu confianza y tu trabajo. ¡Vamos por un 2027 lleno de nuevos proyectos!"
+        "kicker": "GRACIAS POR ESTE AÑO",
+        "title": "Feliz <span class=\"fpred\">2027</span>",
+        "sub": "Gracias por confiar en nosotros y por el trabajo de este año. ¡Vamos por nuevos proyectos!"
       },
       "trace": "Saludo institucional — <strong>no traza a knowledge_id</strong>; posicionamiento indicado por MKT 16-11-2026 (ensayos, laboratorios de estructuras y materiales).",
       "created": "02-12-2026",
       "hist": [
+        {
+          "date": "15-12-2026",
+          "summary": "Ronda MKT: título de la pieza → «Feliz 2027» (el kicker pasa a «GRACIAS POR ESTE AÑO» para no repetir el saludo); bajada reformulada; copy reescrito: el agradecimiento ya no repite la frase del post de Navidad y el párrafo de cierre deja de decir «entregar, desde nuestros ensayos y laboratorios…, información técnica confiable para decidir»."
+        },
         {
           "date": "14-12-2026",
           "summary": "Ronda MKT: foto → IMG_1748 de la librería de Drive (edificio institucional de IDIEM con la bandera), recorte cuadrado centrado en el acceso; sale la foto del equipo en terreno. En los textos, primero los clientes y luego los colaboradores: el copy pasa a «Gracias a nuestros clientes y colaboradores…» y la bajada de la pieza a «Por tu confianza y tu trabajo.»."
