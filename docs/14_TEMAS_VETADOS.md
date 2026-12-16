@@ -81,6 +81,21 @@ Fiscal · ISO 9001:2015"). Quedó marcado `BLOCKED_TOPIC` / `do_not_publish` en
 `content/archive/2026-11.json` y en `state/plans/2026-11_*.json`; el texto se conserva
 **solo como evidencia de auditoría**, nunca como referencia editorial.
 
+> ⚠️ **Ese post alcanzó a publicarse en LinkedIn el 2026-11-20** (confirmado por MKT el
+> 2026-12-16). **Estas reglas impiden crear contenido nuevo con el tema vetado; no retiran
+> lo ya publicado.** El takedown es manual y lo hace MKT. Mientras no se confirme, el
+> archivo mensual lleva `takedown_status: "PENDIENTE"`; al retirarlo se cambia a
+> `"RETIRADO"` con la fecha.
+
+### Qué hacer cuando un veto alcanza a contenido ya publicado
+
+1. Marcar la pieza en `content/archive/AAAA-MM.json` y en `state/plans/`:
+   `takedown_required: true`, `takedown_status: "PENDIENTE"`, `published_on`.
+2. Avisar a MKT para que lo baje de LinkedIn; el repo no puede hacerlo.
+3. Al confirmar, pasar `takedown_status` a `"RETIRADO"` con la fecha.
+4. Revisar si el mismo tema quedó en piezas anteriores:
+   `PYTHONPATH=src python3 -m idiem.editorial_qa --month AAAA-MM` sobre los meses archivados.
+
 **Pendiente de confirmación con MKT:**
 
 1. `WEB-086` / `WEB-138` *Certificación de proyectos habitacionales*: bloqueados por

@@ -53,8 +53,9 @@ Estas nacen de correcciones del equipo. Son de aplicación obligatoria.
   plantas de hormigón. Regla ejecutable: `config/blocked_topics.json` (BLK-001); detalle:
   `docs/14_TEMAS_VETADOS.md`.
   **Ejemplo de lo que NO debe detallarse en redes** (entregado por MKT): el post #8 de noviembre 2026,
-  "Calidad en los informes · Asesoría a Inspección Fiscal · ISO 9001:2015" (`PLAN-KB-IPR-001-08`),
-  retirado como `BLOCKED_TOPIC`.
+  "Calidad en los informes · Asesoría a Inspección Fiscal · ISO 9001:2015" (`PLAN-KB-IPR-001-08`).
+  **Alcanzó a publicarse el 2026-11-20**; queda `BLOCKED_TOPIC` y con **takedown manual pendiente**
+  en LinkedIn. El bloqueo del repo impide repetirlo, no retira lo ya publicado.
   **Por qué se hizo ejecutable:** la regla de 19-10-2026 existía solo como texto y el post #8 —ya
   armado el 01-10— se programó igual. Una regla que vive solo en un documento no detiene una grilla
   que ya estaba hecha.
@@ -159,6 +160,12 @@ como regla para **diciembre en adelante**. Se recorre **antes** de presentar la 
     de ISO 9001:2015 sin confirmar; desde diciembre, el VERIFY se cierra con MKT o el dato sale del copy.
 16. Workstation con el historial de cambios poblado en cada ronda (09-04); cada ronda MKT se registra en la
     bitácora y, al cerrar el mes, se archiva con estados (`design_system/archive_month_plan.py`).
+17. **Cuando MKT fija una restricción nueva, repasar las grillas ya armadas y los meses archivados, no solo
+    los posts futuros** (16-12). El veto de AITO del 19-10 no alcanzó al #8 de noviembre —armado el 01-10—
+    y el post se publicó el 20-11. Chequeo: `PYTHONPATH=src python3 -m idiem.blocked_topics "texto"` o
+    `python -m idiem.editorial_qa --month AAAA-MM` sobre los meses ya cerrados.
+18. **Un veto no retira lo publicado.** Si alcanza a una pieza ya en LinkedIn, marcarla con
+    `takedown_required` / `takedown_status` y pedir a MKT que la baje; el repo no puede hacerlo (16-12).
 
 ## Estilo y tono del copy (voz de marca, según ediciones aprobadas por MKT)
 
@@ -290,8 +297,13 @@ programado al 19-10-2026).
   (`src/idiem/blocked_topics.py`, `tests/test_blocked_topics.py`); (3) post #8 retirado
   (`BLOCKED_TOPIC` / `do_not_publish`) en `content/archive/2026-11.*` y `state/plans/2026-11_*`;
   (4) documentado en `docs/14_TEMAS_VETADOS.md` y en `CLAUDE.md`.
-  Pendiente con MKT: si el post #8 alcanzó a publicarse el 20-11, bajarlo de LinkedIn; y si
-  `WEB-086/138` (certificación de proyectos habitacionales) se desbloquea como servicio propio.
+  **MKT confirma el mismo 16-12 que el post #8 SÍ se publicó el 2026-11-20**: queda
+  `takedown_required` con `takedown_status: PENDIENTE` hasta que MKT lo baje de LinkedIn.
+  Barrido de los meses archivados (sep, oct, nov) con el detector: el #8 es la única pieza
+  publicada con el tema; septiembre y octubre están limpios.
+  Pendiente con MKT: bajar el #8 de LinkedIn; si `WEB-086/138` (certificación de proyectos
+  habitacionales) se desbloquea como servicio propio; y si el veto cubre solo el servicio ITO
+  o también toda mención de "inspección técnica" en piezas de otros servicios.
 
 - **2026-08-24** — Post 1 → foto acuerdo/ejecutivos; post 3 → foto pixelada cambiada
   (casco+tablet); post 9 → hospital distinto; post 11 → edificio en construcción.

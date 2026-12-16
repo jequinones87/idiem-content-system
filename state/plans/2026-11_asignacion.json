@@ -171,7 +171,13 @@
       "blocked_topic_id": "BLK-001",
       "blocked_on": "2026-12-16",
       "blocked_by": "MKT",
-      "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/14_TEMAS_VETADOS.md."
+      "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/14_TEMAS_VETADOS.md.",
+      "previous_status": "PUBLICADO",
+      "published_on": "2026-11-20",
+      "published_confirmed_by": "MKT (2026-12-16)",
+      "takedown_required": true,
+      "takedown_status": "PENDIENTE",
+      "takedown_note": "Publicado en LinkedIn el 2026-11-20 y vetado después (BLK-001, MKT 2026-12-16). Hay que BAJARLO de LinkedIn a mano: ninguna barrera del repo retira un post ya publicado. Actualizar takedown_status a RETIRADO con la fecha cuando MKT confirme."
     },
     {
       "seq": 9,
@@ -265,6 +271,10 @@
     {
       "date": "2026-12-16",
       "decision": "MKT veta el tema ITO (inspección técnica de obra, inspección de obra, asesoría a la Inspección Fiscal) para todo contenido público. El #8 queda retirado. Regla ejecutable en config/blocked_topics.json (BLK-001)."
+    },
+    {
+      "date": "2026-12-16",
+      "decision": "MKT confirma que el #8 SÍ se publicó en LinkedIn el 2026-11-20, antes del veto. Queda pendiente bajarlo de LinkedIn (takedown manual)."
     }
   ],
   "removed": [

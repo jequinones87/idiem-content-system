@@ -24,7 +24,9 @@
         "month": "2026-11",
         "date": "2026-11-20",
         "theme": "Asesoría a Inspección Fiscal con sistema ISO 9001:2015",
-        "note": "Ejemplo entregado por MKT (2026-12-16) de lo que NO debe detallarse en redes. Archivado como BLOCKED_TOPIC en content/archive/2026-11.json; se conserva solo como evidencia de auditoría."
+        "note": "Ejemplo entregado por MKT (2026-12-16) de lo que NO debe detallarse en redes. SE PUBLICÓ en LinkedIn el 2026-11-20, antes del veto; requiere takedown manual (takedown_status PENDIENTE en content/archive/2026-11.json). Archivado como BLOCKED_TOPIC; el texto se conserva solo como evidencia de auditoría.",
+        "published_on": "2026-11-20",
+        "takedown_required": true
       },
       "copy_terms": [
         "ITO",
@@ -84,6 +86,9 @@
       "needs_mkt_decision": [
         "WEB-086 / WEB-138 'Certificación de proyectos habitacionales': bloqueados por rama (cuelgan de Inspección de obra) y porque su texto declara inspección técnica en terreno. Confirmar si se desbloquea como servicio propio redactado sin términos ITO.",
         "Confirmar si el veto cubre solo el servicio ITO o también toda mención de 'inspección técnica' dentro de piezas de otros servicios. La configuración actual bloquea ambos (fail closed)."
+      ],
+      "limitations": [
+        "Estas reglas impiden CREAR contenido nuevo con el tema vetado; no retiran contenido ya publicado. El takedown en LinkedIn es manual y lo hace MKT."
       ]
     }
   ]

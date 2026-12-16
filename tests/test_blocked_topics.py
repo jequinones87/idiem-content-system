@@ -132,3 +132,30 @@ def test_november_post_8_is_retired(bt):
     assert post.get("status") == "BLOCKED_TOPIC"
     assert post.get("do_not_publish") is True
     assert post.get("blocked_topic_id") == "BLK-001"
+
+
+def test_november_post_8_takedown_is_tracked():
+    """Se publicó el 2026-11-20 antes del veto: el retiro de LinkedIn es manual
+    y queda registrado hasta que MKT lo confirme."""
+    archive = json.loads(
+        (CONFIG_DIR.parent / "content" / "archive" / "2026-11.json").read_text(encoding="utf-8")
+    )
+    post = next(p for p in archive["posts"] if p["content_id"] == "PLAN-KB-IPR-001-08")
+    assert post.get("published_on") == "2026-11-20"
+    assert post.get("takedown_required") is True
+    assert post.get("takedown_status") in ("PENDIENTE", "RETIRADO")
+
+
+def test_no_other_archived_post_uses_a_blocked_topic(bt):
+    """Barrido de los meses ya archivados: ninguna otra pieza quedó dentro del veto."""
+    offenders = []
+    for path in sorted((CONFIG_DIR.parent / "content" / "archive").glob("*.json")):
+        for post in json.loads(path.read_text(encoding="utf-8")).get("posts", []):
+            c, g = post.get("copy") or {}, post.get("graphic") or {}
+            blob = " ".join(str(x) for x in (
+                c.get("full", ""), c.get("hook", ""), c.get("body", ""), c.get("cta", ""),
+                post.get("subtheme", ""), g.get("svc", ""), g.get("msg", ""), g.get("baseline", ""),
+            ))
+            if bt.violations(blob) and post.get("status") != "BLOCKED_TOPIC":
+                offenders.append(f"{path.stem}/{post.get('content_id')}")
+    assert offenders == [], f"piezas archivadas con tema vetado sin marcar: {offenders}"

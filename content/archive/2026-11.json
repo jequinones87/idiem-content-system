@@ -751,13 +751,18 @@
           "claim"
         ]
       },
-      "previous_status": "PROGRAMADO",
+      "previous_status": "PUBLICADO",
       "do_not_publish": true,
       "blocked_topic_id": "BLK-001",
       "blocked_on": "2026-12-16",
       "blocked_by": "MKT",
       "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/14_TEMAS_VETADOS.md.",
-      "retention_note": "Copy y gráfica se conservan SOLO como evidencia de auditoría del veto; no se publican, no se reutilizan y no sirven de referencia editorial."
+      "retention_note": "Copy y gráfica se conservan SOLO como evidencia de auditoría del veto; no se publican, no se reutilizan y no sirven de referencia editorial.",
+      "published_on": "2026-11-20",
+      "published_confirmed_by": "MKT (2026-12-16)",
+      "takedown_required": true,
+      "takedown_status": "PENDIENTE",
+      "takedown_note": "Publicado en LinkedIn el 2026-11-20 y vetado después (BLK-001, MKT 2026-12-16). Hay que BAJARLO de LinkedIn a mano: ninguna barrera del repo retira un post ya publicado. Actualizar takedown_status a RETIRADO con la fecha cuando MKT confirme."
     },
     {
       "seq": 9,
@@ -1040,9 +1045,9 @@
       }
     }
   ],
-  "publication_note": "publicado ×1, programado ×10, vetado ×1 (BLK-001 ITO, 2026-12-16)",
+  "publication_note": "Estados congelados al generar el archivo (19-10-2026) y NO reverificados contra LinkedIn, salvo el #8: MKT confirmó el 2026-12-16 que se publicó el 2026-11-20. El resto figura como programado; el mes ya transcurrió, así que esos estados están sin confirmar.",
   "verify_before_publish": [
     "#8 vigencia de la certificación ISO 9001:2015"
   ],
-  "blocked_topics_note": "2026-12-16 — MKT vetó el tema ITO (BLK-001). El post #8 (PLAN-KB-IPR-001-08) queda BLOCKED_TOPIC / do_not_publish. El mes efectivo baja de 12 a 11 piezas."
+  "blocked_topics_note": "2026-12-16 — MKT vetó el tema ITO (BLK-001). El #8 (PLAN-KB-IPR-001-08) pasa a BLOCKED_TOPIC / do_not_publish, PERO ya se había publicado el 2026-11-20: requiere takedown manual en LinkedIn (takedown_status PENDIENTE). Ninguna barrera del repo retira un post publicado."
 }
