@@ -1,0 +1,390 @@
+{
+ "month": "2027-01",
+ "status": "COPIES v5 — rondas MKT 1 a 4 aplicadas; videos de 48 s y 40 s, con y sin música.",
+ "note": "Largo de referencia 900 caracteres (objetivo 820-880), flexible desde el 19-10-2026. Los copies que superan 900 llevan motivo en length_override.",
+ "copies": {
+  "1": "🔧 En una faena la inspección suele subir: estructuras, soportes, equipos. Lo que está abajo casi nunca entra al recorrido.\n\nFundaciones, muros de contención y túneles sostienen al resto de la operación, pero su deterioro avanza donde nadie mira. Cuando el daño se vuelve visible, ya pasó por etapas que nadie registró.\n\nPor eso la obra civil se evalúa como parte del programa de integridad y no como un anexo: con un criterio de inspección propio, acorde a cómo se comporta un elemento enterrado o de contención. 🧱\n\nEn #IDIEM aplicamos gestión de vulnerabilidad e integridad estructural a la infraestructura de obra civil de la operación minera: fundaciones, muros y túneles.\n\n¿Cuándo entró por última vez la obra civil a tu plan de inspección?\n\n#IDIEM #Minería #IntegridadEstructural #Geotecnia #ObrasCiviles",
+  "2": "🏥 Coordinar una obra hospitalaria no es que todos decidan sobre todo.\n\nEl reproceso aparece cuando una decisión cruza etapas sin un responsable claro. Y cada etapa tiene las suyas:\n* Anteproyecto: marco normativo, cargas críticas y continuidad del servicio.\n* Diseño coordinado: potencia, respaldo, espacios técnicos y rutas.\n* Construcción: cambios controlados y trazabilidad.\n* Puesta en servicio: pruebas y evidencia.\n\nCuando una queda sin dueño, la discusión vuelve más tarde, con la obra avanzada y el plazo comprometido. 🔍\n\nEn #IDIEM acompañamos esa coordinación con revisión del Programa Médico Arquitectónico, análisis de constructibilidad y coordinación BIM/MEP.\n\n👉 Desliza para ver qué se decide en cada etapa.\n\n#IDIEM #Hospitales #InfraestructuraDeSalud #BIM #Construcción",
+  "3": "🔎 Pides «el ensayo» de una unión HDPE. ¿Qué queda demostrado con él?\n\nNo todos responden lo mismo. En una línea de HDPE conviven dos familias:\n* Ensayos no destructivos: revisan la unión sin dañarla y permiten controlarla en terreno.\n* Ensayos mecánicos: llevan la unión a condiciones de carga para medir su comportamiento.\n\nJuntos verifican que la unión cumple lo que el proyecto exige. Por separado, cada uno deja una parte de la pregunta sin responder. ⚙️\n\nEsa es la diferencia entre tener un resultado y tener una verificación: el control se define por lo que el proyecto le pide a la línea, no por lo que es más rápido de medir.\n\nEn #IDIEM realizamos ensayos no destructivos y ensayos mecánicos en uniones soldadas de HDPE para procesos mineros.\n\nConoce el alcance del control de uniones HDPE en idiem.cl\n\n#IDIEM #HDPE #Ensayos #Minería #ControlDeCalidad",
+  "4": "🏔️ Cuando llueve fuerte no todas las quebradas responden igual. Y eso se puede leer antes de la lluvia.\n\nLa susceptibilidad de generar un aluvión no depende solo del agua que cae: depende de cómo es la quebrada. Se evalúan factores que ya están en el territorio:\n* Geología y geotecnia: qué unidad geológica hay y cómo es el suelo o la roca.\n* Geomorfología: pendientes y red de drenaje.\n* Cobertura vegetal, acumulación de nieve y vertientes.\n* Intervención humana y eventos anteriores en la misma quebrada.\n\nEse cruce indica cuánto material hay disponible para ser arrastrado y con qué facilidad puede movilizarse. 🔍\n\nEn #IDIEM evaluamos la susceptibilidad de generación de aluviones dentro de los estudios básicos y de terreno de la gestión del riesgo aluvional.\n\n¿Tienes una quebrada que te preocupa? Conversemos con nuestros especialistas.\n\n#IDIEM #Aluviones #GestiónDelRiesgo #Quebradas",
+  "5": "⚙️ Un elemento mecánico falla en plena operación. Se reemplaza, la faena sigue… y la causa queda sin respuesta.\n\nSi no se determina por qué falló, el reemplazo repite la historia. Un peritaje de falla reconstruye el origen: el material, las condiciones de servicio, la carga real, el desgaste y el modo en que la pieza cedió.\n\nLo que entrega no es un diagnóstico aislado. Es la información para decidir si lo que cambia es el componente, la condición de operación o el criterio de mantenimiento. 🔍\n\nSin esa respuesta cada reemplazo queda como una apuesta. Con ella, la decisión deja de depender de la última falla.\n\nEn #IDIEM realizamos peritajes de fallas estructurales y mecánicas en elementos mecánicos de la operación minera.\n\nConoce cómo se reconstruye el origen de una falla en idiem.cl\n\n#IDIEM #Minería #Peritajes #Confiabilidad #Ensayos",
+  "6": "🔍 «Todas las soldaduras quedaron verificadas». Rara vez es así, y tampoco es lo que corresponde.\n\nLa inspección de soldaduras se hace por muestreo, según un plan de inspección: define qué uniones se revisan, con qué técnica y con qué criterio de aceptación.\n\nY se trabaja por capas:\n* Inspección visual y superficial: lo que puede detectarse desde fuera.\n* Detección de defectos internos: lo que la superficie no muestra.\n\nLo que sí se califica, uno a uno, es el procedimiento de soldadura y el soldador que lo ejecuta. ✅\n\nEn #IDIEM realizamos ensayos no destructivos en soldadura y calificación de procedimientos y soldadores para minería y maestranzas.\n\nLa pregunta útil no es cuántas soldaduras se revisaron, sino con qué plan.\n\n#IDIEM #END #Soldadura #Minería #ControlDeCalidad",
+  "7": "🏥 Una sala de imagenología concentra, en un solo recinto, casi todo lo difícil de un hospital.\n\nBlindaje de plomo en muros y puertas, vidrio plomado en la sala de comando, losas reforzadas por el peso del equipo, climatización independiente y redes de oxígeno y aspiración. Todo eso convive en pocos metros cuadrados.\n\nCuando el equipamiento se define tarde, los cielos técnicos y los shafts ya están resueltos para otra cosa, y las redes eléctricas, de clima y de gases clínicos terminan superpuestas. 🔧\n\nEn #IDIEM apoyamos esa coordinación con análisis de constructibilidad y revisión de especialidades, antes de que el problema llegue a la obra.\n\n📩 Escríbenos si tu proyecto de salud está definiendo sus recintos críticos.\n\n#IDIEM #Hospitales #InfraestructuraDeSalud #Especialidades",
+  "8": "🏗️ Rehabilitar una estructura empieza antes del proyecto: por saber qué hay realmente construido.\n\nLa secuencia importa, porque cada etapa condiciona la siguiente:\n* Levantamiento de las condiciones existentes.\n* Diagnóstico del estado actual.\n* Desarrollo de alternativas de solución.\n* Ingeniería de rehabilitación.\n\nCon soporte directo de laboratorios en las etapas que lo requieren, para que el diagnóstico se apoye en ensayos y no en supuestos. 🔍\n\nSaltarse el levantamiento no ahorra tiempo: lo traslada al final, cuando la solución ya está comprometida y corregirla cuesta más.\n\nEn #IDIEM desarrollamos la revisión integral de proyectos de rehabilitación de infraestructura de operaciones mineras.\n\n👉 Desliza para ver qué entrega cada etapa.\n\n#IDIEM #Minería #Rehabilitación #Estructuras #Laboratorios",
+  "9": "💧 ¿Cuánta agua subterránea hay realmente disponible?\n\nLa respuesta no se obtiene perforando para ver qué pasa. Se estudia antes: cómo se comporta el acuífero, cuánto se recarga y cuánto puede extraerse sin comprometerlo en el tiempo.\n\nEso exige caracterizar el recurso en gabinete y en terreno, y después modelar. El modelo no reemplaza a la medición: la ordena y permite proyectar escenarios. 📐\n\nEn #IDIEM realizamos estudios hidrogeológicos para disponibilidad de agua subterránea y modelación hidrológica, hidrogeológica y de recursos hídricos, con trabajo de terreno, mediciones y supervisión técnica.\n\nConoce el alcance de nuestros estudios de recursos hídricos en idiem.cl\n\n#IDIEM #RecursosHídricos #Hidrogeología #AguaSubterránea",
+  "10": "🏥 En una obra hospitalaria los cambios no vienen todos del mismo lugar. Y eso define cómo se gestionan.\n\nTienen cuatro orígenes:\n* Clínico: nuevos flujos, recintos, capacidades o equipamiento.\n* Técnico: rediseños por interferencias, constructibilidad, suelos, especialidades o seguridad.\n* Normativo: exigencias de la autoridad.\n* Contractual: ajustes de alcance y condiciones.\n\nClasificar el origen es el primer paso para documentar el cambio a tiempo. Ejecutarlo sin orden formal, valorización ni análisis de plazo deja el reclamo como una discusión retrospectiva, difícil de probar. 🔍\n\nEn #IDIEM realizamos diagnóstico contractual en proyectos de salud.\n\nAntes de discutir un cambio, vale preguntarse de dónde nació.\n\n#IDIEM #Hospitales #IngenieríaContractual #InfraestructuraDeSalud",
+  "11": "⛏️ El macizo rocoso no se comporta como dice la tabla: se comporta como es.\n\nLos parámetros con que se diseña un talud, una excavación o una fundación en roca salen de ensayos sobre el material real: resistencia, deformabilidad y comportamiento ante carga.\n\nSin esos valores el diseño queda apoyado en rangos de referencia que pueden no representar la roca de ese sitio. Con ellos, el margen deja de ser una suposición y pasa a ser un dato. 📐\n\nLos ensayos se hacen sobre muestras del propio macizo, para que el valor que llega al cálculo venga del mismo material que va a trabajar.\n\nEn #IDIEM realizamos ensayos de mecánica de rocas para la industria minera.\n\nRevisa el alcance del laboratorio de rocas en idiem.cl\n\n#IDIEM #MecánicaDeRocas #Geotecnia #Minería #Laboratorio",
+  "12": "💧 Dos cuencas en estudio, de Biobío a Magallanes: el agua se planifica a esa escala, no obra por obra.\n\nUna decisión tomada obra por obra puede resolver un punto y desordenar el resto del sistema. A escala de cuenca se ve lo que una obra aislada no muestra: de dónde viene el agua, cuánta hay, quién la usa y qué ocurre cuando cambia el régimen.\n\nEso exige caracterizar el recurso en gabinete y en terreno, y modelar el sistema completo. 📐\n\nEn #IDIEM analizamos la cuenca del Biobío para la formulación de su plan estratégico de recursos hídricos y los recursos hídricos de las cuencas de la Región de Magallanes y de la Antártica Chilena, ambos para la DGA.\n\nConversemos sobre la planificación hídrica de tu territorio.\n\n#IDIEM #RecursosHídricos #Cuencas #InfraestructuraPública",
+  "13": "🧱 El hormigón de una faena no enfrenta las condiciones del catálogo.\n\nLa infraestructura de una operación minera lo somete a condiciones de servicio exigentes y distintas a las de una obra urbana. Ahí la pregunta deja de ser qué dosificación usar y pasa a ser cómo se comporta este hormigón en estas condiciones.\n\nResponderla no se resuelve con control de recepción: requiere investigación y desarrollo sobre el material, con ensayos que reproduzcan lo que el hormigón va a vivir. 🔬\n\nEn #IDIEM trabajamos en tecnología del hormigón aplicada a infraestructura de operación minera, con investigación y desarrollo.\n\nConoce nuestras líneas de trabajo en tecnología del hormigón en idiem.cl\n\n#IDIEM #Hormigón #Minería #Materiales #Laboratorio",
+  "14": "♻️ Un edificio público sustentable no se declara: se acredita.\n\nLas certificaciones piden evidencia verificable del desempeño del edificio, no una intención de diseño. La diferencia es práctica: un requisito puede estar resuelto en el proyecto y, aun así, no poder demostrarse si nadie generó el respaldo cuando correspondía.\n\nAcreditar implica:\n* Definir desde el proyecto a qué estándar se va a certificar.\n* Reunir la evidencia técnica que cada requisito exige.\n* Verificar el desempeño con mediciones y ensayos.\n* Sostener la documentación durante toda la obra.\n\nCuando este trabajo parte tarde, la certificación se vuelve un trámite de cierre y pierde la oportunidad de mejorar el edificio. 🔍\n\nEn #IDIEM acompañamos procesos de certificación CES y LEED en el sector público.\n\n👉 Desliza para ver qué exige acreditar.\n\n#IDIEM #Sustentabilidad #CES #LEED #InfraestructuraPública",
+  "15": "🏥 Un diseño puede estar completo en los planos y, al mismo tiempo, no conversar con la operación clínica.\n\nEs una de las fuentes de controversia más frecuentes en obras de salud: un diseño de licitación inmaduro, superficies y recintos críticos ambiguos, criterios que no coinciden con cómo va a funcionar el servicio.\n\nEl problema no aparece en obra. Aparece cuando ya se comprometieron plazo y precio. Por eso el Programa Médico Arquitectónico, el alcance y la constructibilidad se validan antes de ese compromiso. ✅\n\nEn #IDIEM realizamos revisión del Programa Médico Arquitectónico y análisis de prefactibilidad de un reclamo en proyectos de salud.\n\n📩 Si estás por licitar, o ya estás en obra, escríbenos.\n\n#IDIEM #Hospitales #Licitaciones #IngenieríaContractual",
+  "16": "🛸 Antes de evaluar una estructura hay que poder verla completa, incluso donde nadie puede subir.\n\nEl levantamiento de información técnica en terreno combina varias miradas, porque ninguna por sí sola alcanza:\n* Inspección visual: lo accesible, con criterio de especialista.\n* Inspección aérea con dron: lo que está en altura o sin acceso seguro.\n* Termografía: lo que no se ve, pero se manifiesta como temperatura.\n* Escáner láser: la geometría real, medida.\n\nCon eso se construyen modelos 3D que representan la condición existente y no la proyectada. 📐\n\nEn #IDIEM realizamos levantamiento de información técnica en terreno e inspección aérea con modelamiento 3D para infraestructura minera.\n\n¿Necesitas levantar la condición real de un activo? Hablemos.\n\n#IDIEM #Minería #Dron #Termografía #Integridad"
+ },
+ "carousels": {
+  "2": {
+   "portada": {
+    "kicker": "OBRA HOSPITALARIA",
+    "title": "¿Quién decide <span class=\"c2rt\">qué</span>?"
+   },
+   "intermedias": [
+    {
+     "icon": "clipboard-check",
+     "title": "En <span class=\"c2rb\">anteproyecto</span>",
+     "body": "Se fija el marco normativo aplicable, las cargas críticas y los requisitos de continuidad del servicio. Definirlo aquí evita rediseños cuando el proyecto ya está comprometido."
+    },
+    {
+     "icon": "layers",
+     "title": "En <span class=\"c2rb\">diseño</span>",
+     "body": "Potencia, respaldo, espacios técnicos y rutas se coordinan entre especialidades. Es la etapa en que las interferencias se resuelven en el plano y no en la obra."
+    },
+    {
+     "icon": "hard-hat",
+     "title": "En <span class=\"c2rb\">construcción</span>",
+     "body": "Los cambios se gestionan con orden formal y trazabilidad. Documentarlos a tiempo es lo que permite sostener después su impacto en plazo y costo."
+    },
+    {
+     "icon": "circle-check",
+     "title": "En <span class=\"c2rb\">puesta en servicio</span>",
+     "body": "Las pruebas integradas y la evidencia cierran el proyecto. Si algo quedó sin dueño en las etapas previas, aparece aquí, con el hospital por recibir."
+    }
+   ],
+   "cierre": {
+    "bajada": "En IDIEM acompañamos la coordinación de proyectos hospitalarios con revisión del Programa Médico Arquitectónico, análisis de constructibilidad y coordinación BIM/MEP."
+   }
+  },
+  "4": {
+   "portada": {
+    "kicker": "SUSCEPTIBILIDAD ALUVIONAL",
+    "title": "Las quebradas no<br>responden <span class=\"c2rt\">igual</span>"
+   },
+   "intermedias": [
+    {
+     "icon": "mountain",
+     "title": "Geología y <span class=\"c2rb\">geotecnia</span>",
+     "body": "Qué unidad geológica hay y cómo es el suelo o la roca. De ahí sale cuánto material está disponible para ser arrastrado."
+    },
+    {
+     "icon": "route",
+     "title": "Pendientes y <span class=\"c2rb\">drenaje</span>",
+     "body": "La forma de la quebrada y su red de drenaje definen por dónde y con qué energía puede bajar el flujo."
+    },
+    {
+     "icon": "droplets",
+     "title": "Vegetación y <span class=\"c2rb\">nieve</span>",
+     "body": "La cobertura vegetal retiene material; la nieve acumulada y las vertientes cambian cuánta agua entra al sistema."
+    },
+    {
+     "icon": "history",
+     "title": "Intervención y <span class=\"c2rb\">antecedentes</span>",
+     "body": "Lo que se construyó en la quebrada y lo que ya ocurrió ahí antes. El historial de eventos es parte del diagnóstico."
+    }
+   ],
+   "cierre": {
+    "bajada": "En IDIEM evaluamos la susceptibilidad de generación de aluviones dentro de los estudios básicos y de terreno de la gestión del riesgo aluvional."
+   }
+  },
+  "8": {
+   "portada": {
+    "kicker": "REHABILITACIÓN EN OPERACIÓN MINERA",
+    "title": "Primero <span class=\"c2rt\">saber</span> qué hay"
+   },
+   "intermedias": [
+    {
+     "icon": "search",
+     "title": "Levantamiento de <span class=\"c2rb\">condiciones</span>",
+     "body": "Se registra lo que realmente está construido y en qué estado. Sin esa base, cualquier alternativa de solución parte de un supuesto."
+    },
+    {
+     "icon": "gauge",
+     "title": "Diagnóstico del <span class=\"c2rb\">estado actual</span>",
+     "body": "Se determina el nivel de deterioro y su causa. Es lo que define si corresponde reparar, reforzar o reemplazar."
+    },
+    {
+     "icon": "layers",
+     "title": "Alternativas de <span class=\"c2rb\">solución</span>",
+     "body": "Se desarrollan y comparan opciones técnicas, para que la decisión considere costo, plazo y continuidad de la operación."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Soporte de <span class=\"c2rb\">laboratorios</span>",
+     "body": "Los ensayos respaldan el diagnóstico y la solución elegida, de modo que la ingeniería de rehabilitación se apoye en mediciones."
+    }
+   ],
+   "cierre": {
+    "bajada": "En IDIEM desarrollamos la revisión integral de proyectos de rehabilitación de infraestructura de operaciones mineras."
+   }
+  },
+  "10": {
+   "portada": {
+    "kicker": "OBRAS DE SALUD",
+    "title": "¿De dónde viene el <span class=\"c2rt\">cambio</span>?"
+   },
+   "intermedias": [
+    {
+     "icon": "activity",
+     "title": "Origen <span class=\"c2rb\">clínico</span>",
+     "body": "Nuevos flujos, recintos, capacidades o equipamiento. Nace de cómo va a funcionar el servicio y suele aparecer cuando el diseño ya avanzó."
+    },
+    {
+     "icon": "ruler",
+     "title": "Origen <span class=\"c2rb\">técnico</span>",
+     "body": "Rediseños por interferencias, constructibilidad, suelos, especialidades o seguridad. Es el que más depende de la coordinación previa."
+    },
+    {
+     "icon": "file-check",
+     "title": "Origen <span class=\"c2rb\">normativo</span>",
+     "body": "Exigencias de la autoridad que cambian o se precisan durante el proyecto. Afectan plazo y alcance, y requieren quedar documentadas."
+    },
+    {
+     "icon": "history",
+     "title": "Origen <span class=\"c2rb\">contractual</span>",
+     "body": "Ajustes de alcance y condiciones. Un cambio sin orden formal, valorización ni análisis de plazo deja el reclamo difícil de probar."
+    }
+   ],
+   "cierre": {
+    "bajada": "En IDIEM realizamos diagnóstico contractual en proyectos de salud."
+   }
+  },
+  "14": {
+   "portada": {
+    "kicker": "EDIFICACIÓN PÚBLICA SUSTENTABLE",
+    "title": "No se declara: se <span class=\"c2rt\">acredita</span>"
+   },
+   "intermedias": [
+    {
+     "icon": "clipboard-check",
+     "title": "Definir el <span class=\"c2rb\">estándar</span>",
+     "body": "Elegir desde el proyecto a qué se va a certificar. Decidirlo tarde obliga a rehacer definiciones ya comprometidas en el diseño."
+    },
+    {
+     "icon": "file-check",
+     "title": "Reunir la <span class=\"c2rb\">evidencia</span>",
+     "body": "Cada requisito exige documentación técnica verificable. Es trabajo continuo durante la obra, no una carpeta que se arma al final."
+    },
+    {
+     "icon": "gauge",
+     "title": "Verificar el <span class=\"c2rb\">desempeño</span>",
+     "body": "Mediciones y ensayos confirman que el edificio se comporta como el proyecto prometió, y no solo que fue diseñado para eso."
+    },
+    {
+     "icon": "history",
+     "title": "Sostener la <span class=\"c2rb\">trazabilidad</span>",
+     "body": "La documentación acompaña todas las etapas. Lo que no quedó registrado cuando ocurrió es difícil de acreditar después."
+    }
+   ],
+   "cierre": {
+    "bajada": "En IDIEM acompañamos procesos de certificación CES y LEED en el sector público."
+   }
+  },
+  "16": {
+   "portada": {
+    "kicker": "LEVANTAMIENTO EN TERRENO",
+    "title": "Ver la estructura <span class=\"c2rt\">completa</span>"
+   },
+   "intermedias": [
+    {
+     "icon": "search",
+     "title": "Inspección <span class=\"c2rb\">visual</span>",
+     "body": "El criterio del especialista sobre lo accesible. Define dónde conviene mirar con más detalle y qué técnica agregar."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Inspección <span class=\"c2rb\">aérea</span>",
+     "body": "Con dron se registra lo que está en altura o sin acceso seguro, sin detener la operación ni exponer a nadie."
+    },
+    {
+     "icon": "flame",
+     "title": "<span class=\"c2rb\">Termografía</span>",
+     "body": "Hay condiciones que no se ven, pero se manifiestan como temperatura. La imagen térmica las localiza antes de que haya daño visible."
+    },
+    {
+     "icon": "ruler",
+     "title": "Escáner <span class=\"c2rb\">láser</span>",
+     "body": "Mide la geometría real y permite construir modelos 3D que representan la condición existente, no la proyectada."
+    }
+   ],
+   "cierre": {
+    "bajada": "En IDIEM realizamos levantamiento de información técnica en terreno e inspección aérea con modelamiento 3D para infraestructura minera."
+   }
+  }
+ },
+ "videos": {
+  "6": {
+   "tool": "Remotion (repo jequinones87/motion-graphics-ia, proyecto idiem-soldaduras) — MKT pidió un video más gráfico que texto (CLAUDE.md § Videos, regla 2)",
+   "format": "1080×1080 · 48 s · 30 fps · Montserrat incrustada · logo vectorial · con y sin música",
+   "status": "VIDEO PRODUCIDO v4 (01-12-2026) — ronda MKT: secciones más largas para alcanzar a leerlas (36 → 48 s).",
+   "scenes": [
+    {
+     "t": "0–3 s",
+     "visual": "Negro de marca. Un cordón de soldadura se dibuja de izquierda a derecha, trazo a trazo, y queda latiendo.",
+     "text": [
+      "Una soldadura"
+     ]
+    },
+    {
+     "t": "3–6 s",
+     "visual": "Aparecen 12 marcas sobre el cordón; solo 4 se encienden en rojo. Barrido rojo de corte.",
+     "text": [
+      "No se revisan todas",
+      "Se revisa una muestra"
+     ]
+    },
+    {
+     "t": "6–9 s",
+     "visual": "Tres fichas entran de golpe, una por beat: qué uniones · qué técnica · qué criterio.",
+     "text": [
+      "Plan de inspección"
+     ]
+    },
+    {
+     "t": "9–13 s",
+     "visual": "Capa 1: una lupa recorre la superficie del cordón y marca un defecto superficial.",
+     "text": [
+      "Visual y superficial"
+     ]
+    },
+    {
+     "t": "13–17 s",
+     "visual": "Capa 2: el cordón se vuelve translúcido como una radiografía y late una discontinuidad interna.",
+     "text": [
+      "Defectos internos"
+     ]
+    },
+    {
+     "t": "17–20 s",
+     "visual": "Split: a la izquierda un documento con check rojo, a la derecha una silueta con casco y check rojo.",
+     "text": [
+      "Esto sí se califica:",
+      "procedimiento y soldador"
+     ]
+    },
+    {
+     "t": "20–22 s",
+     "visual": "Todo converge al logo IDIEM sobre negro.",
+     "text": [
+      "En IDIEM · ensayos no destructivos en soldadura"
+     ]
+    }
+   ],
+   "qa": [
+    "textos literales del copy aprobado",
+    "sin IA generativa de video",
+    "render cuadro a cuadro",
+    "cortes en múltiplos de 0,5 s",
+    "foto de fondo enderezada (venía rotada 90°)"
+   ]
+  },
+  "12": {
+   "tool": "Remotion (repo jequinones87/motion-graphics-ia) — video gráfico con mapa, uso declarado del playbook",
+   "format": "1080×1080 · 40 s · 30 fps · gráfica generada, sin foto de fondo · con y sin música",
+   "status": "VIDEO PRODUCIDO v3 (01-12-2026) — ronda MKT: reestructurado con el servicio como eje (32 → 40 s).",
+   "scenes": [
+    {
+     "t": "0–5,5 s",
+     "visual": "Negro de marca. Un punto rojo late solo en el centro del encuadre.",
+     "text": [
+      "Una obra resuelve un punto",
+      "y puede desordenar el resto del sistema"
+     ]
+    },
+    {
+     "t": "5,5–14 s",
+     "visual": "Desde el punto se dibuja la red de drenaje y el contorno de la cuenca; entran cuatro etiquetas con línea guía: la obra, cabecera, red de drenaje, límite de la cuenca.",
+     "text": [
+      "La unidad real es la cuenca",
+      "todo lo que drena hacia un mismo cauce: de dónde viene el agua, cuánta hay, quién la usa y qué pasa si cambia el régimen"
+     ]
+    },
+    {
+     "t": "14–24 s",
+     "visual": "El diagrama sale y entran cuatro filas con ícono, una a una.",
+     "text": [
+      "DIVISIÓN DE AGUAS",
+      "Qué hacemos en IDIEM",
+      "Caracterizamos el recurso hídrico · en gabinete y en terreno, con mediciones propias",
+      "Estudiamos el agua subterránea · estudios hidrogeológicos de disponibilidad",
+      "Modelamos el sistema · modelación hidrológica, hidrogeológica y de recursos hídricos",
+      "Diagnosticamos la infraestructura · el estado de los sistemas de suministro de agua"
+     ]
+    },
+    {
+     "t": "24–32 s",
+     "visual": "Las dos cuencas en estudio, con su mandante.",
+     "text": [
+      "DÓNDE LO ESTAMOS HACIENDO",
+      "Dos cuencas en estudio",
+      "Cuenca del Biobío · plan estratégico de recursos hídricos",
+      "Cuencas de Magallanes y de la Antártica Chilena",
+      "DGA · 2026-2027"
+     ]
+    },
+    {
+     "t": "32–40 s",
+     "visual": "Cierre de marca; termina sobre el logo.",
+     "text": [
+      "Caracterización de recursos hídricos en gabinete y en terreno, y modelación hidrológica, hidrogeológica y de recursos hídricos."
+     ]
+    }
+   ],
+   "qa": [
+    "proyectos y mandantes autorizados por MKT (SRC-007#C05/C06)",
+    "cifras institucionales SRC-007#C16 solo si MKT confirma vigencia",
+    "sin superlativos",
+    "render cuadro a cuadro"
+   ]
+  }
+ },
+ "fact_check": {
+  "1": "KB-IOM-048 y KB-IOM-051 (USE_AUDITED_CORRECTION): gestión de vulnerabilidad e integridad estructural aplicada a infraestructura de obra civil — fundaciones, muros y túneles. El copy se mantiene a nivel de programa, sin nombrar ensayos ni técnicas que 2A.2 no detalla. Los mecanismos de deterioro se enuncian como contexto general, no como hallazgos de IDIEM.",
+  "2": "Decisiones por etapa: SRC-005#C11 (SAFE/concept). Capacidad IDIEM: SRC-002#C10 (SAFE/idiem_capability, validada MKT 14-10-2026), del que se nombra revisión del PMA, constructibilidad y coordinación BIM/MEP. No se nombra al expositor ni la charla de origen. AITO excluido.",
+  "3": "KB-LMD-011 y KB-LMD-012 (USE_FACTUAL) más KB-LMD-015. El copy no afirma que los ensayos garanticen la unión: dice que verifican el cumplimiento del proyecto, según la memoria editorial. No se detallan técnicas que 2A.2 no nombra.",
+  "4": "Metodología de agua potable rural: SRC-007#C03; catálogo de servicios: SRC-007#C01; caso: SRC-007#C04 (todos SAFE, validados por MKT 28-10-2026, con nombres de proyecto y mandante autorizados). Ley 21.094, art. 37, Ley 19.886 y dictámenes de la CGR quedan fuera (DO_NOT_PUBLISH). Célula IPR confirmada por MKT.",
+  "5": "KB-IOM-010 (USE_AUDITED_CORRECTION): peritajes de fallas estructurales y mecánicas en elementos mecánicos. Un post, un tema: no se menciona inspección de estructuras de acero (eso fue dic #11). Lo que el peritaje reconstruye se enuncia de forma general, sin prometer resultados.",
+  "6": "KB-LMD-016, 018, 019 (USE_FACTUAL) y KB-LMD-020 (calificación de procedimientos y soldadores). Regla factual de la memoria editorial aplicada literalmente: la soldadura se inspecciona por muestreo según plan de inspección; lo que se califica es el procedimiento y el soldador, no la soldadura.",
+  "7": "Sala de imagenología: SRC-002#C02; coordinación de especialidades: SRC-002#C03; capacidad IDIEM: SRC-002#C10 (constructibilidad). Todas SAFE. Sin nombres de hospitales ni cifras por proyecto. No se nombra al expositor ni la charla.",
+  "8": "KB-IOM-036 y KB-IOM-037 (ingeniería de rehabilitación), KB-IOM-031 (levantamiento), KB-IOM-034 (diagnóstico y alternativas), KB-IOM-032 (soporte de laboratorios) y KB-IOM-024 (proyectos de rehabilitación). «Ingeniería de rehabilitación» es nombre de servicio de 2A.2: se conserva por la excepción de MKT del 17-11-2026.",
+  "9": "SRC-007#C01 (SAFE/idiem_capability, validada MKT 28-10-2026), ítems 3 y 4: estudios hidrogeológicos para disponibilidad de agua subterránea y modelación hidrológica, hidrogeológica y de recursos hídricos, con trabajo de terreno, mediciones y supervisión técnica. El copy no amplía el alcance más allá de ese texto.",
+  "10": "Cuatro orígenes del cambio: SRC-002#C13; consecuencia de ejecutar sin orden formal: SRC-002#C06 (ambas SAFE). Capacidad IDIEM: KB-IHA-002, diagnóstico contractual en Salud (USE_AUDITED_CORRECTION), a alto nivel. Nov #4 fue contractual en Salud: se cumplen los 2 meses de recencia.",
+  "11": "KB-LMD-005 (USE_FACTUAL): ensayos de mecánica de rocas para la industria minera. Sin superlativos ni rankings. No se nombra el Triaxial Gigante ni se le atribuyen claims (KB-LMD-006/009/021 son USE_TECHNICAL_CORE_BLOCK_CLAIMS). Los parámetros citados (resistencia, deformabilidad, comportamiento ante carga) son propios de un ensayo de mecánica de rocas.",
+  "12": "Servicios: SRC-007#C01. Proyectos nombrados: SRC-007#C05 (cuenca del Biobío, plan estratégico de recursos hídricos, DGA, 2026-2027) y SRC-007#C06 (cuencas de Magallanes y la Antártica Chilena, DGA, 2026-2027), ambos SAFE con nombres autorizados por MKT. Las cifras institucionales de SRC-007#C16 quedan fuera del copy y solo son opcionales para el cierre del video, con VERIFY de vigencia.",
+  "13": "KB-IOM-025 (USE_AUDITED_CORRECTION): tecnología del hormigón (I+D) en infraestructura de operación minera. A alto nivel, sin resultados, dosificaciones ni superlativos. Las condiciones de servicio se enuncian de forma genérica porque 2A.2 no las detalla. Foco distinto a oct #11.",
+  "14": "KB-IPR-009 (USE_AUDITED_CORRECTION): sustentabilidad, CES / LEED, sector público. Green Hospital NO se menciona: es certificación propia de IDIEM y corresponde a la célula de salud. El verbo «acompañamos» queda en VERIFY hasta que MKT confirme el rol exacto (asesoría o evaluación).",
+  "15": "Impactos desde el diseño y el PMA: SRC-002#C11; lecciones: SRC-002#C09; capacidad: SRC-002#C10 (revisión del PMA) y KB-IHA-003 (análisis de prefactibilidad de un reclamo, Salud, USE_AUDITED_CORRECTION, a alto nivel). Sin nombres de proyectos ni cifras.",
+  "16": "KB-IOM-044 (USE_AUDITED_CORRECTION): levantamiento de información técnica en terreno — inspección visual, aérea y termográfica, modelos 3D con escáner láser y dron. KB-IOM-046 (USE_FACTUAL): inspección aérea y modelamiento 3D. Las cuatro técnicas del carrusel son las que nombra KB-IOM-044. No se reutiliza el gancho de nov #7."
+ },
+ "verify_before_publish": [
+  "#1 alcance de KB-IOM-048/051 (USE_AUDITED_CORRECTION) aplicado a obra civil — especialista IOM",
+  "#4 tema regenerado (TOP-037): sin cifras de ponderación de factores (SRC-008#C08 VERIFY) y sin repetir el ángulo de los extras de aluviones de noviembre — MKT",
+  "#5 alcance del peritaje de fallas en elementos mecánicos (KB-IOM-010, USE_AUDITED_CORRECTION) — especialista IOM",
+  "#7 foto de interior de recinto clínico con nombre (Sótero del Río): sensibilidad o reemplazo por una genérica — MKT",
+  "#9 FOTO PENDIENTE: no hay ninguna foto de agua subterránea, río ni cuenca en el Drive — MKT",
+  "#11 foto repetida del laboratorio de rocas usada en oct #6: confirmar o reemplazar — MKT",
+  "#13 foco de I+D en hormigón (KB-IOM-025) y diferencia con oct #11 — especialista IOM",
+  "#14 rol vigente de IDIEM en CES y LEED: el copy dice «acompañamos» — MKT",
+  "#15 alcance de KB-IHA-003 (análisis de prefactibilidad de un reclamo) a alto nivel — MKT",
+  "#7 la foto hospital_el_salvador.jpg del Drive mide 653×431 y se amplía 2,5× para la pieza de 1080×1080: se ve blanda. Pedir una versión en mayor resolución — MKT",
+  "#9 la foto Estudio_hidrogeologico.jpg mide 1020×702 y se amplía 1,5× para la pieza — MKT",
+  "#6 video 1:1 más gráfico que texto: aprobar el formato — MKT",
+  "#12 video gráfico con diagrama de cuenca: aprobar el formato. El diagrama es esquemático, no un mapa — MKT",
+  "#6 y #12 la música es pista original de music.py y requiere aprobación auditiva de una persona — MKT"
+ ],
+ "chars": {
+  "1": 809,
+  "2": 783,
+  "3": 859,
+  "4": 892,
+  "5": 844,
+  "6": 781,
+  "7": 785,
+  "8": 807,
+  "9": 736,
+  "10": 787,
+  "11": 772,
+  "12": 779,
+  "13": 737,
+  "14": 880,
+  "15": 765,
+  "16": 802
+ },
+ "length_override": {}
+}

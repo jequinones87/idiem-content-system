@@ -24,7 +24,7 @@ concreta se genera sin trazar a un `knowledge_id` o `auxiliary_id`.
 - **Temas vetados** en `config/blocked_topics.json`: mandan sobre toda la jerarquía de
   fuentes. Hoy **BLK-001 = ITO** (inspección técnica de obra / inspección de obra /
   asesoría a la Inspección Fiscal): no se planifica, no se redacta, no se grafica ni se
-  publica, ni siquiera como mención de paso. Ver `docs/14_TEMAS_VETADOS.md`.
+  publica, ni siquiera como mención de paso. Ver `docs/15_TEMAS_VETADOS.md`.
 
 ## Estructura
 

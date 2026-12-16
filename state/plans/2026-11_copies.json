@@ -37,7 +37,7 @@
       "blocked_topic_id": "BLK-001",
       "blocked_on": "2026-12-16",
       "blocked_by": "MKT",
-      "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/14_TEMAS_VETADOS.md.",
+      "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/15_TEMAS_VETADOS.md.",
       "note": "Copy retirado; se conserva como evidencia del veto.",
       "previous_status": "PUBLICADO",
       "published_on": "2026-11-20",
