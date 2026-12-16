@@ -29,32 +29,36 @@ SEG = [
 
 
 def ring():
-    D = 53.0; k = D / 62; c = D / 2; ro = 30.5 * k; ri = 11.5 * k; rl = 21.2 * k
-    parts = [f'<circle cx="{c}" cy="{c}" r="{ro}" fill="#e2281e"/>']
-    for i in range(5):  # separadores
+    """Ciclo metodológico: anillo de marca (trazo rojo grueso) con 5 nodos numerados y textos afuera."""
+    W, H = 86.0, 52.0; cx, cy, r, t = 43.0, 28.5, 15.5, 3.6
+    parts = [f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#e2281e" stroke-width="{t}"/>']
+    for i in range(5):  # chevrons blancos entre nodos, sentido horario
         a = math.radians(-90 + 36 + 72 * i)
-        parts.append(f'<line x1="{c+ri*math.cos(a):.2f}" y1="{c+ri*math.sin(a):.2f}" x2="{c+ro*math.cos(a):.2f}" '
-                     f'y2="{c+ro*math.sin(a):.2f}" stroke="#2f3030" stroke-width=".7"/>')
-        # flecha en el borde, sentido horario
-        ar = ro - 2.0; a0 = a - math.radians(7); a1 = a + math.radians(5)
-        x0, y0 = c + ar * math.cos(a0), c + ar * math.sin(a0)
-        x1, y1 = c + ar * math.cos(a1), c + ar * math.sin(a1)
-        parts.append(f'<path d="M{x0:.2f},{y0:.2f} A{ar},{ar} 0 0 1 {x1:.2f},{y1:.2f}" fill="none" stroke="#fff" stroke-width=".55" stroke-linecap="round"/>')
-        t = a1 + math.pi / 2  # tangente
-        for s in (1, -1):
-            ang = t + math.pi + s * math.radians(35)
-            parts.append(f'<line x1="{x1:.2f}" y1="{y1:.2f}" x2="{x1+1.3*math.cos(ang):.2f}" y2="{y1+1.3*math.sin(ang):.2f}" stroke="#fff" stroke-width=".55" stroke-linecap="round"/>')
-    parts.append(f'<circle cx="{c}" cy="{c}" r="{ri}" fill="#fff"/>')
-    labels = []
-    for i, txt in enumerate(SEG):
-        a = math.radians(-90 + 72 * i)
-        x, y = c + rl * math.cos(a), c + rl * math.sin(a)
-        w = 15.2 if len(txt) > 40 else 13.2
-        fs = 4.35 if len(txt) > 40 else 5.3
-        labels.append(f'<div class="rl" style="left:{x - w/2:.2f}mm;top:{y:.2f}mm;width:{w}mm;font-size:{fs}pt">{txt}</div>')
-    return (f'<div class="ring" style="width:{D}mm;height:{D}mm"><svg viewBox="0 0 {D} {D}" width="{D}mm" height="{D}mm">'
-            + ''.join(parts) + '</svg>' + ''.join(labels)
-            + f'<div class="rc" style="left:{c-ri}mm;top:{c-ri}mm;width:{2*ri}mm;height:{2*ri}mm">Manual de<br>Quebradas</div></div>')
+        x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+        tg = a + math.pi / 2
+        for sgn in (1, -1):
+            ang = tg + math.pi + sgn * math.radians(42)
+            parts.append(f'<line x1="{x:.2f}" y1="{y:.2f}" x2="{x+1.5*math.cos(ang):.2f}" y2="{y+1.5*math.sin(ang):.2f}" '
+                         f'stroke="#fff" stroke-width=".7" stroke-linecap="round"/>')
+    nodes, labels = [], []
+    # (ángulo, ancla del texto) ancla: top | left | right
+    spec = [(-90, 'top'), (-18, 'left'), (54, 'left'), (126, 'right'), (198, 'right')]
+    for i, ((deg, anc), txt) in enumerate(zip(spec, SEG)):
+        a = math.radians(deg); x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+        parts.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="3.3" fill="#fff" stroke="#2f3030" stroke-width=".6"/>')
+        nodes.append(f'<div class="nn" style="left:{x-3.3:.2f}mm;top:{y-3.3:.2f}mm">{i+1}</div>')
+        if anc == 'top':
+            st = f'left:{x-34:.2f}mm;width:68mm;top:{y-4.4:.2f}mm;transform:translateY(-100%);text-align:center'
+        elif anc == 'left':
+            yy = y if deg < 0 else y + 2.2
+            st = f'left:{x+5:.2f}mm;width:{W-x-5:.2f}mm;top:{yy:.2f}mm;transform:translateY(-50%);text-align:left'
+        else:
+            yy = y if deg > 180 else y + 2.2
+            st = f'left:0;width:{x-5:.2f}mm;top:{yy:.2f}mm;transform:translateY(-50%);text-align:right'
+        labels.append(f'<div class="rl" style="{st}">{txt}</div>')
+    return (f'<div class="ring" style="width:{W}mm;height:{H}mm"><svg viewBox="0 0 {W} {H}" width="{W}mm" height="{H}mm">'
+            + ''.join(parts) + '</svg>' + ''.join(nodes) + ''.join(labels)
+            + f'<div class="rc" style="left:{cx-11}mm;top:{cy-6}mm;width:22mm;height:12mm">Manual de<br>Quebradas</div></div>')
 
 
 def header(photos, slogan=True):
@@ -105,16 +109,18 @@ b,strong{{font-weight:700}}
 .vol .iluw{{display:block;border:0;padding:0;margin-top:1mm;background:#fff;border-radius:2mm;overflow:hidden}}
 .ilu{{display:block;width:100%;mix-blend-mode:multiply}}
 .cilu{{margin-top:1.6mm}}
-.estr{{display:grid;grid-template-columns:1fr 53mm;gap:4mm;align-items:start}}
-.vol{{display:flex;flex-direction:column;gap:3.2mm;margin-top:2.6mm}}
-.vol .sec2{{border:0;padding:0;margin:0 0 1.4mm;display:block}} .vol .sec2 span{{white-space:normal;line-height:1.2;display:block}}
+.estr{{display:grid;grid-template-columns:38mm 1fr;gap:4mm;align-items:start}}
+.vol{{display:flex;flex-direction:column;gap:2.4mm;margin-top:2.6mm}}
+.vol .sec2{{border:0;padding:0;margin:0 0 .6mm;display:block}} .vol .sec2 span{{white-space:normal;line-height:1.2;display:block}}
 .vol .sec2::after{{content:'';display:block;width:11mm;height:.8mm;background:#e2281e;margin-top:1.6mm}}
-.vol div{{display:flex;align-items:baseline;gap:1.6mm;font-size:8pt;font-weight:500;border-left:1mm solid #e2281e;padding-left:2.4mm}}
-.vol b{{color:#fff;font-weight:800;white-space:nowrap}}
-.ring{{position:relative;margin-top:2.2mm}}
+.vol .vi{{border-left:1mm solid #e2281e;padding-left:2.4mm}}
+.vol .vi b{{display:block;color:#e2281e;font-weight:800;font-size:6.2pt;letter-spacing:.06em;text-transform:uppercase}}
+.vol .vi span{{display:block;font-size:7.8pt;font-weight:600;line-height:1.2}}
+.ring{{position:relative;margin-top:1.2mm}}
 .ring svg{{position:absolute;left:0;top:0}}
-.rl{{position:absolute;transform:translateY(-50%);text-align:center;color:#fff;font-weight:700;line-height:1.12}}
-.rc{{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;color:#2f3030;font-weight:800;font-size:6.4pt;line-height:1.1}}
+.nn{{position:absolute;width:6.6mm;height:6.6mm;display:flex;align-items:center;justify-content:center;color:#e2281e;font-weight:800;font-size:8.5pt}}
+.rl{{position:absolute;color:#fff;font-weight:600;font-size:6.3pt;line-height:1.25}}
+.rc{{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;font-weight:800;font-size:7.6pt;line-height:1.12;text-transform:uppercase;letter-spacing:.01em}}
 /* página 2 */
 .intro{{font-size:7.4pt;line-height:1.38;margin-top:2.2mm;color:rgba(255,255,255,.92)}}
 .steps{{margin-top:2.4mm;display:flex;flex-direction:column}}
@@ -173,10 +179,10 @@ P1 = f"""<div class="sheet"><div class="page">
  </div>
  <div class="estr">
   <div class="vol"><div class="sec sec2"><span>Estructura del documento<br>y metodología</span></div>
-   <div><b>Volumen 1</b> Alcance y Definiciones</div>
-   <div><b>Volumen 2</b> Estudios Básicos</div>
-   <div><b>Volumen 3</b> Estrategias de Mitigación</div>
-   <div><b>Volumen 4</b> Ejemplo de Aplicación</div>
+   <div class="vi"><b>Volumen 1</b><span>Alcance y Definiciones</span></div>
+   <div class="vi"><b>Volumen 2</b><span>Estudios Básicos</span></div>
+   <div class="vi"><b>Volumen 3</b><span>Estrategias de Mitigación</span></div>
+   <div class="vi"><b>Volumen 4</b><span>Ejemplo de Aplicación</span></div>
   </div>
   {ring()}
  </div>
