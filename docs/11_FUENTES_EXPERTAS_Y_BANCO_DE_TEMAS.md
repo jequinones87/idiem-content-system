@@ -144,7 +144,7 @@ Notas:
 | ID | Célula | Tema | Sugerencia (arquetipo · hook · formato) | Cuidado |
 |---|---|---|---|---|
 | TOP-001 | IHA | ¿Seguirá operativo después del terremoto? ENE en hospitales | technical_question · question · carrusel | — |
-| ~~TOP-002~~ | IHA | ~~AITO: asesoría independiente a la ITO en obras hospitalarias~~ | — | **DESCARTADO (MKT 19-10): no publicar** |
+| ~~TOP-002~~ | IHA | ~~AITO: asesoría independiente a la ITO en obras hospitalarias~~ | — | **DESCARTADO (MKT 19-10) · ⛔ VETADO BLK-001 (ITO, MKT 16-12-2026)** |
 | TOP-003 | IHA | Hospitales que envejecen: cómo se acumula la vulnerabilidad | risk_prevention · insight · estático | — |
 | TOP-004 | IHA | Un hospital no es una obra convencional: 7 fuentes de controversia | evidence_learning · contrast · carrusel | — |
 | TOP-005 | IHA | Atraso, disrupción, aceleración, concurrencia: no son lo mismo | data_implication · insight · carrusel | — |

@@ -456,7 +456,7 @@
         "SRC-004"
       ],
       "validated_by": "MKT 2026-10-14 (servicio vigente)",
-      "blocked_reason": "MKT 19-10-2026: no publicar el tema de asesoría a la inspección técnica de obras (AITO)."
+      "blocked_reason": "MKT 19-10-2026: no publicar el tema de asesoría a la inspección técnica de obras (AITO). Ampliado y hecho ejecutable el 2026-12-16: tema vetado BLK-001 (ITO) en config/blocked_topics.json."
     },
     {
       "id": "SRC-004#C06",
@@ -702,7 +702,7 @@
         "SRC-004"
       ],
       "text": "Proceso AITO para resolver observaciones en obra: detección (contratista) → emisión de RDI → revisión de la ITO → asesoría técnica IDIEM → respuesta final de la ITO. La AITO vela por el cumplimiento de los criterios de diseño aprobados y apoya la resolución de imprevistos. (Detalle nuevo del servicio AITO ya validado en C05: confirmar con MKT antes de publicarlo.)",
-      "blocked_reason": "MKT 19-10-2026: no publicar el tema de asesoría a la inspección técnica de obras (AITO)."
+      "blocked_reason": "MKT 19-10-2026: no publicar el tema de asesoría a la inspección técnica de obras (AITO). Ampliado y hecho ejecutable el 2026-12-16: tema vetado BLK-001 (ITO) en config/blocked_topics.json."
     },
     {
       "id": "SRC-005#C13",
@@ -767,7 +767,7 @@
         "cercano a nov #8 (asesoría a la inspección): dejar ≥ 2 meses"
       ],
       "status": "DISCARDED",
-      "discarded_reason": "MKT 19-10-2026: no publicar el tema de asesoría a la inspección técnica de obras (AITO)."
+      "discarded_reason": "MKT 19-10-2026: no publicar el tema de asesoría a la inspección técnica de obras (AITO). Ampliado y hecho ejecutable el 2026-12-16: tema vetado BLK-001 (ITO) en config/blocked_topics.json."
     },
     {
       "id": "TOP-003",

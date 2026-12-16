@@ -23,7 +23,7 @@
     "5": "KB-IOM-061 literal, sin ampliar alcance (USE_WITH_MATIZ). Copy = edición MKT 05-10-2026 (solo se corrigió puntuación y tilde).",
     "6": "KB-IPR-019 (servicio genérico, USE_WITH_MATIZ) + EXT-0111/EXT-0112 literal; sin mención al aeropuerto (MKT 01-10-2026)",
     "7": "KB-IOM-012 + EXT-0003/0004 (literal, sin inferir relación)",
-    "8": "KB-IPR-001 literal — VERIFY vigencia ISO 9001:2015 (GR-13); sin 'obra pública'",
+    "8": "BLOCKED_TOPIC BLK-001 (ITO) — no se publica. KB-IPR-001 literal — VERIFY vigencia ISO 9001:2015 (GR-13); sin 'obra pública'",
     "9": "KB-IOM-016 + EXT-0006 literal (revisión de cumplimiento normativo: estructural, incendios y especialidades; brechas según estándares de seguridad, control de fatalidad, normas corporativas y de diseño). Reemplaza a KB-IOM-019 (MKT: sin certeza del servicio).",
     "10": "KB-LMD-013/010 + EXT-0041 literal",
     "11": "KB-IOM-062/EXT-0014 ('buenas prácticas', sin superlativo)",
@@ -31,5 +31,14 @@
   },
   "verify_before_publish": [
     "#8 vigencia de la certificación ISO 9001:2015"
-  ]
+  ],
+  "blocked": {
+    "8": {
+      "blocked_topic_id": "BLK-001",
+      "blocked_on": "2026-12-16",
+      "blocked_by": "MKT",
+      "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/14_TEMAS_VETADOS.md.",
+      "note": "Copy retirado; se conserva como evidencia del veto."
+    }
+  }
 }

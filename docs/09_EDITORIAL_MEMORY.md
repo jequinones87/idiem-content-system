@@ -42,8 +42,22 @@ Estas nacen de correcciones del equipo. Son de aplicación obligatoria.
   donde es relator sí se puede comunicar.
 - Regla general: todo post que **nombre un proyecto o caso** se marca para que MKT valide su
   sensibilidad antes de redactar.
-- **Asesoría a la inspección técnica de obras (AITO):** **no publicar** este tema (MKT, 19-10-2026). Las
-  afirmaciones del servicio en el banco de temas quedan en `DO_NOT_PUBLISH` y su tema, descartado.
+- ⛔ **ITO — tema VETADO (MKT, 19-10-2026, ampliado y hecho ejecutable el 2026-12-16).** No sale en
+  redes **nada que diga ITO**, en ninguna de sus formas: *inspección técnica de obra(s)*,
+  *inspección de obra(s)*, *inspección técnica* a secas, *asesoría a la inspección técnica*,
+  *asesoría a la Inspección Fiscal*, *Inspección Fiscal*, *supervisión de obras*, `#InspecciónTécnica`,
+  `#ITO`. No se planifica, no se redacta, no se grafica y **tampoco se menciona de paso** dentro de
+  un post de otro servicio. Fuentes bloqueadas: `KB-IPR-001` y la rama web `WEB-005/014/023/030/085/
+  086/137/138/140/141`. Sigue permitido lo adyacente que no es ITO: ensayos, END, control de calidad
+  de materiales, `KB-IOM-027` (inspección de estructuras de acero y peritajes de falla), inspección de
+  plantas de hormigón. Regla ejecutable: `config/blocked_topics.json` (BLK-001); detalle:
+  `docs/14_TEMAS_VETADOS.md`.
+  **Ejemplo de lo que NO debe detallarse en redes** (entregado por MKT): el post #8 de noviembre 2026,
+  "Calidad en los informes · Asesoría a Inspección Fiscal · ISO 9001:2015" (`PLAN-KB-IPR-001-08`),
+  retirado como `BLOCKED_TOPIC`.
+  **Por qué se hizo ejecutable:** la regla de 19-10-2026 existía solo como texto y el post #8 —ya
+  armado el 01-10— se programó igual. Una regla que vive solo en un documento no detiene una grilla
+  que ya estaba hecha.
 - **Un caso/proyecto nombrado va en UN solo post por mes** (MKT, 01-10-2026). Si otro post toca el
   mismo servicio, se redacta como servicio genérico, sin repetir el caso. Ej.: nov-2026, el Aeropuerto
   AMB queda solo en el post de laboratorio en obra; el de incendios va sin mencionarlo.
@@ -105,8 +119,12 @@ como regla para **diciembre en adelante**. Se recorre **antes** de presentar la 
    (`config/topic_bank/`) y Sales Intelligence (`knowledge/sales_intelligence/`).
 3. Si una célula no tiene material fresco (hoy **Lab Minero Digital** y **Hospitalaria**), **pedir insumos**
    a MKT o hacer menos posts; no rellenar con versiones parecidas (09-04 · 05-10).
-4. Excluir lo bloqueado: control de productividad (KB-IOM-019/020), Centro Cultural GAM como caso,
-   contenidos de charlas de David Silva, asesoría a la inspección de obras (AITO); no nombrar expositores ni charlas de origen (30-09 · 05-10 · 14-10).
+4. Excluir lo bloqueado: **temas vetados de `config/blocked_topics.json`** (hoy BLK-001 = ITO /
+   inspección técnica de obra / Inspección Fiscal, en cualquier forma), control de productividad
+   (KB-IOM-019/020), Centro Cultural GAM como caso, contenidos de charlas de David Silva; no nombrar
+   expositores ni charlas de origen (30-09 · 05-10 · 14-10 · 16-12). El planner y el retrieval ya
+   excluyen los `knowledge_id` vetados, y `python -m idiem.editorial_qa --month AAAA-MM` marca
+   `FAIL blocked_topic` si uno se cuela.
 5. Un caso/proyecto nombrado va en **un solo post por mes**, y todo post que nombre un caso se marca
    para que MKT valide su sensibilidad **antes** de redactar (30-09 · 01-10).
 
@@ -263,6 +281,17 @@ copy definitivo de la workstation + huellas asignadas) · **2026-11** (12 piezas
 programado al 19-10-2026).
 
 ## Bitácora de correcciones
+
+- **2026-12-16** — MKT: **veto del tema ITO.** "Cualquier cosa que diga ITO debemos sacarlo de
+  nuestro contenido." Se entrega como ejemplo el post #8 de noviembre (Asesoría a Inspección
+  Fiscal · ISO 9001:2015) como detalle de lo que **no** debe detallarse en redes.
+  Aplicado: (1) `config/blocked_topics.json` con el tema BLK-001 y sus términos, `knowledge_id`
+  y `WEB-*` bloqueados; (2) barreras en planner, retrieval, drafting, gráfica y QA editorial
+  (`src/idiem/blocked_topics.py`, `tests/test_blocked_topics.py`); (3) post #8 retirado
+  (`BLOCKED_TOPIC` / `do_not_publish`) en `content/archive/2026-11.*` y `state/plans/2026-11_*`;
+  (4) documentado en `docs/14_TEMAS_VETADOS.md` y en `CLAUDE.md`.
+  Pendiente con MKT: si el post #8 alcanzó a publicarse el 20-11, bajarlo de LinkedIn; y si
+  `WEB-086/138` (certificación de proyectos habitacionales) se desbloquea como servicio propio.
 
 - **2026-08-24** — Post 1 → foto acuerdo/ejecutivos; post 3 → foto pixelada cambiada
   (casco+tablet); post 9 → hospital distinto; post 11 → edificio en construcción.

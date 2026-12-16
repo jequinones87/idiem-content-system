@@ -15,6 +15,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from .blocked_topics import blocked_topics
 from .loader import load_editorial_style
 from .editorial_fingerprint import ARCHETYPES, CTA_TYPES, VISUAL_THEMES
 from .editorial_novelty import (
@@ -96,6 +97,24 @@ def check_piece(post: dict, *, style: dict | None = None) -> list[Finding]:
                            f"{cid}: {chars} > {hard_max} caracteres (referencia); registrar el motivo."))
     elif chars > pref_max:
         out.append(Finding(WARNING, "char_len", f"{cid}: {chars} car. sobre el rango preferido ({pref_max})."))
+
+    # Tema vetado por MKT: barrera dura, antes que cualquier criterio de diversidad.
+    c = post.get("copy") or {}
+    g = post.get("graphic") or {}
+    blob = " ".join(
+        str(x) for x in (
+            c.get("hook", ""), c.get("body", ""), c.get("cta", ""), c.get("full", ""),
+            post.get("subtheme", ""), post.get("editorial_angle", ""),
+            g.get("svc", ""), g.get("msg", ""), g.get("baseline", ""),
+        )
+    )
+    for v in blocked_topics().violations(blob):
+        out.append(Finding(FAIL, "blocked_topic",
+                           f"{cid}: tema vetado {v.topic_id} ({v.label}); término {v.term!r}."))
+    kid = post.get("knowledge_id")
+    if kid and blocked_topics().is_blocked_knowledge_id(kid):
+        out.append(Finding(FAIL, "blocked_topic_knowledge_id",
+                           f"{cid}: knowledge_id {kid} pertenece a un tema vetado."))
 
     fp = post.get("editorial_fingerprint")
     if not fp:

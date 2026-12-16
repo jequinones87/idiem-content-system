@@ -163,8 +163,15 @@
       "pain_point": "informes de inspección técnica sin un sistema de calidad detrás",
       "main_claim": "sistema de gestión de calidad ISO 9001:2015 para elaborar informes de inspección técnica",
       "flags": [
-        "USE_AUDITED_CORRECTION: NO decir 'obra pública' (retirado por auditoría)"
-      ]
+        "USE_AUDITED_CORRECTION: NO decir 'obra pública' (retirado por auditoría)",
+        "BLOCKED_TOPIC BLK-001 (ITO): no se publica ni se reemplaza por otro post del mismo tema."
+      ],
+      "status": "BLOCKED_TOPIC",
+      "do_not_publish": true,
+      "blocked_topic_id": "BLK-001",
+      "blocked_on": "2026-12-16",
+      "blocked_by": "MKT",
+      "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/14_TEMAS_VETADOS.md."
     },
     {
       "seq": 9,
@@ -254,6 +261,10 @@
     {
       "date": "2026-10-19",
       "decision": "#1 relaves: el servicio IDIEM es la instrumentación del tranque para su monitoreo, no el monitoreo. Copy y gráfica ajustados."
+    },
+    {
+      "date": "2026-12-16",
+      "decision": "MKT veta el tema ITO (inspección técnica de obra, inspección de obra, asesoría a la Inspección Fiscal) para todo contenido público. El #8 queda retirado. Regla ejecutable en config/blocked_topics.json (BLK-001)."
     }
   ],
   "removed": [
@@ -268,6 +279,11 @@
     {
       "theme": "Laboratorio permanente en obra (KB-IPR-004)",
       "reason": "absorbido por el post de hormigones (mismo servicio)"
+    },
+    {
+      "theme": "Asesoría a Inspección Fiscal con sistema ISO 9001:2015 (#8)",
+      "reason": "Tema vetado BLK-001 (ITO). Decisión MKT 2026-12-16.",
+      "knowledge_id": "KB-IPR-001"
     }
   ]
 }

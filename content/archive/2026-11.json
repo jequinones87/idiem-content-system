@@ -722,7 +722,7 @@
       "flags": [
         "USE_AUDITED_CORRECTION: NO decir 'obra pública' (retirado por auditoría)"
       ],
-      "status": "PROGRAMADO",
+      "status": "BLOCKED_TOPIC",
       "posted": false,
       "editorial_fingerprint": {
         "content_id": "PLAN-KB-IPR-001-08",
@@ -750,7 +750,14 @@
           "pain_point",
           "claim"
         ]
-      }
+      },
+      "previous_status": "PROGRAMADO",
+      "do_not_publish": true,
+      "blocked_topic_id": "BLK-001",
+      "blocked_on": "2026-12-16",
+      "blocked_by": "MKT",
+      "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/14_TEMAS_VETADOS.md.",
+      "retention_note": "Copy y gráfica se conservan SOLO como evidencia de auditoría del veto; no se publican, no se reutilizan y no sirven de referencia editorial."
     },
     {
       "seq": 9,
@@ -1033,8 +1040,9 @@
       }
     }
   ],
-  "publication_note": "publicado ×1, programado ×11",
+  "publication_note": "publicado ×1, programado ×10, vetado ×1 (BLK-001 ITO, 2026-12-16)",
   "verify_before_publish": [
     "#8 vigencia de la certificación ISO 9001:2015"
-  ]
+  ],
+  "blocked_topics_note": "2026-12-16 — MKT vetó el tema ITO (BLK-001). El post #8 (PLAN-KB-IPR-001-08) queda BLOCKED_TOPIC / do_not_publish. El mes efectivo baja de 12 a 11 piezas."
 }

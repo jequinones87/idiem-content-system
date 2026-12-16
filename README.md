@@ -21,6 +21,10 @@ concreta se genera sin trazar a un `knowledge_id` o `auxiliary_id`.
 - Ante evidencia insuficiente → `CONTENT_GAP` / `EXPERT_INPUT_REQUIRED` (**fail closed**).
 - `data/` es **inmutable**; el estado generado va a `output/`.
 - Reglas de celda **externas/configurables** en `config/cell_rules.json`.
+- **Temas vetados** en `config/blocked_topics.json`: mandan sobre toda la jerarquía de
+  fuentes. Hoy **BLK-001 = ITO** (inspección técnica de obra / inspección de obra /
+  asesoría a la Inspección Fiscal): no se planifica, no se redacta, no se grafica ni se
+  publica, ni siquiera como mención de paso. Ver `docs/14_TEMAS_VETADOS.md`.
 
 ## Estructura
 
@@ -28,6 +32,7 @@ concreta se genera sin trazar a un `knowledge_id` o `auxiliary_id`.
 data/                canónicos 2A.2 (READ-ONLY, no mutar)
 docs/                handoff (01–04)
 config/cell_rules.json   reglas de celda externas/configurables (regla 11)
+config/blocked_topics.json  temas vetados por MKT (bloqueo duro, regla 11)
 config/planner.json      config del planner (pesos/cadencia/target)
 config/editorial_style.json / .md   guía editorial (tono/estructura/hashtags/emojis)
 data/ext_2A3/evidence_2A3.json   extensión aditiva de evidencia (no muta 2A.2)
@@ -38,6 +43,7 @@ src/idiem/
   policies.py        vocabulario y enforcement de políticas
   integrity.py       M1  checks de cierre (fail closed)
   retrieval.py       M2  filtros deterministas (sin LLM)
+  blocked_topics.py  temas vetados (planner/retrieval/drafting/gráfica/QA)
   cells.py           reglas de celda (consume config)
   factsheet.py       M3  motor de fact sheet
   brief.py           M4  generador de brief (schema-valid)

@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "updated_on": "2026-12-16",
+  "description": "Temas vetados para contenido público de IDIEM. Capa externa y configurable (CLAUDE.md regla 11): bloquea planificación, redacción, gráfica y QA sin tocar los archivos canónicos de data/ (regla 13). Fail closed: ante duda, se bloquea y se pregunta a MKT.",
+  "precedence": "Un tema BLOCKED manda sobre cualquier otra fuente (2A.2, reglas editoriales, brochures, web_services, Sales Intelligence, casos). Que un knowledge_id exista y sea trazable NO lo habilita si su tema está bloqueado.",
+  "enforcement": {
+    "planner": "los blocked_knowledge_ids se excluyen de los candidatos del mes",
+    "retrieval": "los blocked_knowledge_ids no se devuelven como hits",
+    "drafting": "assert_no_blocked_topic() falla si un copy publicable contiene un término bloqueado",
+    "graphic": "el texto de la pieza (svc / msg / baseline) falla si contiene un término bloqueado",
+    "editorial_qa": "hallazgo FAIL 'blocked_topic' por pieza"
+  },
+  "topics": [
+    {
+      "id": "BLK-001",
+      "label": "ITO — Inspección técnica de obra / Inspección de obra / Asesoría a la Inspección Fiscal",
+      "status": "BLOCKED",
+      "decided_on": "2026-12-16",
+      "decided_by": "MKT",
+      "reason": "Decisión de MKT: el servicio de inspección técnica de obra (ITO), en cualquiera de sus formas y nombres, no se detalla ni se ofrece en redes sociales. Nada de lo que diga ITO sale en contenido público.",
+      "scope": "No se planifica, no se redacta, no se grafica, no se programa y no se publica. Tampoco como mención de paso dentro de un post de otro servicio.",
+      "example_post": {
+        "content_id": "PLAN-KB-IPR-001-08",
+        "month": "2026-11",
+        "date": "2026-11-20",
+        "theme": "Asesoría a Inspección Fiscal con sistema ISO 9001:2015",
+        "note": "Ejemplo entregado por MKT (2026-12-16) de lo que NO debe detallarse en redes. Archivado como BLOCKED_TOPIC en content/archive/2026-11.json; se conserva solo como evidencia de auditoría."
+      },
+      "copy_terms": [
+        "ITO",
+        "I.T.O.",
+        "inspección técnica de obra",
+        "inspección técnica de obras",
+        "inspección técnica de especialidades",
+        "inspección técnica de estudio",
+        "inspección técnica",
+        "inspección de obra",
+        "inspección de obras",
+        "inspector técnico de obra",
+        "inspección fiscal",
+        "asesoría a la inspección técnica",
+        "asesoría a inspección técnica",
+        "asesoría a la inspección fiscal",
+        "asesoría a inspección fiscal",
+        "supervisión de obra",
+        "supervisión de obras",
+        "#ito",
+        "#inspeccióntécnica",
+        "#inspecciontecnica",
+        "#inspeccióntécnicadeobra",
+        "#inspecciondeobra"
+      ],
+      "blocked_knowledge_ids": [
+        "KB-IPR-001"
+      ],
+      "blocked_web_ids": [
+        "WEB-005",
+        "WEB-014",
+        "WEB-023",
+        "WEB-030",
+        "WEB-085",
+        "WEB-086",
+        "WEB-137",
+        "WEB-138",
+        "WEB-140",
+        "WEB-141"
+      ],
+      "blocked_offerings": [
+        "ITO – BIM",
+        "ITO - BIM",
+        "Asesoría a la inspección fiscal",
+        "Asesoría a la inspección técnica de obras",
+        "Asesoría a la inspección técnica de estudio",
+        "Asesoría a la inspección técnica de especialidades",
+        "Inspección técnica de elementos industrializados en fábrica"
+      ],
+      "allowed_adjacent": [
+        "Servicios cuyo id NO está bloqueado siguen disponibles aunque su ficha mencione inspección técnica de paso (p. ej. WEB-053 BIM, WEB-091/WEB-144 estudios de industrialización, WEB-165 peritajes): lo que se bloquea es nombrar el servicio ITO y usar sus términos en el copy.",
+        "Ensayos, END y control de calidad de materiales no son ITO.",
+        "Inspección de estructuras de acero y peritajes de falla (KB-IOM-027) no es ITO.",
+        "Inspección de plantas de hormigón y evaluación de conformidad no es ITO.",
+        "La palabra 'inspección' sola no está bloqueada; lo están las formas listadas en copy_terms."
+      ],
+      "needs_mkt_decision": [
+        "WEB-086 / WEB-138 'Certificación de proyectos habitacionales': bloqueados por rama (cuelgan de Inspección de obra) y porque su texto declara inspección técnica en terreno. Confirmar si se desbloquea como servicio propio redactado sin términos ITO.",
+        "Confirmar si el veto cubre solo el servicio ITO o también toda mención de 'inspección técnica' dentro de piezas de otros servicios. La configuración actual bloquea ambos (fail closed)."
+      ]
+    }
+  ]
+}

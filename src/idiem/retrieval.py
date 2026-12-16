@@ -11,6 +11,7 @@ import unicodedata
 from dataclasses import dataclass, field
 
 from . import policies
+from .blocked_topics import blocked_topics
 from .loader import KnowledgeBase
 from .models import AuxiliaryEvidence, KnowledgeItem, KnowledgeSource
 
@@ -89,8 +90,13 @@ class RetrievalEngine:
 
         kw = _norm(query.keyword) if query.keyword else None
         hits: list[RetrievalHit] = []
+        vetoed = blocked_topics().blocked_knowledge_ids
 
         for item in candidates:
+            # Tema vetado por MKT: no se recupera como evidencia, aunque sea
+            # trazable y su política lo permita (config/blocked_topics.json).
+            if item.knowledge_id in vetoed:
+                continue
             if query.service and _norm(query.service) not in _norm(item.service):
                 continue
             if query.capability and _norm(query.capability) not in _norm(

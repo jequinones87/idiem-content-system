@@ -279,6 +279,20 @@ def assert_no_blocked_claim_terms(brief: dict, draft: dict) -> None:
             )
 
 
+def assert_no_blocked_topic(draft: dict, *, registry=None) -> None:
+    """Falla cerrado si el copy publicable toca un tema vetado por MKT.
+
+    Barrera transversal e independiente de la trazabilidad: un ``knowledge_id``
+    válido no habilita un tema vetado (ver ``config/blocked_topics.json``).
+    """
+    if registry is None:
+        from .blocked_topics import blocked_topics
+
+        registry = blocked_topics()
+    text = " ".join(draft.get(k, "") for k in ("hook", "body", "cta"))
+    registry.assert_publishable(text, where="copy publicable")
+
+
 def assert_no_sales_intelligence_leak(draft: dict, *, si=None) -> None:
     """Added safety net (CONTENT_RULES): reject publish copy with a Sales
     Intelligence causal guarantee, placeholder, or DO_NOT_PUBLISH phrase.
@@ -331,6 +345,7 @@ class LLMDrafter:
         draft = _parse_copy(raw)
         assert_no_fact_leakage(brief, draft)
         assert_no_blocked_claim_terms(brief, draft)
+        assert_no_blocked_topic(draft)
         assert_no_sales_intelligence_leak(draft)
         return draft
 
@@ -345,6 +360,7 @@ def ingest_draft(brief: dict, copy_dict: dict) -> dict:
     clean = {k: str(copy_dict.get(k, "")) for k in ("hook", "body", "cta")}
     assert_no_fact_leakage(brief, clean)
     assert_no_blocked_claim_terms(brief, clean)
+    assert_no_blocked_topic(clean)
     assert_no_sales_intelligence_leak(clean)
     out = copy.deepcopy(brief)
     out["draft_copy"] = clean

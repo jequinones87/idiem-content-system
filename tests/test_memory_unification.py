@@ -45,7 +45,9 @@ def test_november_status_recorded():
     a = json.loads((REPO / "content" / "archive" / "2026-11.json").read_text(encoding="utf-8"))
     st = {p["seq"]: p["status"] for p in a["posts"]}
     assert st[4] == "PUBLICADO"
-    assert all(v == "PROGRAMADO" for k, v in st.items() if k != 4)
+    # #8 (Asesoría a Inspección Fiscal) retirado por el veto BLK-001 (ITO, MKT 2026-12-16).
+    assert st[8] == "BLOCKED_TOPIC"
+    assert all(v == "PROGRAMADO" for k, v in st.items() if k not in (4, 8))
     assert len(st) == 12
 
 

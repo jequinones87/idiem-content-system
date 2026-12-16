@@ -55,6 +55,26 @@ Build a deterministic, auditable content-planning and drafting system for IDIEM 
 - Do not duplicate the knowledge base into prompt text when structured retrieval is available.
 - Keep future visual/assets integration behind an interface.
 
+## Temas vetados (BLOQUEO DURO, manda sobre todo lo demás)
+
+Fuente ejecutable: `config/blocked_topics.json` · código `src/idiem/blocked_topics.py` ·
+detalle `docs/14_TEMAS_VETADOS.md`. Un tema vetado **no se planifica, no se recupera como
+evidencia, no se redacta, no se grafica y no se publica**, aunque exista `knowledge_id`
+trazable y la política lo permita. Precedencia: **tema vetado > reglas de células >
+editoriales > servicios/brochures > Sales Intelligence > casos**. Ante duda, se bloquea y
+se pregunta a MKT (fail closed). Antes de armar cualquier grilla, leer este archivo de
+config; nunca editar `data/` para bloquear un tema.
+
+- **BLK-001 — ITO (MKT, 2026-12-16).** No sale **nada que diga ITO** en ninguna de sus
+  formas: *inspección técnica de obra(s)*, *inspección de obra(s)*, *inspección técnica*,
+  *asesoría a la inspección técnica*, *asesoría a la Inspección Fiscal*, *Inspección
+  Fiscal*, *supervisión de obras*, `#ITO`, `#InspecciónTécnica`. **Tampoco como mención de
+  paso** dentro de un post de otro servicio. Bloquea `KB-IPR-001` y la rama web
+  `WEB-005/014/023/030/085/086/137/138/140/141`. Ejemplo entregado por MKT de lo que no
+  debe detallarse en redes: post #8 de noviembre 2026 (`PLAN-KB-IPR-001-08`), retirado.
+  Sigue permitido lo que **no** es ITO: ensayos, END, control de calidad de materiales,
+  `KB-IOM-027`, inspección de plantas de hormigón; la palabra "inspección" sola no está vetada.
+
 ## Editorial memory (aprendizajes del equipo)
 
 Antes de escribir o corregir cualquier copy/pieza, lee `docs/09_EDITORIAL_MEMORY.md`.

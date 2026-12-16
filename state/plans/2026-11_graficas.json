@@ -253,7 +253,13 @@
       "msg": "Calidad en<br>los informes.",
       "base": "Inspección técnica · <b>ISO 9001:2015</b>",
       "flag": "VERIFY: vigencia de la certificación ISO 9001:2015 antes de publicar (GR-13).",
-      "created": "01-10-2026"
+      "created": "01-10-2026",
+      "blocked_topic_id": "BLK-001",
+      "blocked_on": "2026-12-16",
+      "blocked_by": "MKT",
+      "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/14_TEMAS_VETADOS.md.",
+      "status": "BLOCKED_TOPIC",
+      "do_not_publish": true
     },
     "9": {
       "photo": {
