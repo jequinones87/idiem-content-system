@@ -190,7 +190,7 @@ P2 = f"""<div class="sheet"><div class="page">
  <p class="intro">Proceso participativo para fortalecer el Manual con aportes de entidades y profesionales del sector público, privado y universidades.</p>
  <div class="steps">
   <div class="step"><div class="num">01</div><div><h3>Convocatoria y acceso</h3><p>Manifestación de interés, designación de titular y reemplazante, y habilitación de acceso restringido.</p></div></div>
-  <div class="step"><div class="num">02</div><div><h3>Revisión y observaciones</h3><p>Consulta de la versión enero 2026 y registro propuestas de modificación.</p></div></div>
+  <div class="step"><div class="num">02</div><div><h3>Revisión y observaciones</h3><p>Consulta de la versión enero 2026 y registro de propuestas de modificación.</p></div></div>
   <div class="step"><div class="num">03</div><div><h3>Sistematización y diagnóstico</h3><p>Mesa Técnica DOH–UChile: clasifica, evalúa y prioriza brechas, observaciones y sugerencias.</p></div></div>
   <div class="step"><div class="num">04</div><div><h3>Actualización del Manual</h3><p>Ajustes técnicos y editoriales; retroalimentación de parte de las entidades adheridas al proceso y recomendaciones para futuras ediciones.</p></div></div>
   <div class="step"><div class="num">05</div><div><h3>Difusión y lanzamiento oficial</h3><p>Presentación de la versión actualizada del Manual para su transformación en una Norma Técnica del MOP y acceso abierto al documento.</p></div></div>
@@ -204,7 +204,7 @@ P2 = f"""<div class="sheet"><div class="page">
   <div class="cupos"><b>40</b><span>cupos para<br>talleres</span></div>
  </div>
  <div class="mapa"><img src="{IMG['mapa']}" alt="Mapa de amenaza">
-  <div class="cta">¡Únete y Contribuye a fortalecer el <em>Manual de Quebradas</em>!</div></div>
+  <div class="cta">¡Únete y contribuye a fortalecer el <em>Manual de Quebradas</em>!</div></div>
 </div></div></div>"""
 
 out = B / ('brochure_bleed.html' if BLEED else 'brochure.html')
