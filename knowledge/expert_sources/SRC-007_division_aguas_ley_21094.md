@@ -3,6 +3,9 @@
 > Archivo original: `Ley_U_DDA__Manual_Q_2_revMOinclAraucania.pptx` (19 láminas, ~21 MB; recibido por subida directa, no está en Drive).
 > Transcripción literal del texto de las láminas, sin edición, para auditoría. NO es fuente canónica (manda 2A.2).
 > Las láminas 12 (Dictamen 002767/2019) y 13 traen el texto incompleto: el resumen del dictamen no viene en el archivo.
+> ⛔ La transcripción nombra las divisiones "Inspección de Obras" y "Control de Obras" en el organigrama.
+> **Tema vetado BLK-001 (ITO, MKT 2026-12-16): no pasan al copy ni se usan como capacidad.** La
+> transcripción se conserva literal por auditoría; ver `config/blocked_topics.json`.
 
 ```text
 === SLIDE 1 ===

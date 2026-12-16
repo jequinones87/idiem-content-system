@@ -159,3 +159,49 @@ def test_no_other_archived_post_uses_a_blocked_topic(bt):
             if bt.violations(blob) and post.get("status") != "BLOCKED_TOPIC":
                 offenders.append(f"{path.stem}/{post.get('content_id')}")
     assert offenders == [], f"piezas archivadas con tema vetado sin marcar: {offenders}"
+
+
+# --- fuentes que alimentan la redacción ---------------------------------------
+# Archivos donde los términos vetados SÍ pueden aparecer: la definición del veto,
+# su documentación, la evidencia del post retirado y los tests que lo verifican.
+_ALLOWED_WITH_TERMS = {
+    "config/blocked_topics.json",
+    "config/topic_bank/expert_sources.json",      # claims DO_NOT_PUBLISH del tema
+    "config/topic_bank/web_crosswalk.json",       # entradas marcadas como vetadas
+    "config/topic_bank/web_services.json",        # extracción literal del sitio
+    "knowledge/expert_sources/SRC-007_division_aguas_ley_21094.md",  # transcripción literal
+    "knowledge/sales_intelligence/transport/metro.md",   # sección DO_NOT_PUBLISH
+    "knowledge/sales_intelligence/transport/efe.md",     # sección DO_NOT_PUBLISH
+    "tests/test_topic_bank.py",
+    "tests/test_memory_unification.py",
+    "tests/test_blocked_topics.py",
+}
+_SOURCE_DIRS = ("config", "knowledge", "state/plans", "content/archive")
+
+
+def test_drafting_sources_do_not_reintroduce_blocked_terms(bt):
+    """Las fuentes que alimentan la redacción no vuelven a traer el tema vetado.
+
+    Un término vetado en config/ o knowledge/ llega al prompt de drafting o a la
+    ideación. Si aparece en un archivo nuevo, se saca de ahí o se agrega a la lista
+    de excepciones con su motivo (evidencia del veto, no material de redacción).
+    """
+    repo = CONFIG_DIR.parent
+    offenders = []
+    for folder in _SOURCE_DIRS:
+        for f in sorted((repo / folder).rglob("*")):
+            if not f.is_file() or f.suffix not in {".json", ".md", ".csv", ".txt"}:
+                continue
+            rel = f.relative_to(repo).as_posix()
+            if rel in _ALLOWED_WITH_TERMS:
+                continue
+            text = f.read_text(encoding="utf-8", errors="replace")
+            terms = sorted({v.term for v in bt.violations(text)})
+            if not terms:
+                continue
+            # El post retirado conserva su texto como evidencia, ya marcado.
+            if "BLOCKED_TOPIC" in text:
+                continue
+            offenders.append(f"{rel} -> {terms}")
+    assert offenders == [], "fuentes con tema vetado sin marcar:\n" + "\n".join(offenders)
+

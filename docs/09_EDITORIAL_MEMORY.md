@@ -354,6 +354,14 @@ copy definitivo de la workstation + huellas asignadas) · **2026-11** (12 piezas
   Pendiente con MKT: bajar el #8 de LinkedIn; si `WEB-086/138` (certificación de proyectos
   habitacionales) se desbloquea como servicio propio; y si el veto cubre solo el servicio ITO
   o también toda mención de "inspección técnica" en piezas de otros servicios.
+  Al integrar las ramas (mismo 16-12) aparecieron **cuatro vías de fuga en las fuentes que
+  alimentan la redacción**, ya corregidas: `config/editorial_style.json`/`.md` ponía
+  "inspección técnica" como ejemplo de dolor dentro del prompt de drafting;
+  `config/subthemes.json` tenía el subtema de `KB-IPR-001`; `knowledge/sales_intelligence/
+  transport/metro.md` y `efe.md` ofrecían "Soporte a ITO" como necesidad SAFE; y la
+  transcripción `SRC-007` nombra las divisiones "Inspección de Obras"/"Control de Obras"
+  (se conserva literal, anotada). Lo cubre el test
+  `test_drafting_sources_do_not_reintroduce_blocked_terms`.
 - **2026-12-01** — **Ronda MKT 4: segunda vuelta de los videos.** Dos aprendizajes que valen para
   cualquier video futuro:
   - **«No se entiende el servicio» no se arregla con más gráfica.** El video de cuenca explicaba bien
