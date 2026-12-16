@@ -30,7 +30,7 @@ SEG = [
 
 def ring():
     """Ciclo metodológico: anillo de marca (trazo rojo grueso) con 5 nodos numerados y textos afuera."""
-    W, H = 86.0, 52.0; cx, cy, r, t = 43.0, 28.5, 15.5, 3.6
+    W, H = 84.0, 44.0; cx, cy, r, t = 42.0, 27.0, 14.6, 3.4
     parts = [f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#e2281e" stroke-width="{t}"/>']
     for i in range(5):  # chevrons blancos entre nodos, sentido horario
         a = math.radians(-90 + 36 + 72 * i)
@@ -109,8 +109,8 @@ b,strong{{font-weight:700}}
 .vol .iluw{{display:block;border:0;padding:0;margin-top:1mm;background:#fff;border-radius:2mm;overflow:hidden}}
 .ilu{{display:block;width:100%;mix-blend-mode:multiply}}
 .cilu{{margin-top:1.6mm}}
-.estr{{display:grid;grid-template-columns:38mm 1fr;gap:4mm;align-items:start}}
-.vol{{display:flex;flex-direction:column;gap:2.4mm;margin-top:2.6mm}}
+.estr{{display:grid;grid-template-columns:42mm 1fr;gap:4mm;align-items:start}}
+.vol{{display:flex;flex-direction:column;gap:1.8mm;margin-top:2.6mm}}
 .vol .sec2{{border:0;padding:0;margin:0 0 .6mm;display:block}} .vol .sec2 span{{white-space:normal;line-height:1.2;display:block}}
 .vol .sec2::after{{content:'';display:block;width:11mm;height:.8mm;background:#e2281e;margin-top:1.6mm}}
 .vol .vi{{border-left:1mm solid #e2281e;padding-left:2.4mm}}
@@ -162,9 +162,9 @@ I_USERS = ico('<circle cx="9" cy="8" r="3.2"/><path d="M3 19.5a6 6 0 0 1 12 0"/>
 
 CSS2 = """
 .v2 h1{font-size:21pt}
-.lead{font-size:8.2pt;line-height:1.34;font-weight:500;margin-top:2.2mm;border-left:1.2mm solid #e2281e;padding-left:3mm}
+.lead{font-size:8.2pt;line-height:1.34;font-weight:500;margin-top:1.8mm;border-left:1.2mm solid #e2281e;padding-left:3mm}
 .lead b{font-weight:800}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm;margin-top:3mm}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm;margin-top:2.6mm}
 .tile{background:rgba(255,255,255,.07);border-radius:2.4mm;padding:2.2mm 2.4mm 2.4mm;display:grid;grid-template-columns:6.4mm 1fr;column-gap:2mm;row-gap:.8mm;align-items:center}
 .tile .tt,.tile .ts{grid-column:1 / -1}
 .tile .ic{width:6.4mm;height:6.4mm;border-radius:50%;background:#e2281e;color:#fff;display:flex;align-items:center;justify-content:center}
@@ -183,6 +183,7 @@ CSS2 = """
 .mini{display:grid;grid-template-columns:1fr 1fr;gap:1.4mm}
 .mini div{background:#f1f1f1;border-radius:1.6mm;padding:1.1mm 1.6mm}
 .mini b{display:block;font-size:6.9pt;font-weight:800;line-height:1.15}
+.mini .full{grid-column:1 / -1}
 .mini span{display:block;font-size:5.9pt;line-height:1.22;color:#55595a;margin-top:.3mm}
 .big{display:flex;align-items:center;gap:2.2mm;background:#2f3030;color:#fff;border-radius:1.6mm;padding:1.3mm 2.2mm;margin-bottom:1.4mm}
 .big b{font-size:14pt;font-weight:800;color:#fff;white-space:nowrap;line-height:1}
@@ -223,7 +224,7 @@ P1 = f"""<div class="sheet v2"><div class="page">
  <p class="lead">Criterios, metodologías y planos tipo para <b>determinar la amenaza aluvional</b> y <b>diseñar estrategias de mitigación</b> en los estudios de quebradas de la Dirección de Obras Hidráulicas.</p>
  <div class="tiles">
   <div class="tile"><div class="ic">{I_RAIN}</div><div class="tk">Se enfoca en</div><div class="tt">Aluviones de origen pluvial</div><div class="ts">La gran mayoría de los eventos registrados en el país.</div></div>
-  <div class="tile"><div class="ic">{I_BASIN}</div><div class="tk">Se aplica a</div><div class="tt">Cuencas menores a ~30 km²</div><div class="ts">En cuencas mayores, análisis por subcuencas.</div></div>
+  <div class="tile"><div class="ic">{I_BASIN}</div><div class="tk">Se aplica a</div><div class="tt">Quebradas con potencial aluvional</div><div class="ts">Principalmente en cuencas menores a ~30 km²; en mayores, por subcuencas.</div></div>
   <div class="tile"><div class="ic">{I_BAN}</div><div class="tk">Excluye</div><div class="tt">Origen geológico y glaciar</div><div class="ts">Megadeslizamientos, GLOF y Jökulhlaup.</div></div>
  </div>
  <div class="sec"><span>Definiciones técnicas</span><i></i></div>
@@ -234,8 +235,8 @@ P1 = f"""<div class="sheet v2"><div class="page">
    <div class="mini">
     <div><b>Respuesta rápida</b><span>Caudales intermitentes ante lluvias</span></div>
     <div><b>Poca amortiguación</b><span>De los máximos de crecida</span></div>
-    <div><b>Mucho sedimento</b><span>Grandes volúmenes en crecidas</span></div>
-    <div><b>Cono aluvial</b><span>Al desembocar en ríos, lagos o el mar</span></div>
+    <div class="full"><b>Mucho sedimento</b><span>Grandes volúmenes en crecidas</span></div>
+    <div class="full"><b>Desembocadura</b><span>Tributa a ríos o quebradas, o desemboca en lagos o el mar; eventualmente forma un cono aluvial</span></div>
    </div></div></div>
   <div class="def"><div class="ilub"><img src="{ILU}" alt=""></div><div class="in">
    <h3>Aluvión (flujo de detritos)</h3>
@@ -264,11 +265,11 @@ P2 = f"""<div class="sheet v2"><div class="page">
  <h1 class="h1b">Validación técnica<br>y actualización del Manual</h1>
  <div class="who"><div class="ic">{I_USERS}</div><p>Un <b>proceso participativo</b> para fortalecer el Manual con aportes del sector público, privado y universidades.</p></div>
  <div class="tl">
-  <div class="st"><div class="nd">1</div><h3>Convocatoria y acceso</h3><p>Manifiesta interés, designa titular y reemplazante y recibe acceso</p></div>
+  <div class="st"><div class="nd">1</div><h3>Convocatoria y acceso</h3><p>Manifiesta interés, designa titular y reemplazante y recibe acceso restringido</p></div>
   <div class="st"><div class="nd">2</div><h3>Revisión y observaciones</h3><p>Revisa la versión enero 2026 y propone cambios</p></div>
   <div class="st"><div class="nd">3</div><h3>Sistematización y diagnóstico</h3><p>Mesa Técnica DOH–UChile prioriza brechas</p></div>
   <div class="st"><div class="nd">4</div><h3>Actualización del Manual</h3><p>Ajustes técnicos y editoriales, con retroalimentación</p></div>
-  <div class="st"><div class="nd">5</div><h3>Difusión y lanzamiento</h3><p>Hacia una Norma Técnica MOP de acceso abierto</p></div>
+  <div class="st"><div class="nd">5</div><h3>Difusión y lanzamiento oficial</h3><p>Manual actualizado, en camino a Norma Técnica MOP, con acceso abierto al documento</p></div>
  </div>
  <div class="sec"><span>Dos talleres técnicos</span><i></i></div>
  <div class="tw2" style="margin-top:0">
