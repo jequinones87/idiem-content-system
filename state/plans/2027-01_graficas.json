@@ -98,9 +98,13 @@
    "side": "left",
    "svc": "Control de uniones HDPE",
    "msg": "Un ensayo responde<br>una pregunta.",
-   "base": "Uniones soldadas de HDPE · <b>ensayos no destructivos y destructivos</b>",
+   "base": "Uniones soldadas de HDPE · <b>ensayos no destructivos y mecánicos</b>",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Decisión del usuario: alinear con 2A.2. La bajada vuelve a «ensayos no destructivos y mecánicos» y el bullet del copy vuelve a «Ensayos mecánicos», conservando la corrección de MKT de que a la máquina va «una muestra de la unión». Queda VERIFY para que MKT confirme el término."
+    },
     {
      "date": "18-12-2026",
      "summary": "Ronda MKT 5 (2): la bajada de la gráfica pasa a «ensayos no destructivos y destructivos», alineada con la lámina y con el copy editado por MKT. Ojo: en 2A.2 las capacidades se llaman «Ensayos no destructivos en HDPE» (KB-LMD-011) y «Ensayos mecánicos en HDPE» (KB-LMD-012); «destructivos» es la palabra de MKT, no la de la base."
@@ -113,7 +117,8 @@
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
-   ]
+   ],
+   "flag": "VERIFY: el nombre de la segunda familia de ensayos quedó como en 2A.2 («mecánicos», KB-LMD-012). MKT había pedido «destructivos» el 18-12-2026 y el usuario decidió alinear con la base el mismo día. Confirmar con MKT antes de publicar."
   },
   "4": {
    "photo": {
