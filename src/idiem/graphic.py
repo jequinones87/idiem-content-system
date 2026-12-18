@@ -16,6 +16,7 @@ import json
 import re
 from collections import Counter
 
+from .blocked_topics import blocked_topics
 from .drafting import forbidden_terms
 from .loader import CONFIG_DIR
 from .photo_library import decide_photo
@@ -175,4 +176,6 @@ def build_graphic_brief(
             raise ValueError(
                 f"El graphic_brief contiene un término bloqueado (GR-04): {term!r}"
             )
+    # Segunda barrera: temas vetados por MKT (config/blocked_topics.json).
+    blocked_topics().assert_publishable(visual_text, where="graphic_brief")
     return gb

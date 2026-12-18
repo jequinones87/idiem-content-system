@@ -253,7 +253,19 @@
       "msg": "Calidad en<br>los informes.",
       "base": "Inspección técnica · <b>ISO 9001:2015</b>",
       "flag": "VERIFY: vigencia de la certificación ISO 9001:2015 antes de publicar (GR-13).",
-      "created": "01-10-2026"
+      "created": "01-10-2026",
+      "blocked_topic_id": "BLK-001",
+      "blocked_on": "2026-12-16",
+      "blocked_by": "MKT",
+      "blocked_reason": "Tema vetado: ITO / inspección técnica de obra / asesoría a la Inspección Fiscal. MKT decidió que este servicio no se detalla ni se ofrece en redes. Ver config/blocked_topics.json y docs/15_TEMAS_VETADOS.md.",
+      "status": "BLOCKED_TOPIC",
+      "do_not_publish": true,
+      "previous_status": "PUBLICADO",
+      "published_on": "2026-11-20",
+      "published_confirmed_by": "MKT (2026-12-16)",
+      "takedown_required": true,
+      "takedown_status": "PENDIENTE",
+      "takedown_note": "Publicado en LinkedIn el 2026-11-20 y vetado después (BLK-001, MKT 2026-12-16). Hay que BAJARLO de LinkedIn a mano: ninguna barrera del repo retira un post ya publicado. Actualizar takedown_status a RETIRADO con la fecha cuando MKT confirme."
     },
     "9": {
       "photo": {

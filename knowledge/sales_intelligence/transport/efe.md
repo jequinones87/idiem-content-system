@@ -28,7 +28,7 @@
 - Diagnóstico estructural y serviciabilidad.
 - Rehabilitación de puentes.
 - Bases técnicas.
-- ITO / aseguramiento.
+- Aseguramiento de calidad.
 - Peritajes.
 - Geotecnia.
 - Gestión de napa y agotamiento.
@@ -67,3 +67,8 @@
 - Bases técnicas.
 - Operación ferroviaria + obra.
 - Trazabilidad.
+
+## DO_NOT_PUBLISH
+- **ITO / inspección técnica de obra / asesoría a la Inspección Fiscal** y cualquier
+  variante: tema vetado BLK-001 (MKT 2026-12-16). No alimenta ángulos, ni copy, ni piezas.
+  Ver `config/blocked_topics.json` y `docs/15_TEMAS_VETADOS.md`.
