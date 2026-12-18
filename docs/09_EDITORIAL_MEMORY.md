@@ -765,3 +765,40 @@ copy definitivo de la workstation + huellas asignadas) · **2026-11** (12 piezas
   tomado literal: agradecimiento en dos párrafos separados, «A quienes necesitaron nuestra experiencia para resolver sus
   desafíos técnicos» («expertiz» corregido a «experiencia» con el visto bueno de MKT) y «gracias por el trabajo» en vez de «por el oficio» (466 caracteres).
 
+- **2026-12-18 (5ª ronda de enero 2027)** — MKT dejó 12 notas en el workstation de enero. Tres (#4, #9, #12) decían
+  «revisar con Marcelo Olivares» y el usuario pidió no tocarlas hasta tener sus ajustes: quedan en espera, sin
+  programar. **Cuatro copies editados por MKT y tomados literales:** #1 «la obra civil se evalúa» → «**la
+  infraestructura** se evalúa» (el párrafo ya venía de obra civil y repetía el término); #3 la segunda familia de
+  ensayos pasa a «**Ensayos destructivos**: llevan **una muestra** de la unión a condiciones de carga» — la
+  corrección importa dos veces, porque nombra bien la familia y porque lo que va a la máquina es una probeta, no la
+  unión en servicio; #5 «peritajes de **fallas mecánicas y estructurales**» (orden invertido: el post habla de
+  elementos mecánicos); #13 «ensayos que reproduzcan **las condiciones de trabajo reales** del hormigón» en vez de
+  «lo que el hormigón va a vivir» (la metáfora no es voz de marca).
+- **Regla factual nueva (MKT 18-12-2026, post #14):** **las mediciones y los ensayos ratifican el estado real de
+  elementos y sistemas, no el comportamiento del edificio.** No escribir que un ensayo «confirma que el edificio se
+  comporta como el proyecto prometió». La corrección se aplicó a la lámina 3 del carrusel **y al copy**, donde el
+  mismo claim aparecía dos veces (párrafo de entrada y bullet 3), aunque MKT solo marcó la lámina: una restricción
+  factual se repasa contra toda la pieza y contra la grilla, no solo donde la escribieron.
+- **Video #6 (soldaduras), 00:09 — no cuantificar el muestreo.** MKT: «no incluir 4 de 12… cuánto se inspecciona o la
+  frecuencia según el plan de inspección y ensayo». Sale el conteo «4 de 12» y sale también el **dibujo** que lo
+  sostenía: el cordón pasa de 12 puntos contables (4 encendidos) a un cordón denso con **tramos marcados de ancho
+  irregular**, que lee como «algunos tramos» sin proporción ni frecuencia. Lección de método: **una cifra prohibida
+  no se borra solo del texto; hay que revisar si la gráfica la sigue diciendo.** El copy del mismo post ya decía «la
+  pregunta útil no es cuántas soldaduras se revisaron, sino con qué plan» — el video contradecía a su propio copy y
+  nadie lo vio en cuatro rondas. También se corrigió el kicker de la lámina, que seguía diciendo «vertical 9:16»
+  desde antes de que MKT pidiera 1:1.
+- **Nombre del documento:** MKT lo llama **plan de inspección y ensayo**. Se adoptó en el video (escenas 2 y 3) y en
+  la lámina del carrusel de respaldo. El copy de #6 sigue diciendo «un plan de inspección», que MKT no editó.
+- **#2, lámina 4:** MKT pidió «quitar desde *si algo quedó sin dueño…*». Se quitó exactamente esa frase y **no se
+  escribió nada en su lugar**: la lámina queda con una sola frase, más corta que las otras tres. Si MKT quiere
+  equilibrarla, lo pedirá.
+- **#8:** láminas 3 y 4 invertidas — primero «Soporte de laboratorios», después «Alternativas de solución». Queda
+  mejor encadenado: los ensayos respaldan el diagnóstico y recién entonces se comparan soluciones.
+- **#10:** MKT pidió **cambiar el post** sin decir por cuál, y anotó que el nuevo hay que revisarlo con **Eli
+  Parada**. No se inventó un reemplazo: la pieza queda marcada `VERIFY`, fuera de programación, y el tema se define
+  con Eli Parada antes de redactar. El banco de respaldo de enero tiene TOP-023 y TOP-014 (IHA) disponibles.
+- **Aprobados y programados el 18-12-2026:** #7 (14-01), #11 (21-01), #15 (28-01) y #16 (29-01), todos a las 09:00.
+  Nota: #7 sigue con el `VERIFY` de la foto de 653×431 que se amplía 2,5× — aprobado el contenido, no la resolución.
+- **Entorno:** tras reiniciar el contenedor, Remotion intentó descargar Chrome Headless Shell desde `remotion.media`,
+  que el proxy no permite. Se renderiza con el Chromium ya instalado:
+  `npx remotion render … --browser-executable=/opt/pw-browsers/chromium`.

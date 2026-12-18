@@ -21,6 +21,10 @@
    "created": "01-12-2026",
    "hist": [
     {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: copy editado por MKT — «la obra civil se evalúa» pasa a «la infraestructura se evalúa»."
+    },
+    {
      "date": "01-12-2026",
      "summary": "Ronda MKT 1: el título se salía del círculo rojo. Mensaje acortado a «Lo que no se ve / también se revisa.» y bajada acortada para que no corte en dos líneas."
     },
@@ -63,7 +67,7 @@
      {
       "icon": "circle-check",
       "title": "En <span class=\"c2rb\">puesta en servicio</span>",
-      "body": "Las pruebas integradas y la evidencia cierran el proyecto. Si algo quedó sin dueño en las etapas previas, aparece aquí, con el hospital por recibir."
+      "body": "Las pruebas integradas y la evidencia cierran el proyecto."
      }
     ],
     "cierre": {
@@ -72,6 +76,10 @@
    },
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: lámina 4 recortada — se quita «Si algo quedó sin dueño en las etapas previas, aparece aquí, con el hospital por recibir.» La lámina queda con una sola frase."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -93,6 +101,10 @@
    "base": "Uniones soldadas de HDPE · <b>ensayos no destructivos y mecánicos</b>",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: copy editado por MKT — la segunda familia pasa a «Ensayos destructivos: llevan una muestra de la unión a condiciones de carga»."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -168,6 +180,10 @@
    "created": "01-12-2026",
    "hist": [
     {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: copy editado por MKT — «peritajes de fallas mecánicas y estructurales»."
+    },
+    {
      "date": "01-12-2026",
      "summary": "Ronda MKT 2: el mensaje perdía contraste sobre una foto clara. Se aplica el velo uniforme de la plantilla (dim 0,28)."
     },
@@ -194,14 +210,14 @@
    },
    "carousel": {
     "portada": {
-     "kicker": "VIDEO VERTICAL 9:16 · INSPECCIÓN DE SOLDADURAS",
+     "kicker": "VIDEO 1:1 · INSPECCIÓN DE SOLDADURAS",
      "title": "Qué se inspecciona<br>y qué se <span class=\"c2rt\">califica</span>"
     },
     "intermedias": [
      {
       "icon": "search",
       "title": "Una <span class=\"c2rb\">muestra</span>",
-      "body": "No se revisan todas las uniones: se revisa una muestra definida por el plan de inspección."
+      "body": "No se revisan todas las uniones: se revisa una muestra definida por el plan de inspección y ensayo."
      },
      {
       "icon": "clipboard-check",
@@ -225,6 +241,10 @@
    },
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: fuera el conteo «4 de 12» del segundo 00:09. La muestra ya no se cuantifica ni se insinúa una frecuencia: el cordón se marca por zonas y el texto remite al plan de inspección y ensayo. Se corrigió también el kicker, que seguía diciendo «vertical 9:16»."
+    },
     {
      "date": "01-12-2026",
      "summary": "Ronda MKT 4: «las secciones pasan muy rápido». Cada sección mantiene su entrada y gana 2–3 s de permanencia para alcanzar a leerla: 36 → 48 s. Música regenerada a la nueva duración."
@@ -252,7 +272,7 @@
     "published": "media/p06_soldaduras_musica.mp4",
     "silent_published": "media/p06_soldaduras.mp4",
     "seconds": 48.0,
-    "how": "motion graphics 1080×1080 con Remotion (repo <code>motion-graphics-ia</code>, proyecto <code>idiem-soldaduras</code>): infografía en 6 secciones — el cordón con sus dos piezas etiquetadas, el conteo «4 de 12» de la muestra, el plan de inspección en tres filas numeradas, las capas 1 y 2 sobre el propio cordón y el cierre que separa lo que sí se califica",
+    "how": "motion graphics 1080×1080 con Remotion (repo <code>motion-graphics-ia</code>, proyecto <code>idiem-soldaduras</code>): infografía en 6 secciones — el cordón con sus dos piezas etiquetadas, el muestreo marcado por zonas sin cuantificar, el plan de inspección y ensayo en tres filas numeradas, las capas 1 y 2 sobre el propio cordón y el cierre que separa lo que sí se califica",
     "music": "pista original chill house de music.py (120 BPM, −17 LUFS, pico −7,1 dBTP) — requiere aprobación auditiva de una persona"
    }
   },
@@ -272,6 +292,10 @@
    "flag": "VERIFY: la foto hospital_el_salvador.jpg del Drive mide 653×431 y se amplía 2,5× para la pieza; se ve blanda. Pedir una versión en mayor resolución.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: MKT aprobó la pieza y la programó para el 2027-01-14."
+    },
     {
      "date": "01-12-2026",
      "summary": "Ronda MKT 1: el título se salía del círculo rojo (acortado a «Un recinto, / todas las redes.») y foto cambiada a hospital_el_salvador.jpg."
@@ -308,14 +332,14 @@
       "body": "Se determina el nivel de deterioro y su causa. Es lo que define si corresponde reparar, reforzar o reemplazar."
      },
      {
-      "icon": "layers",
-      "title": "Alternativas de <span class=\"c2rb\">solución</span>",
-      "body": "Se desarrollan y comparan opciones técnicas, para que la decisión considere costo, plazo y continuidad de la operación."
-     },
-     {
       "icon": "clipboard-check",
       "title": "Soporte de <span class=\"c2rb\">laboratorios</span>",
       "body": "Los ensayos respaldan el diagnóstico y la solución elegida, de modo que la ingeniería de rehabilitación se apoye en mediciones."
+     },
+     {
+      "icon": "layers",
+      "title": "Alternativas de <span class=\"c2rb\">solución</span>",
+      "body": "Se desarrollan y comparan opciones técnicas, para que la decisión considere costo, plazo y continuidad de la operación."
      }
     ],
     "cierre": {
@@ -324,6 +348,10 @@
    },
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: láminas 3 y 4 invertidas — primero «Soporte de laboratorios», después «Alternativas de solución»."
+    },
     {
      "date": "01-12-2026",
      "summary": "Ronda MKT 1: foto cambiada a estructuras_peritajes_domo_mineria_dron."
@@ -407,10 +435,15 @@
    "created": "01-12-2026",
    "hist": [
     {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: MKT pidió cambiar el post. El reemplazo está por definir y debe revisarse con Eli Parada; la pieza actual queda en espera, no se programa."
+    },
+    {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
-   ]
+   ],
+   "flag": "VERIFY: MKT pidió cambiar este post (18-12-2026). El tema de reemplazo está por definir y debe revisarse con Eli Parada. La pieza de abajo es la versión anterior, no se programa."
   },
   "11": {
    "photo": {
@@ -428,6 +461,10 @@
    "flag": "VERIFY: foto cambiada por MKT a sondaje y prospección geotécnica; ya no se repite la de oct #6.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: MKT aprobó la pieza y la programó para el 2027-01-21."
+    },
     {
      "date": "01-12-2026",
      "summary": "Ronda MKT 1: foto cambiada a Sonda_Prospecciones_Geotecnicas."
@@ -527,6 +564,10 @@
    "created": "01-12-2026",
    "hist": [
     {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: copy editado por MKT — «ensayos que reproduzcan las condiciones de trabajo reales del hormigón»."
+    },
+    {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
@@ -560,8 +601,8 @@
      },
      {
       "icon": "gauge",
-      "title": "Verificar el <span class=\"c2rb\">desempeño</span>",
-      "body": "Mediciones y ensayos confirman que el edificio se comporta como el proyecto prometió, y no solo que fue diseñado para eso."
+      "title": "Ratificar el <span class=\"c2rb\">estado</span> real",
+      "body": "Las mediciones y ensayos ratifican el estado real de elementos y sistemas, no el comportamiento del edificio. Son la evidencia técnica con que se verifica cada requisito."
      },
      {
       "icon": "history",
@@ -576,6 +617,10 @@
    "flag": "VERIFY: rol vigente de IDIEM en CES y LEED — el copy dice «acompañamos». Green Hospital no se menciona. Foto reasignada el 01-12-2026: colectores solares en azotea.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: corrección factual de MKT. La lámina 3 pasa a «Ratificar el estado real»: las mediciones y ensayos ratifican el estado real de elementos y sistemas, no el comportamiento del edificio. La misma corrección se aplicó al copy (párrafo de entrada y bullet 3)."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -598,6 +643,10 @@
    "flag": "VERIFY: alcance de KB-IHA-003 (análisis de prefactibilidad de un reclamo) a alto nivel. Foto genérica de obra: el post trata del diseño de licitación.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: MKT aprobó la pieza y la programó para el 2027-01-28."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
@@ -646,6 +695,10 @@
    },
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5: MKT aprobó la pieza y la programó para el 2027-01-29."
+    },
     {
      "date": "01-12-2026",
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
