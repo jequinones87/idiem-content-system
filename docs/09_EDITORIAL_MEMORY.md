@@ -818,10 +818,17 @@ copy definitivo de la workstation + huellas asignadas) · **2026-11** (12 piezas
   dejado los hooks en 4 y `technical_question` habría repetido el arquetipo del #9 en posición consecutiva. Método:
   **un reemplazo de última hora se valida contra `diversity_check` antes de redactar**, no después. Sigue `VERIFY` y
   sin fecha hasta que Eli Parada revise el tema; la foto se reutiliza de la pieza retirada.
-- **2026-12-18 (6b) — #3: el término manda la base, no la corrección.** Ante la disyuntiva, el usuario decidió
-  **alinear con 2A.2**: la bajada vuelve a «ensayos no destructivos y **mecánicos**» y el bullet del copy vuelve a
-  «**Ensayos mecánicos**». Se conservó la otra mitad de la corrección de MKT, que sí era factual: lo que va a la
-  máquina es «**una muestra** de la unión», no la unión en servicio. Regla de método que deja: **una edición de MKT
-  puede traer dos cosas mezcladas** —una corrección factual y un término nuevo—; se separan, se toma la corrección y
-  el término se contrasta con 2A.2. Si el término no existe en la base, **manda la base** y la pieza queda `VERIFY`
-  para que MKT confirme; si lo confirman, el camino es incorporarlo a 2A.2, no escribirlo solo en el post.
+- **2026-12-18 (6b) — REGLA FIJA: la segunda familia de ensayos se llama SIEMPRE «ensayos destructivos», nunca
+  «ensayos mecánicos».** Decisión del usuario, aplicable a todo copy y toda gráfica de aquí en adelante. Vale tanto
+  para el bullet que explica la familia como para el párrafo de servicio. Se mantuvo además la corrección factual de
+  MKT: lo que va a la máquina es «**una muestra** de la unión», no la unión en servicio.
+  **Divergencia conocida con 2A.2, pendiente de reconciliar en la base:** `KB-LMD-012` se llama ahí «Ensayos
+  mecánicos en HDPE». La traza sigue apuntando a ese `knowledge_id`; lo que cambia es el término publicado. No es
+  una palabra suelta de MKT: ya salió en el **post #10 de noviembre 2026** («ensayos destructivos y no destructivos»,
+  publicado) y el sitio la usa en `WEB-110`, `WEB-152` y `WEB-162` («Ensayos destructivos y no destructivos del
+  hormigón»).
+  **Lección de método, que me costó dos vueltas:** antes de plantear una disyuntiva «2A.2 vs. corrección de MKT»,
+  revisar **primero** si el término ya está en los meses archivados y en `web_services.json`. Presenté el término
+  como invención de MKT sin haber hecho ese barrido, y la pregunta quedó mal formulada. Una edición de MKT sí puede
+  traer dos cosas mezcladas —una corrección factual y un término— y se separan; pero «no está en 2A.2» no equivale a
+  «no es el término de IDIEM»: hay que mirar lo publicado y el sitio antes de concluir.

@@ -98,9 +98,13 @@
    "side": "left",
    "svc": "Control de uniones HDPE",
    "msg": "Un ensayo responde<br>una pregunta.",
-   "base": "Uniones soldadas de HDPE · <b>ensayos no destructivos y mecánicos</b>",
+   "base": "Uniones soldadas de HDPE · <b>ensayos no destructivos y destructivos</b>",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Decisión del usuario: la segunda familia de ensayos se nombra SIEMPRE «ensayos destructivos», nunca «mecánicos» — en el copy (bullet y párrafo de servicio) y en la bajada de la gráfica. Queda la divergencia con el nombre de 2A.2 (KB-LMD-012, «Ensayos mecánicos en HDPE») anotada para reconciliar en la base."
+    },
     {
      "date": "18-12-2026",
      "summary": "Decisión del usuario: alinear con 2A.2. La bajada vuelve a «ensayos no destructivos y mecánicos» y el bullet del copy vuelve a «Ensayos mecánicos», conservando la corrección de MKT de que a la máquina va «una muestra de la unión». Queda VERIFY para que MKT confirme el término."
@@ -118,7 +122,7 @@
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
    ],
-   "flag": "VERIFY: el nombre de la segunda familia de ensayos quedó como en 2A.2 («mecánicos», KB-LMD-012). MKT había pedido «destructivos» el 18-12-2026 y el usuario decidió alinear con la base el mismo día. Confirmar con MKT antes de publicar."
+   "flag": "VERIFY: por decisión del usuario (18-12-2026) la segunda familia se nombra siempre «ensayos destructivos». La traza sigue en KB-LMD-012, que en 2A.2 se llama «Ensayos mecánicos en HDPE»; queda pendiente reconciliar ese nombre en la base. Precedente: post #10 de noviembre 2026 (publicado) y servicios WEB-110/152/162."
   },
   "4": {
    "photo": {
