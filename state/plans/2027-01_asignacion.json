@@ -19,10 +19,10 @@
    "risk_prevention": 2,
    "problem_impact_capability": 2,
    "technical_question": 2,
-   "project_challenge": 2,
-   "capability_application": 3,
    "process_result": 3,
-   "data_implication": 2
+   "project_challenge": 3,
+   "capability_application": 3,
+   "data_implication": 1
   },
   "hooks": {
    "scenario": 3,
@@ -42,7 +42,7 @@
   },
   "commercial_contact_share": "2/16 (12 %)",
   "consecutive": "sin repetición consecutiva de arquetipo, hook_type, cta_type, célula ni formato",
-  "note": "Tras regenerar #4 (MKT 01-12-2026) el mes queda con 7 arquetipos distintos y sin evidence_learning: ese arquetipo exige un proyecto o caso nombrable y el único disponible era el de la Araucanía. Sigue sobre el mínimo de 6 y dentro del tope de 3 por arquetipo."
+  "note": "Tras reemplazar #10 por TOP-023 (MKT 18-12-2026) el mes queda con 7 arquetipos distintos. #10 pasa de data_implication a project_challenge (2→3, en el límite) y data_implication baja a 1 (#12). Hook y CTA no cambian: sigue insight + knowledge, distintos de #9 (question/deep_dive) y #11 (technical_claim/service_discovery), y la célula y el formato tampoco se repiten con los vecinos."
  },
  "posts": [
   {
@@ -262,24 +262,26 @@
    "seq": 10,
    "date": "2027-01-19",
    "cell": "INFRA HOSPITALARIA Y ASISTENCIAL",
-   "knowledge_id": "KB-IHA-002",
+   "knowledge_id": null,
    "auxiliary_ids": [
-    "SRC-002#C13",
-    "SRC-002#C06"
+    "SRC-002#C12",
+    "SRC-002#C05",
+    "SRC-002#C10"
    ],
-   "topic_id": "TOP-024",
+   "topic_id": "TOP-023",
    "format": "CAROUSEL",
-   "theme": "Clínico, técnico, normativo o contractual: de dónde vienen los cambios en una obra hospitalaria",
-   "archetype": "data_implication",
+   "theme": "Construir dentro de un hospital que sigue atendiendo",
+   "archetype": "project_challenge",
    "hook_type": "insight",
    "cta_type": "knowledge",
-   "pain_point": "los cambios se ejecutan sin clasificar su origen y el reclamo queda como discusión retrospectiva",
-   "main_claim": "diagnóstico contractual y clasificación del origen de los cambios",
+   "pain_point": "las restricciones de un recinto en operación se reconocen después de ofertar, con el plazo ya comprometido",
+   "main_claim": "hoja de ruta de mitigación en 3 fases con control de programa, costos y calidad",
    "flags": [
-    "USE_AUDITED_CORRECTION (KB-IHA-002)",
-    "nov #4 fue contractual en Salud: se cumplen los 2 meses de la ventana de recencia",
+    "capacidad desde SRC-002#C10 (validada MKT 14-10-2026); nombra la componente «control de programa, costos y calidad», no usada en otro post del mes",
     "no nombrar expositor ni charla de origen",
-    "MKT 18-12-2026: cambiar el post. Tema de reemplazo por definir, a revisar con Eli Parada. No se programa."
+    "no afirmar que IDIEM construye (posicionamiento MKT 16-11-2026)",
+    "TOP-023 pedía ≥ 2 meses desde nov #4 (contractual Salud): enero los cumple",
+    "MKT 18-12-2026: post de reemplazo. VERIFY — el tema lo revisa Eli Parada antes de programar; no se programa todavía"
    ]
   },
   {
@@ -476,7 +478,6 @@
  "backup_items": [
   "TOP-037 ¿Qué hace que una quebrada sea más propensa a generar aluviones? (SRC-008#C04/C05) — reemplazo si un post IHA se cae por fotos",
   "TOP-014 Los m² no definen la potencia de un hospital (sin cifras por proyecto, INTERNAL)",
-  "TOP-023 Construir dentro de un hospital que sigue atendiendo",
   "KB-IOM-047 / KB-IOM-050 integridad de estructuras metálicas de soporte y edificios industriales"
  ],
  "mkt_decisions": [
@@ -511,6 +512,10 @@
   {
    "date": "2026-12-18",
    "decision": "Ronda 5 sobre el workstation: 4 copies editados por MKT (#1, #3, #5, #13), 3 cambios de lámina (#2 recorte, #8 láminas 3 y 4 invertidas, #14 corrección factual), 1 cambio de video (#6: fuera el conteo «4 de 12»), 4 piezas aprobadas y programadas (#7, #11, #15, #16) y #10 a reemplazar. #4, #9 y #12 quedaron marcados «revisar con Marcelo Olivares» y el usuario pidió no tocarlos todavía."
+  },
+  {
+   "date": "2026-12-18",
+   "decision": "Ronda 5 (2ª parte): #3 alinea la bajada de la gráfica con «ensayos no destructivos y destructivos»; #10 se reemplaza por TOP-023 («construir dentro de un hospital que sigue atendiendo»), que queda VERIFY a revisar con Eli Parada antes de programar."
   }
  ],
  "removed": [

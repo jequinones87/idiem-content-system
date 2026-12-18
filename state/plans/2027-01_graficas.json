@@ -98,9 +98,13 @@
    "side": "left",
    "svc": "Control de uniones HDPE",
    "msg": "Un ensayo responde<br>una pregunta.",
-   "base": "Uniones soldadas de HDPE · <b>ensayos no destructivos y mecánicos</b>",
+   "base": "Uniones soldadas de HDPE · <b>ensayos no destructivos y destructivos</b>",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5 (2): la bajada de la gráfica pasa a «ensayos no destructivos y destructivos», alineada con la lámina y con el copy editado por MKT. Ojo: en 2A.2 las capacidades se llaman «Ensayos no destructivos en HDPE» (KB-LMD-011) y «Ensayos mecánicos en HDPE» (KB-LMD-012); «destructivos» es la palabra de MKT, no la de la base."
+    },
     {
      "date": "18-12-2026",
      "summary": "Ronda MKT 5: copy editado por MKT — la segunda familia pasa a «Ensayos destructivos: llevan una muestra de la unión a condiciones de carga»."
@@ -397,43 +401,47 @@
     "file": "p10.jpg",
     "source": "library",
     "id": "generica_planos_arquitectos_casco",
-    "detalle": "equipo trabajando sobre planos de planta de un edificio (aún no registrada en photo_manifest)",
+    "detalle": "equipo trabajando sobre planos de planta de un edificio (foto reutilizada; aún no registrada en photo_manifest)",
     "drive": "https://drive.google.com/file/d/1QwCE_7mePOczYoprFyyi9S7ts_kqyJac/view",
     "pos": "50% 50%"
    },
    "carousel": {
     "portada": {
-     "kicker": "OBRAS DE SALUD",
-     "title": "¿De dónde viene el <span class=\"c2rt\">cambio</span>?"
+     "kicker": "OBRA EN RECINTO HOSPITALARIO",
+     "title": "El hospital no se <span class=\"c2rt\">detiene</span>"
     },
     "intermedias": [
      {
-      "icon": "activity",
-      "title": "Origen <span class=\"c2rb\">clínico</span>",
-      "body": "Nuevos flujos, recintos, capacidades o equipamiento. Nace de cómo va a funcionar el servicio y suele aparecer cuando el diseño ya avanzó."
+      "icon": "route",
+      "title": "Acceso y <span class=\"c2rb\">continuidad</span>",
+      "body": "El recinto sigue funcionando: accesos, horarios y rutas de la obra se subordinan a la atención. Eso condiciona el rendimiento, no solo la logística."
      },
      {
-      "icon": "ruler",
-      "title": "Origen <span class=\"c2rb\">técnico</span>",
-      "body": "Rediseños por interferencias, constructibilidad, suelos, especialidades o seguridad. Es el que más depende de la coordinación previa."
+      "icon": "shield",
+      "title": "Polvo y <span class=\"c2rb\">ruido</span>",
+      "body": "Son condiciones de cualquier faena. Dentro de un hospital en operación son además una restricción clínica, que define cuándo y cómo se puede trabajar."
      },
      {
-      "icon": "file-check",
-      "title": "Origen <span class=\"c2rb\">normativo</span>",
-      "body": "Exigencias de la autoridad que cambian o se precisan durante el proyecto. Afectan plazo y alcance, y requieren quedar documentadas."
+      "icon": "users",
+      "title": "Segregación <span class=\"c2rb\">clínica</span>",
+      "body": "Pacientes, personal y faena no comparten recorridos. La separación se planifica con el recinto; no se resuelve cuando la obra ya partió."
      },
      {
-      "icon": "history",
-      "title": "Origen <span class=\"c2rb\">contractual</span>",
-      "body": "Ajustes de alcance y condiciones. Un cambio sin orden formal, valorización ni análisis de plazo deja el reclamo difícil de probar."
+      "icon": "search",
+      "title": "Lo que aparece en <span class=\"c2rb\">terreno</span>",
+      "body": "Interferencias con servicios existentes, diferencias con los antecedentes de licitación y restricciones ambientales. Conviene preverlas antes de comprometer plazo."
      }
     ],
     "cierre": {
-     "bajada": "En IDIEM realizamos diagnóstico contractual en proyectos de salud."
+     "bajada": "En IDIEM acompañamos proyectos hospitalarios con una hoja de ruta de mitigación en tres fases, con control de programa, costos y calidad."
     }
    },
-   "created": "01-12-2026",
+   "created": "18-12-2026",
    "hist": [
+    {
+     "date": "18-12-2026",
+     "summary": "Ronda MKT 5 (2): post reemplazado. Sale «de dónde vienen los cambios en una obra hospitalaria» (KB-IHA-002, TOP-024) y entra TOP-023, «construir dentro de un hospital que sigue atendiendo» (SRC-002#C12/C05), con la capacidad SRC-002#C10 nombrada por su componente de control de programa, costos y calidad. Sigue siendo carrusel para no bajar de los 6 del mes. Queda VERIFY: el tema lo revisa Eli Parada antes de programarse."
+    },
     {
      "date": "18-12-2026",
      "summary": "Ronda MKT 5: MKT pidió cambiar el post. El reemplazo está por definir y debe revisarse con Eli Parada; la pieza actual queda en espera, no se programa."
@@ -443,7 +451,7 @@
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
    ],
-   "flag": "VERIFY: MKT pidió cambiar este post (18-12-2026). El tema de reemplazo está por definir y debe revisarse con Eli Parada. La pieza de abajo es la versión anterior, no se programa."
+   "flag": "VERIFY: post de reemplazo pedido por MKT el 18-12-2026. Tema nuevo (TOP-023, «construir dentro de un hospital que sigue atendiendo»), a revisar con Eli Parada antes de programar. Foto reutilizada de la pieza anterior."
   },
   "11": {
    "photo": {

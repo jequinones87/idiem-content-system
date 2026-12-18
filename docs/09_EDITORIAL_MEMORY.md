@@ -802,3 +802,19 @@ copy definitivo de la workstation + huellas asignadas) · **2026-11** (12 piezas
 - **Entorno:** tras reiniciar el contenedor, Remotion intentó descargar Chrome Headless Shell desde `remotion.media`,
   que el proxy no permite. Se renderiza con el Chromium ya instalado:
   `npx remotion render … --browser-executable=/opt/pw-browsers/chromium`.
+- **2026-12-18 (6ª ronda de enero 2027)** — dos pedidos puntuales del usuario después de aplicar la ronda 5.
+- **#3, alineación copy ↔ gráfica.** Al tomar literal la corrección de MKT («Ensayos destructivos»), la bajada de la
+  pieza estática seguía diciendo «ensayos no destructivos y mecánicos»: la misma pieza decía dos cosas distintas. El
+  usuario pidió cambiar **la gráfica** para alinear, y quedó «Uniones soldadas de HDPE · ensayos no destructivos y
+  destructivos». **Queda abierta una tensión factual:** 2A.2 nombra las capacidades «Ensayos no destructivos en HDPE»
+  (`KB-LMD-011`) y «Ensayos mecánicos en HDPE» (`KB-LMD-012`); «destructivos» es palabra de MKT, no de la base, así que
+  el párrafo de servicio del copy mantiene la redacción de 2A.2 hasta que MKT confirme cuál manda. Lección: cuando una
+  corrección de MKT cambia un término técnico, revisar **las dos capas** (copy y gráfica) y declarar si el término
+  nuevo existe en 2A.2.
+- **#10, reemplazo.** El usuario resolvió reemplazarlo con **TOP-023** («construir dentro de un hospital que sigue
+  atendiendo», célula IHA, auxiliary `SRC-002#C12/#C05/#C10`, sin `knowledge_id`). Se mantuvo formato **carrusel**
+  —aunque TOP-023 traía `format_hint: STATIC`— para no perder uno de los 6 carruseles del mes, y se eligieron
+  `project_challenge` / `insight` / `knowledge` porque las opciones naturales rompían los límites: `scenario` habría
+  dejado los hooks en 4 y `technical_question` habría repetido el arquetipo del #9 en posición consecutiva. Método:
+  **un reemplazo de última hora se valida contra `diversity_check` antes de redactar**, no después. Sigue `VERIFY` y
+  sin fecha hasta que Eli Parada revise el tema; la foto se reutiliza de la pieza retirada.
