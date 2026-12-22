@@ -854,3 +854,17 @@ copy definitivo de la workstation + huellas asignadas) · **2026-11** (12 piezas
   Regla que deja: **una corrección factual de MKT se aplica aunque traiga términos sin traza, pero el post no se
   publica mientras esos términos no estén validados.** Se aplica y se bloquea; no se edita el texto de MKT para
   esquivar el problema (lección de «destructivos», 18-12-2026) ni se publica sin respaldo.
+- **2026-12-22 (ronda 7b)** — el usuario resolvió los dos puntos que quedaron abiertos en la ronda 7.
+- **#9 desbloqueado: la fuente existía, fuera del repositorio.** «Prospecciones geofísicas» y «modelación
+  conceptual y numérica» venían del **jefe de la División de Aguas**, así que son válidas. Quedaron registradas
+  como **`SRC-010#C01`** (SAFE, con transcripción literal en `knowledge/expert_sources/`) y el post las cita como
+  `auxiliary_id` junto a `SRC-007#C01`. **Bloquear estuvo bien: el error habría sido publicar sin traza o editar el
+  texto de MKT.** El desenlace correcto de un bloqueo no es cambiar el copy, es **conseguir la fuente**. Cuando una
+  capacidad sin traza viene de un especialista de IDIEM, el camino es preguntar de quién viene y registrarla, no
+  descartarla.
+- **#4: distinguir una indicación de corrección de un texto literal.** La nota de MKT («Supongo que la idea es "No
+  todas las quebradas responde igual", corregir») era una **indicación**, no copy para publicar: el usuario pidió
+  «la redacción correcta y necesaria para el post». Quedó «Cada quebrada responde distinto» sin `VERIFY`. Señal
+  práctica: una nota que dice «supongo que la idea es…», «corregir» o que trae una errata de concordancia describe
+  **el problema**, no el texto final; una nota que dice «yo reemplazaría la frase por "…"» entre comillas sí es
+  texto literal (como la del #9). Ante la duda, preguntar.

@@ -168,6 +168,10 @@
    "hist": [
     {
      "date": "22-12-2026",
+     "summary": "El usuario confirma que la nota de MKT era una indicación de corrección, no copy literal: la portada queda «Cada quebrada responde distinto» y se cierra el VERIFY."
+    },
+    {
+     "date": "22-12-2026",
      "summary": "Nota de MKT: «Las quebradas no responden igual» quedaba ambiguo («¿igual que qué?»). Su texto propuesto no cabe en la Plantilla 02 —se parte en 3 líneas y la tercera pisa el kicker—, así que la portada pasa a «Cada quebrada responde distinto», que resuelve la ambigüedad en 2 líneas. Queda VERIFY para que MKT confirme la redacción. Con esto se cierra la espera de Marcelo Olivares para este post."
     },
     {
@@ -179,7 +183,7 @@
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
    ],
-   "flag": "VERIFY: portada corregida por nota de MKT (22-12-2026), pero NO con su texto literal: «No todas las quebradas responden igual» se parte en 3 líneas y pisa el kicker. Se publicó «Cada quebrada responde distinto». Confirmar."
+   "flag": "VERIFY: tema regenerado a petición de MKT (TOP-037). Sin cifras de ponderación (SRC-008#C08) y sin repetir el ángulo de los extras de aluviones de noviembre."
   },
   "5": {
    "photo": {
@@ -392,9 +396,13 @@
    "svc": "Estudios hidrogeológicos",
    "msg": "Cuánta agua hay<br>antes de perforar.",
    "base": "Agua subterránea · <b>estudios hidrogeológicos y modelación</b>",
-   "flag": "VERIFY BLOQUEANTE ⛔: el copy incorpora la corrección factual de MKT (22-12-2026) —antes de perforar sí se puede estimar la disponibilidad—, pero su texto nombra «prospecciones geofísicas» y «modelación conceptual y numérica», que NO existen en 2A.2 ni en SRC-007 ni en el sitio. No publicar hasta que MKT valide esas capacidades. Sigue además el VERIFY de la foto Estudio_hidrogeologico.jpg (1020×702, se amplía 1,5×).",
+   "flag": "VERIFY: la foto Estudio_hidrogeologico.jpg mide 1020×702 y se amplía 1,5× para la pieza de 1080×1080.",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "22-12-2026",
+     "summary": "DESBLOQUEADO: la información viene del jefe de la División de Aguas y el usuario la validó. Queda registrada como SRC-010#C01 (SAFE) y citada como auxiliary_id junto a SRC-007#C01. Solo sigue abierto el VERIFY de la resolución de la foto."
+    },
     {
      "date": "22-12-2026",
      "summary": "Nota de MKT: la primera frase («La respuesta no se obtiene perforando para ver qué pasa») era engañosa, porque la perforación del pozo sí es la etapa final de verificación. Se reemplaza por el texto literal que propuso MKT y se reacomodan las frases siguientes para no repetir «terreno» y «modelar». Queda VERIFY bloqueante por dos capacidades sin traza. Con esto se cierra la espera de Marcelo Olivares para este post."

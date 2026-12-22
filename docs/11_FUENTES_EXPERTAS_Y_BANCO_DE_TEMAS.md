@@ -43,6 +43,7 @@
 | SRC-007 | División de Aguas: servicios MOP–DOH y Ley 21.094 (presentación comercial) | *(sin expositor)* | 08-2026 | IPR (confirmada MKT 28-10) |
 | SRC-008 | Estudios de Aluviones y Obras de Mitigación Aluvional (MOP-DOH) — presentación completa del servicio | *(sin expositor)* | 06-2026 | IPR (validada MKT 28-10) |
 | SRC-009 | Oferta integral IDIEM · Defensas Fluviales y Control Aluvional (síntesis de SRC-008, "para kike") | *(sin expositor)* | 28-10-2026 | IPR (validada MKT 28-10) |
+| SRC-010 | División de Aguas · Método para estimar disponibilidad de agua subterránea antes de perforar | *(jefe de división, no se nombra)* | 22-12-2026 | IPR (validada por el usuario 22-12) |
 
 Notas:
 - **19-10-2026:** MKT volvió a compartir SRC-002 y SRC-003 (PDF) y SRC-004, 005 y 006 (Drive). No hay
@@ -55,6 +56,12 @@ Notas:
   "mitigación de riesgos naturales", R0001 "peligros naturales") está como `RESERVE_FACTUAL` fuera de
   las células priorizadas y **no tiene knowledge_id activo**; las capacidades quedan VERIFY hasta que MKT
   confirme vigencia y célula.
+- **22-12-2026:** MKT dejó en el workstation de enero una corrección del **jefe de la División de Aguas**
+  para el post #9. Se registró como **SRC-010** (`SRC-010#C01`, SAFE): antes de perforar el pozo se puede
+  estimar la disponibilidad con trabajo de terreno, **prospecciones geofísicas** y **modelación conceptual y
+  numérica**, y la perforación sigue siendo la etapa final de verificación. Amplía `SRC-007#C01`, que no
+  nombra ninguna de esas dos capacidades. El usuario validó la fuente el mismo día. **No se nombra al jefe
+  de división en el copy.**
 - SRC-004 sigue truncada al final, en el proceso AITO; el detalle del proceso (C07) queda en VERIFY.
 
 ### Ideas fuerza por fuente

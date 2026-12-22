@@ -136,7 +136,7 @@
     "⛔ sin cifras de ponderación de factores (SRC-008#C08 es VERIFY)",
     "tono educativo, no comercial; sin proyectos con nombre ni Manual de Quebradas (MKT 28-10-2026)",
     "⚠ los extras de aluviones de noviembre siguen en revisión MKT: no repetir su ángulo (zonificación de la amenaza y ciclo de 5 etapas)",
-    "MKT 22-12-2026: nota aplicada — la portada deja de ser ambigua. Su texto literal no cabe en la Plantilla 02 (3 líneas pisan el kicker), así que quedó «Cada quebrada responde distinto», VERIFY a confirmar. Cerrada la espera de Marcelo Olivares."
+    "MKT 22-12-2026: nota aplicada — la portada deja de ser ambigua y queda «Cada quebrada responde distinto». El texto de la nota era una indicación de corrección, no copy literal (usuario 22-12-2026). Cerrada la espera de Marcelo Olivares."
    ]
   },
   {
@@ -242,7 +242,8 @@
    "cell": "INFRA PÚBLICA RESILIENTE",
    "knowledge_id": null,
    "auxiliary_ids": [
-    "SRC-007#C01"
+    "SRC-007#C01",
+    "SRC-010#C01"
    ],
    "topic_id": "TOP-032",
    "format": "STATIC",
@@ -251,12 +252,11 @@
    "hook_type": "question",
    "cta_type": "deep_dive",
    "pain_point": "se perfora o se planifica sin saber cuánta agua subterránea hay",
-   "main_claim": "antes de perforar se estima la disponibilidad de agua subterránea con trabajo de terreno, prospecciones geofísicas y modelación conceptual y numérica (PENDIENTE DE TRAZA)",
+   "main_claim": "antes de perforar se estima la disponibilidad de agua subterránea con trabajo de terreno, prospecciones geofísicas y modelación conceptual y numérica (SRC-010#C01)",
    "flags": [
-    "capacidad SRC-007#C01 validada por MKT 28-10-2026; no ampliar el alcance más allá de su texto literal",
+    "capacidad SRC-007#C01 validada por MKT 28-10-2026; ampliada por SRC-010#C01 (jefe de la División de Aguas vía MKT, 22-12-2026), que sí cubre prospecciones geofísicas y modelación conceptual y numérica",
     "⛔ FOTO PENDIENTE: no hay foto de agua subterránea en el Drive",
-    "MKT 22-12-2026: nota aplicada — se corrige la primera frase (la perforación del pozo SÍ es la etapa final de verificación). Cerrada la espera de Marcelo Olivares.",
-    "⛔ BLOQUEANTE: el texto de MKT nombra «prospecciones geofísicas» y «modelación conceptual y numérica», que no están en 2A.2, en SRC-007 ni en el sitio. Contradice el flag «no ampliar el alcance más allá del texto literal de SRC-007#C01». Requiere validación de MKT; si la dan, registrar fuente nueva (SRC-010)."
+    "MKT 22-12-2026: nota aplicada — se corrige la primera frase (la perforación del pozo SÍ es la etapa final de verificación). Cerrada la espera de Marcelo Olivares."
    ]
   },
   {
@@ -521,6 +521,10 @@
   {
    "date": "2026-12-22",
    "decision": "Ronda 7: notas de MKT en #4 y #9, que cierran la espera de Marcelo Olivares para esos dos posts. #4: la portada del carrusel deja de ser ambigua; el texto literal de MKT no cabe en la plantilla (3 líneas pisan el kicker), así que quedó «Cada quebrada responde distinto», VERIFY a confirmar. #9: se reemplaza la primera frase por el texto propuesto por MKT, porque la original daba a entender que la perforación no es parte de la verificación. #12 sigue en espera de Marcelo Olivares. Alerta abierta: el texto de #9 introduce dos capacidades sin traza en 2A.2/SRC-007; el post queda bloqueado hasta que MKT las valide."
+  },
+  {
+   "date": "2026-12-22",
+   "decision": "Ronda 7b (usuario): (1) la información del #9 viene del jefe de la División de Aguas, por lo que es válida — se registra como SRC-010#C01 (SAFE) y el post se DESBLOQUEA; (2) la nota del #4 era una indicación de corrección, no copy literal, así que se mantiene «Cada quebrada responde distinto» sin VERIFY."
   }
  ],
  "removed": [
