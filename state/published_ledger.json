@@ -345,7 +345,7 @@
         "evidence_ids": [
           "KB-IPR-001"
         ],
-        "status": "PROGRAMADO"
+        "status": "BLOCKED_TOPIC"
       },
       {
         "content_id": "PLAN-KB-IOM-016-09",
