@@ -136,7 +136,7 @@
    "carousel": {
     "portada": {
      "kicker": "SUSCEPTIBILIDAD ALUVIONAL",
-     "title": "Las quebradas no<br>responden <span class=\"c2rt\">igual</span>"
+     "title": "Cada quebrada<br>responde <span class=\"c2rt\">distinto</span>"
     },
     "intermedias": [
      {
@@ -167,6 +167,10 @@
    "created": "01-12-2026",
    "hist": [
     {
+     "date": "22-12-2026",
+     "summary": "Nota de MKT: «Las quebradas no responden igual» quedaba ambiguo («¿igual que qué?»). Su texto propuesto no cabe en la Plantilla 02 —se parte en 3 líneas y la tercera pisa el kicker—, así que la portada pasa a «Cada quebrada responde distinto», que resuelve la ambigüedad en 2 líneas. Queda VERIFY para que MKT confirme la redacción. Con esto se cierra la espera de Marcelo Olivares para este post."
+    },
+    {
      "date": "01-12-2026",
      "summary": "Ronda MKT 1: «plantear otro contenido». Post regenerado — de agua potable rural (TOP-030) a susceptibilidad aluvional de quebradas (TOP-037), con carrusel y copy nuevos. Arquetipo pasa de evidence_learning a process_result."
     },
@@ -175,7 +179,7 @@
      "summary": "Propuesta inicial de enero (16 posts). Estructura y asignación aprobadas por el usuario; copies y gráficas en DRAFT para la primera ronda MKT."
     }
    ],
-   "flag": "VERIFY: tema regenerado a petición de MKT (TOP-037). Sin cifras de ponderación (SRC-008#C08) y sin repetir el ángulo de los extras de aluviones de noviembre."
+   "flag": "VERIFY: portada corregida por nota de MKT (22-12-2026), pero NO con su texto literal: «No todas las quebradas responden igual» se parte en 3 líneas y pisa el kicker. Se publicó «Cada quebrada responde distinto». Confirmar."
   },
   "5": {
    "photo": {
@@ -388,9 +392,13 @@
    "svc": "Estudios hidrogeológicos",
    "msg": "Cuánta agua hay<br>antes de perforar.",
    "base": "Agua subterránea · <b>estudios hidrogeológicos y modelación</b>",
-   "flag": "VERIFY: la foto Estudio_hidrogeologico.jpg mide 1020×702 y se amplía 1,5× para la pieza de 1080×1080.",
+   "flag": "VERIFY BLOQUEANTE ⛔: el copy incorpora la corrección factual de MKT (22-12-2026) —antes de perforar sí se puede estimar la disponibilidad—, pero su texto nombra «prospecciones geofísicas» y «modelación conceptual y numérica», que NO existen en 2A.2 ni en SRC-007 ni en el sitio. No publicar hasta que MKT valide esas capacidades. Sigue además el VERIFY de la foto Estudio_hidrogeologico.jpg (1020×702, se amplía 1,5×).",
    "created": "01-12-2026",
    "hist": [
+    {
+     "date": "22-12-2026",
+     "summary": "Nota de MKT: la primera frase («La respuesta no se obtiene perforando para ver qué pasa») era engañosa, porque la perforación del pozo sí es la etapa final de verificación. Se reemplaza por el texto literal que propuso MKT y se reacomodan las frases siguientes para no repetir «terreno» y «modelar». Queda VERIFY bloqueante por dos capacidades sin traza. Con esto se cierra la espera de Marcelo Olivares para este post."
+    },
     {
      "date": "01-12-2026",
      "summary": "Ronda MKT 2: foto cambiada a Estudio_hidrogeologico.jpg. Resuelve el desajuste anterior (la de aluvión no correspondía a un copy de agua subterránea)."

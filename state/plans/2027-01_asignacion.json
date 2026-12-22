@@ -136,7 +136,7 @@
     "⛔ sin cifras de ponderación de factores (SRC-008#C08 es VERIFY)",
     "tono educativo, no comercial; sin proyectos con nombre ni Manual de Quebradas (MKT 28-10-2026)",
     "⚠ los extras de aluviones de noviembre siguen en revisión MKT: no repetir su ángulo (zonificación de la amenaza y ciclo de 5 etapas)",
-    "MKT 18-12-2026: «revisar con Marcelo Olivares» — en espera de sus ajustes."
+    "MKT 22-12-2026: nota aplicada — la portada deja de ser ambigua. Su texto literal no cabe en la Plantilla 02 (3 líneas pisan el kicker), así que quedó «Cada quebrada responde distinto», VERIFY a confirmar. Cerrada la espera de Marcelo Olivares."
    ]
   },
   {
@@ -251,11 +251,12 @@
    "hook_type": "question",
    "cta_type": "deep_dive",
    "pain_point": "se perfora o se planifica sin saber cuánta agua subterránea hay",
-   "main_claim": "estudios hidrogeológicos para disponibilidad de agua subterránea y modelación hidrológica, hidrogeológica y de recursos hídricos",
+   "main_claim": "antes de perforar se estima la disponibilidad de agua subterránea con trabajo de terreno, prospecciones geofísicas y modelación conceptual y numérica (PENDIENTE DE TRAZA)",
    "flags": [
     "capacidad SRC-007#C01 validada por MKT 28-10-2026; no ampliar el alcance más allá de su texto literal",
     "⛔ FOTO PENDIENTE: no hay foto de agua subterránea en el Drive",
-    "MKT 18-12-2026: «revisar con Marcelo Olivares» — en espera de sus ajustes."
+    "MKT 22-12-2026: nota aplicada — se corrige la primera frase (la perforación del pozo SÍ es la etapa final de verificación). Cerrada la espera de Marcelo Olivares.",
+    "⛔ BLOQUEANTE: el texto de MKT nombra «prospecciones geofísicas» y «modelación conceptual y numérica», que no están en 2A.2, en SRC-007 ni en el sitio. Contradice el flag «no ampliar el alcance más allá del texto literal de SRC-007#C01». Requiere validación de MKT; si la dan, registrar fuente nueva (SRC-010)."
    ]
   },
   {
@@ -516,6 +517,10 @@
   {
    "date": "2026-12-18",
    "decision": "Ronda 5 (2ª parte): #3 alinea la bajada de la gráfica con «ensayos no destructivos y destructivos»; #10 se reemplaza por TOP-023 («construir dentro de un hospital que sigue atendiendo»), que queda VERIFY a revisar con Eli Parada antes de programar."
+  },
+  {
+   "date": "2026-12-22",
+   "decision": "Ronda 7: notas de MKT en #4 y #9, que cierran la espera de Marcelo Olivares para esos dos posts. #4: la portada del carrusel deja de ser ambigua; el texto literal de MKT no cabe en la plantilla (3 líneas pisan el kicker), así que quedó «Cada quebrada responde distinto», VERIFY a confirmar. #9: se reemplaza la primera frase por el texto propuesto por MKT, porque la original daba a entender que la perforación no es parte de la verificación. #12 sigue en espera de Marcelo Olivares. Alerta abierta: el texto de #9 introduce dos capacidades sin traza en 2A.2/SRC-007; el post queda bloqueado hasta que MKT las valide."
   }
  ],
  "removed": [

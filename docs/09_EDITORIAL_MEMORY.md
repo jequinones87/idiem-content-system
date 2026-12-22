@@ -832,3 +832,25 @@ copy definitivo de la workstation + huellas asignadas) · **2026-11** (12 piezas
   como invención de MKT sin haber hecho ese barrido, y la pregunta quedó mal formulada. Una edición de MKT sí puede
   traer dos cosas mezcladas —una corrección factual y un término— y se separan; pero «no está en 2A.2» no equivale a
   «no es el término de IDIEM»: hay que mirar lo publicado y el sitio antes de concluir.
+- **2026-12-22 (ronda 7 de enero 2027)** — llegaron los ajustes de Marcelo Olivares para **#4 y #9**; **#12 sigue en
+  espera**.
+- **#4 — un título corregido tiene que caber.** MKT: «"Las quebradas no responden igual" suena ambiguo, "¿igual que
+  qué?"». Tenían razón. Pero su redacción (**«No todas las quebradas responden igual»**) se parte en **3 líneas** en
+  la Plantilla 02 y la tercera tapa el kicker: `.c2ptitle` está anclado abajo (`bottom:7cqw`) y el kicker vive en
+  `bottom:26cqw`, así que **la portada admite 2 líneas de ~16 caracteres y no más**. Como la plantilla no se varía
+  por post, quedó «**Cada quebrada responde distinto**», que resuelve la ambigüedad, y se dejó `VERIFY` para que MKT
+  confirme. Método: **antes de dar por aplicada una corrección de título, renderizar y mirar**; y al proponer
+  alternativas, probarlas en el render, no estimarlas. El copy ya decía «no todas las quebradas responden igual» y
+  no se tocó: la nota apuntaba a la portada, no al texto.
+- **#9 — la corrección factual era real y el texto propuesto abre una traza que no existe.** MKT señaló que «La
+  respuesta no se obtiene perforando para ver qué pasa» era engañosa: **la perforación del pozo sí es la etapa final
+  de verificación** de disponibilidad. Correcto, y la frase salió. Su reemplazo se tomó **literal**. Pero nombra
+  **«prospecciones geofísicas»** y **«modelación conceptual y numérica»**, y ninguna de las dos aparece en 2A.2, en
+  `SRC-007` (servicios literales: caracterización de recursos hídricos en gabinete y terreno, estudios
+  hidrogeológicos para disponibilidad, modelación hidrológica/hidrogeológica/de recursos hídricos) ni en
+  `web_services.json` — «geofísic*» no aparece **en ninguna parte del repo**. El post ya traía el flag «no ampliar
+  el alcance más allá del texto literal de SRC-007#C01», así que queda **bloqueado** hasta que MKT valide esas
+  capacidades; si las confirman, se registran como fuente nueva (`SRC-010`).
+  Regla que deja: **una corrección factual de MKT se aplica aunque traiga términos sin traza, pero el post no se
+  publica mientras esos términos no estén validados.** Se aplica y se bloquea; no se edita el texto de MKT para
+  esquivar el problema (lección de «destructivos», 18-12-2026) ni se publica sin respaldo.
