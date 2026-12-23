@@ -7,6 +7,7 @@
   "docs/09_EDITORIAL_MEMORY.md"
  ],
  "rules": [
+  "⛔ Temas VETADOS (config/blocked_topics.json) mandan sobre todo este cruce: un WEB-* vetado no se planifica ni se redacta aunque tenga evidencia 2A.2. Hoy: BLK-001 (ITO / inspección técnica de obra / Inspección Fiscal).",
   "2A.2 prevalece (MKT 19-10-2026): se ha ido corrigiendo y validando con cada post. Si un servicio tiene evidencia, el copy usa el texto y la política del knowledge_id/EXT/AUX; nunca el texto del sitio.",
   "Células: las de servicios respaldados salen de su evidencia 2A.2. Para lo nuevo, la célula es solo una propuesta [Inferencia] según config/cell_rules.json y la decide MKT al validar; nunca se mueve conocimiento entre células para cubrir cuota.",
   "Todo lo que aporta el sitio (new_scope, servicios NUEVO/PARCIAL/SOLO_RESERVA, detalle de prestaciones) es VERIFY y está disponible para planificar y redactar, citado como WEB-xxx marcado VERIFY. Se valida cuando MKT aprueba el post que lo usa o corrige su información (MKT 19-10-2026).",
@@ -152,8 +153,10 @@
    ],
    "cell_condition": "Solo con aplicación explícita a proyecto público (MOP, MINVU, SERVIU, municipios, GORE); vivienda/inmobiliario privado no entra en IPR. Si se aplica a infraestructura de salud, va a IHA (prioridad sobre IPR).",
    "conflicts": [
+    "⛔ VETADO BLK-001 (ITO): no se planifica, no se redacta ni se publica (MKT 2026-12-16). Ver config/blocked_topics.json.",
     "Seguimiento de productividad con KPI: VERIFY (MKT 19-10-2026)."
-   ]
+   ],
+   "blocked_topic": "BLK-001"
   },
   {
    "web_id": "WEB-006",
@@ -353,7 +356,10 @@
     "INFRA HOSPITALARIA Y ASISTENCIAL"
    ],
    "cell_condition": "Solo con aplicación explícita a proyecto público (MOP, MINVU, SERVIU, municipios, GORE); vivienda/inmobiliario privado no entra en IPR. Si se aplica a infraestructura de salud, va a IHA (prioridad sobre IPR).",
-   "conflicts": []
+   "conflicts": [
+    "⛔ VETADO BLK-001 (ITO): no se planifica, no se redacta ni se publica (MKT 2026-12-16). Ver config/blocked_topics.json."
+   ],
+   "blocked_topic": "BLK-001"
   },
   {
    "web_id": "WEB-015",
@@ -1198,7 +1204,10 @@
    "new_scope": "Asesoría a la inspección técnica de estudio y de especialidades.",
    "proposed_cells": [],
    "cell_condition": "",
-   "conflicts": []
+   "conflicts": [
+    "⛔ VETADO BLK-001 (ITO): no se planifica, no se redacta ni se publica (MKT 2026-12-16). Ver config/blocked_topics.json."
+   ],
+   "blocked_topic": "BLK-001"
   },
   {
    "web_id": "WEB-086",
@@ -1209,7 +1218,10 @@
    "new_scope": "Certificación de proyectos habitacionales.",
    "proposed_cells": [],
    "cell_condition": "FUERA_DE_CELULAS: vivienda no entra en ninguna célula priorizada (2A.2).",
-   "conflicts": []
+   "conflicts": [
+    "⛔ VETADO BLK-001 (ITO): no se planifica, no se redacta ni se publica (MKT 2026-12-16). Ver config/blocked_topics.json."
+   ],
+   "blocked_topic": "BLK-001"
   },
   {
    "web_id": "WEB-087",
@@ -1911,7 +1923,10 @@
     "INFRA HOSPITALARIA Y ASISTENCIAL"
    ],
    "cell_condition": "Solo con aplicación explícita a proyecto público (MOP, MINVU, SERVIU, municipios, GORE); vivienda/inmobiliario privado no entra en IPR. Si se aplica a infraestructura de salud, va a IHA (prioridad sobre IPR).",
-   "conflicts": []
+   "conflicts": [
+    "⛔ VETADO BLK-001 (ITO): no se planifica, no se redacta ni se publica (MKT 2026-12-16). Ver config/blocked_topics.json."
+   ],
+   "blocked_topic": "BLK-001"
   },
   {
    "web_id": "WEB-141",
@@ -1929,7 +1944,10 @@
     "INFRA HOSPITALARIA Y ASISTENCIAL"
    ],
    "cell_condition": "Solo con aplicación explícita a proyecto público (MOP, MINVU, SERVIU, municipios, GORE); vivienda/inmobiliario privado no entra en IPR. Si se aplica a infraestructura de salud, va a IHA (prioridad sobre IPR).",
-   "conflicts": []
+   "conflicts": [
+    "⛔ VETADO BLK-001 (ITO): no se planifica, no se redacta ni se publica (MKT 2026-12-16). Ver config/blocked_topics.json."
+   ],
+   "blocked_topic": "BLK-001"
   },
   {
    "web_id": "WEB-165",
@@ -2024,6 +2042,23 @@
    "decision": "Regla general: VERIFY = disponible para planificar y redactar (marcado); la validación ocurre al aprobar el post o con las correcciones de MKT.",
    "applies_to": [
     "*"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "by": "MKT",
+   "decision": "Veto del tema ITO: inspección técnica de obra, inspección de obra, asesoría a la inspección técnica y asesoría a la Inspección Fiscal no se publican en redes en ninguna forma. Bloquea también KB-IPR-001. Regla ejecutable en config/blocked_topics.json (BLK-001).",
+   "applies_to": [
+    "WEB-005",
+    "WEB-014",
+    "WEB-023",
+    "WEB-030",
+    "WEB-085",
+    "WEB-086",
+    "WEB-137",
+    "WEB-138",
+    "WEB-140",
+    "WEB-141"
    ]
   }
  ]

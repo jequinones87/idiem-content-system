@@ -22,7 +22,6 @@
 - Monitoreo geotécnico y estructural.
 - Diagnóstico de activos.
 - Aseguramiento de calidad.
-- Soporte a ITO.
 - Continuidad operacional / modernización.
 
 ## Value proposition — SAFE
@@ -35,7 +34,6 @@
 ## Service lines
 ### CAPEX
 - Verificación independiente de calidad.
-- Soporte a ITO.
 - Auditorías preventivas.
 - Trazabilidad contractual.
 - Monitoreo geotécnico/estructural.
@@ -68,3 +66,8 @@
 - Líneas 7, 8, 9 y extensión L6.
 - Peak 2026–2027.
 - US$ 9.300 millones estimados al 2033.
+
+## DO_NOT_PUBLISH
+- **ITO / inspección técnica de obra / asesoría a la Inspección Fiscal** y cualquier
+  variante: tema vetado BLK-001 (MKT 2026-12-16). No alimenta ángulos, ni copy, ni piezas.
+  Ver `config/blocked_topics.json` y `docs/15_TEMAS_VETADOS.md`.

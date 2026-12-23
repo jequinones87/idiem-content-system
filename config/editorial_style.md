@@ -62,7 +62,7 @@ el dolor más relevante del mandante es el **atraso en la ejecución de las obra
 - Es **guía de forma** (enmarca el problema del lector en el hook/problema), **no un
   hecho de IDIEM**: la sustancia técnica sigue acotada a `allowed_facts`.
 - **Opcional y pertinente:** encabezar con este dolor cuando el servicio del post lo
-  resuelva o mitigue (inspección técnica, control de calidad, diagnóstico, ingeniería
+  resuelva o mitigue (ensayos y control de calidad, diagnóstico, ingeniería
   contractual, programación de obra). **No** usar en todos los posts ni repetir la
   misma frase; no aplicar cuando el ángulo es otro (p. ej. sostenibilidad / Green
   Hospital).

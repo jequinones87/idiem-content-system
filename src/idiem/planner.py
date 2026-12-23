@@ -19,6 +19,7 @@ import json
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
+from .blocked_topics import blocked_topics
 from .loader import CONFIG_DIR, KnowledgeBase, load_subthemes
 from .retrieval import RetrievalEngine
 
@@ -171,12 +172,14 @@ class MonthlyPlanner:
         """Deterministic, coverage-limited list of usable main items for a cell.
 
         Excludes knowledge IDs in ``recent`` (recent content history) so the
-        planner does not repeat what was just published.
+        planner does not repeat what was just published, and knowledge IDs whose
+        topic is vetoed by MKT (``config/blocked_topics.json``).
         """
+        vetoed = blocked_topics().blocked_knowledge_ids
         items = [
             it
             for it in self.kb.items_in_cell(cell)
-            if it.knowledge_id not in recent
+            if it.knowledge_id not in recent and it.knowledge_id not in vetoed
         ]
         # Opt-in author order: when a pick_order is provided (e.g. MONTH_PICKS),
         # order the cell's items by that explicit list so the seq mapping is
