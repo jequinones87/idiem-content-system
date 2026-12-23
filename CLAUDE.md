@@ -115,7 +115,7 @@ aplicación obligatoria en posts futuros. Reglas factuales críticas ya fijadas:
   "Les deseamos una feliz Navidad.", Año Nuevo en torno a la confianza. **Excepción (MKT 17-11-2026):** los nombres de servicio
   literales de 2A.2 que dicen "ingeniería" (p. ej. "ingeniería y evaluación de riesgos de incendios") se mantienen.
 - **Efemérides del sector:** al armar la grilla de CADA mes, revisa `config/efemerides.json`
-  y suma la pieza conmemorativa si el mes cae en una fecha clave (adicional a los 12 posts,
+  y suma la pieza conmemorativa si el mes cae en una fecha clave (adicional a los 16 posts base,
   como el saludo de Fiestas Patrias). Las que tienen respaldo técnico en 2A.2 (arquitectura,
   geología, suelos, integridad estructural) pueden trazar a knowledge_id; **Transporte
   Sostenible (26-nov) NO** — la célula INFRA CRÍTICA TRANSPORTE es CONTENT_GAP, así que va

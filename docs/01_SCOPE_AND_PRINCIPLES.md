@@ -16,7 +16,7 @@ The tool should help answer:
 
 ## Current operating context
 
-The current planning target used in prior work is approximately **12 posts/month, 2–3 per week**. Treat this as configurable, not hard-coded.
+The current planning target is **16 posts/month, 4 per week** (permanent rule since January 2027; it was 12 posts/month, 2–3 per week, through December 2026). It is configurable in `config/planner.json`, not hard-coded.
 
 Historical cell weighting reference:
 - Infra Crítica Transporte: 6

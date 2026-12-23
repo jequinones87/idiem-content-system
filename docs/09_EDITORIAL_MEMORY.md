@@ -265,7 +265,7 @@ El equipo de MKT (Kike) es la autoridad de tono. Patrones observados en sus rees
 ## Efemérides clave del sector (calendario de contenidos)
 
 Al planificar la grilla de **cada mes**, revisar `config/efemerides.json` y sumar una
-pieza conmemorativa si el mes cae en una de estas fechas (adicional a los 12 posts base):
+pieza conmemorativa si el mes cae en una de estas fechas (adicional a los 16 posts base):
 
 | Fecha | Efeméride | Líneas IDIEM | Traza |
 |---|---|---|---|

@@ -76,7 +76,7 @@
     "iconografia": {"file": "iconografia_idiem.svg", "viewBox": "0 0 1920 1080", "familia": "funcional", "estado": "integrada", "grilla": "6 columnas; trazo blanco sobre fondo oscuro", "extraidos_png": ["icon_magnifier.png", "icon_location.png", "icon_shield.png"], "nota": "hoja oficial de íconos. Para web se recorta el ícono por su celda y se rasteriza a PNG transparente (la hoja completa pesa 406KB). Trazo delgado, color según fondo"}
   },
   "eventos_webinar": {
-    "_comment": "Pista de EVENTOS (insumo externo). No ocupa los 12 posts del mes ni el ledger. Un brief con sesiones repetibles alimenta la plantilla; 1 sesión -> estático, 2+ -> carrusel.",
+    "_comment": "Pista de EVENTOS (insumo externo). No ocupa los 16 posts del mes ni el ledger. Un brief con sesiones repetibles alimenta la plantilla; 1 sesión -> estático, 2+ -> carrusel.",
     "brief_schema": "config/webinar/webinar_brief.schema.json",
     "brief_ejemplo": "config/webinar/example_brief.json",
     "motor": "src/idiem/webinar.py",
